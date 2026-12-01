@@ -3,8 +3,8 @@ type: legs
 name: Bow
   description: Light mech unit that fires small bullets from twin guns.
 research: {
-  parent: core-shard
-  research: core-shard
+  parent: enhanced-constructor
+  research: enhanced-constructor
 }
 armor: 1
 hitSize: 12
