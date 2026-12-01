@@ -17,7 +17,8 @@ flying: false
 health: 165
 range: 90
 legCount: 2
-maxLength: 5
+legLength: 20
+legMaxLength: 1
 legBaseOffset: 2.5
 weapons: [
   {
