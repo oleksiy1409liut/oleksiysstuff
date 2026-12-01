@@ -19,7 +19,7 @@ range: 90
 legCount: 2
 legLength: 20
 legMaxLength: 1
-legBaseOffset: 2.5
+legBaseOffset: -8
 weapons: [
   {
     name: bow-gun
