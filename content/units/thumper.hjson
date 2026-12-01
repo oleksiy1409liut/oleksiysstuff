@@ -3,8 +3,8 @@ type: tank
 name: Thumper
   description: light tank that fires from a rifle at enemies, can be used as mobile defence too.
 research: {
-  parent: core-shard
-  research: core-shard
+  parent: enhanced-constructor
+  research: enhanced-constructor
 }
 armor: 2
 hitSize: 14
