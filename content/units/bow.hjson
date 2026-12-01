@@ -14,21 +14,21 @@ omniMovement: true
 rotateSpeed: 3.5
 speed: 1.5
 flying: false
-health: 160
-range: 80
+health: 165
+range: 90
 weapons: [
   {
     name: bow-gun
     mirror: true
     top: false
     x: 3.5
-    y: 3
-    layerOffset: 1
+    y: 4.5
+    layerOffset: 0
     rotate: false
     inaccuracy: 1
     shootY: 2.2
-    reload: 30
-    recoil: 0.2
+    reload: 25
+    recoil: 0.5
     shootSound: shoot
     bullet: {
       type: BasicBulletType
@@ -36,14 +36,16 @@ weapons: [
     shrinkY: 0
     shrinkX: 0
     speed: 3.5
-    lifetime: 30
+    lifetime: 40
     height: 6
-    width: 2
-    damage: 8
+    width: 4
+    backColor: 8a73c6
+    frontColor: bf92f9
+    damage: 10
     trailColor: bf92f9
     trailParam: 1
-    trailLength: 3
-    trailWidth: 2
+    trailLength: 2
+    trailWidth: 1
     trailEffect: none
     }
   }
