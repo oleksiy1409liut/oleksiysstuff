@@ -16,6 +16,9 @@ speed: 1.5
 flying: false
 health: 165
 range: 90
+legCount: 2
+maxLength: 5
+legBaseOffset: 2.5
 weapons: [
   {
     name: bow-gun
