@@ -1,0 +1,50 @@
+outlineColor: 252525FF
+type: legs
+name: Bow
+  description: Light mech unit that fires small bullets from twin guns.
+research: {
+  parent: core-shard
+  research: core-shard
+}
+armor: 1
+hitSize: 12
+squareShape: false
+singleTarget: false
+omniMovement: true
+rotateSpeed: 3.5
+speed: 1.5
+flying: false
+health: 160
+range: 80
+weapons: [
+  {
+    name: bow-gun
+    mirror: true
+    top: false
+    x: 3.5
+    y: 3
+    layerOffset: 1
+    rotate: false
+    inaccuracy: 1
+    shootY: 2.2
+    reload: 30
+    recoil: 0.2
+    shootSound: shoot
+    bullet: {
+      type: BasicBulletType
+    absorbable: false
+    shrinkY: 0
+    shrinkX: 0
+    speed: 3.5
+    lifetime: 30
+    height: 6
+    width: 2
+    damage: 8
+    trailColor: bf92f9
+    trailParam: 1
+    trailLength: 3
+    trailWidth: 2
+    trailEffect: none
+    }
+  }
+]
