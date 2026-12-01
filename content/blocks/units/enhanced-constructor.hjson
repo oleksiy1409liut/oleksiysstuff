@@ -1,0 +1,32 @@
+type: unitFactory
+name: "Enhanced Constructor"
+description: "Produces new tier 1 units."
+size: 3
+consumes: {
+    power: 1.5
+}
+plans: [
+    {
+        unit: thumper
+        requirements: [
+            silicon/25
+            lead/15
+        ]
+        time: 1200
+    }
+    {
+        unit: bow
+        requirements: [
+            silicon/20
+            graphite/15
+        ]
+        time: 900
+    }
+]
+requirements: [
+    copper/90
+    lead/110
+    silicon/40
+]
+category: units
+research: ground-factory
