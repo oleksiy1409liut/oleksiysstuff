@@ -22,6 +22,14 @@ plans: [
         ]
         time: 900
     }
+    {
+        unit: breeze
+        requirements: [
+            silicon/15
+            copper/15
+        ]
+        time: 600
+    }
 ]
 requirements: [
     copper/90
