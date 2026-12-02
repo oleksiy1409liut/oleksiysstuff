@@ -21,6 +21,7 @@ engines: {
   0: {
     y: -4
     radius: 1.2
+   }
 }
 weapons: [
   {
@@ -55,4 +56,3 @@ weapons: [
     }
   }
 ]
-}
