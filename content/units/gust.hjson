@@ -1,1 +1,88 @@
-placeholdertext
+outlineColor: 252525FF
+type: flying
+name: Gust
+  description: Tier 2 bomber plane, shoots bullets and bombs. (first unit made and coded on mobile ok)
+research: {
+  parent: enhanced-constructor
+  research: enhanced-constructor
+}
+armor: 2
+hitSize: 15
+squareShape: false
+singleTarget: true
+omniMovement: false
+rotateSpeed: 2.5
+speed: 1.4
+flying: true
+health: 430
+range: 80
+circleTarget: true
+engines: { 
+  0: {
+    y: -4
+    radius: 1.8
+   }
+}
+weapons: [
+  {
+    name: gust-bomber
+    mirror: false
+    alternate: false
+    top: false
+    x: 0
+    y: 0
+    layerOffset: 0
+    rotate: false
+    inaccuracy: 5
+    shootY: 0
+    reload: 120
+    recoil: 0
+    minShootVelocity: 1.1
+    shootSound: shoot
+    bullet: {
+      type: BombBulletType
+    absorbable: true
+    shrinkY: 0
+    shrinkX: 0
+    speed: 1
+    lifetime: 40
+    height: 6
+    width: 7
+    backColor: 919fe7
+    frontColor: a4b8fa
+    damage: 10
+    splashDamage: 30
+    splashDamageRadius: 20
+    }
+  }
+  {
+    name: gust-gun
+    mirror: false
+    alternate: false
+    top: false
+    x: 0
+    y: 6
+    layerOffset: 0
+    rotate: true
+    inaccuracy: 3
+    shootY: 2
+    reload: 30
+    recoil: 0
+    aiControllable: false
+    autoTarget:
+    shootSound: shoot
+    bullet: {
+      type: BasicBulletType
+    absorbable: true
+    shrinkY: 0
+    shrinkX: 0
+    speed: 2.5
+    lifetime: 60
+    height: 4
+    width: 4
+    backColor: 919fe7
+    frontColor: a4b8fa
+    damage: 18
+    }
+  }
+]
