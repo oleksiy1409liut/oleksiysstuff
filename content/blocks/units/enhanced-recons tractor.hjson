@@ -1,0 +1,30 @@
+{
+    "type": "Reconstructor",
+    "name": "Enhanced Reconstructir",
+    "description": "Upgrades units created in the enhanced constructor.",
+    "health": 1550,
+    "size": 3,
+    "constructTime": 1500,
+    "upgrades": [
+        ["thumper", "karl"],
+        ["breeze", "gust"],
+    ],
+    "consumes": {
+        "power": 1,
+        "items": {
+            "items": [
+              "silicon/30",
+              "graphite/50", 
+              "titanium/15",
+            ]
+        }
+    },
+    "requirements": [
+      "copper/120",
+      "lead/80",
+      "silicon/70",
+      "titanium/50"
+    ],
+    "category": "units",
+    "research": "enhanced-constructor"
+ }
