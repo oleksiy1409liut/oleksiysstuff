@@ -65,7 +65,7 @@ weapons: [
     alternate: false
     inaccuracy: 1
     shootY: 4.4
-    reload: 60
+    reload: 90
     recoil: 1.3
     shootSound: shoot
     bullet: {
@@ -73,15 +73,15 @@ weapons: [
     absorbable: true
     shrinkY: 0
     shrinkX: 0
-    speed: 3
-    lifetime: 60
-    height: 12
-    width: 12
+    speed: 3.5
+    lifetime: 90
+    height: 7
+    width: 7
     backColor: 8a73c6
     frontColor: bf92f9
     damage: 20
-    splashDamage: 40
-    splashDamageRange: 24
+    splashDamage: 45
+    splashDamageRadius: 24
     }
   }
 ]
