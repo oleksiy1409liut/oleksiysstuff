@@ -68,8 +68,8 @@ weapons: [
     shootY: 2
     reload: 30
     recoil: 0
-    aiControllable: false
-    autoTarget:
+    aiControllable: true
+    autoTarget: true
     shootSound: shoot
     bullet: {
       type: BasicBulletType
