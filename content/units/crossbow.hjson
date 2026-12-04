@@ -22,7 +22,7 @@ legMaxLength: 1
 legBaseOffset: -8
 weapons: [
   {
-    name: bow-gun
+    name: crossbow-gun1
     mirror: false
     top: false
     x: 5
@@ -55,7 +55,7 @@ weapons: [
     }
   }
   {
-    name: bow-gun2
+    name: crossbow-gun2
     mirror: false
     top: false
     x: -5
