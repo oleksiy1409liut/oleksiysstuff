@@ -14,8 +14,8 @@ omniMovement: true
 rotateSpeed: 3.5
 speed: 1.5
 flying: false
-health: 165
-range: 90
+health: 175
+range: 100
 legCount: 2
 legLength: 20
 legMaxLength: 1
@@ -29,9 +29,10 @@ weapons: [
     y: 4.5
     layerOffset: 0
     rotate: false
+    alternate: false
     inaccuracy: 1
     shootY: 2.2
-    reload: 25
+    reload: 20
     recoil: 0.5
     shootSound: shoot
     bullet: {
@@ -40,12 +41,12 @@ weapons: [
     shrinkY: 0
     shrinkX: 0
     speed: 3.5
-    lifetime: 40
+    lifetime: 45
     height: 6
     width: 4
     backColor: 8a73c6
     frontColor: bf92f9
-    damage: 10
+    damage: 12
     trailColor: bf92f9
     trailParam: 1
     trailLength: 2
