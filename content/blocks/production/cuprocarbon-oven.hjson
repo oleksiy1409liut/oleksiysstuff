@@ -20,7 +20,7 @@
 
     size: 3,
     health: 600,
-drawers: [
+drawer: [
 type: DrawDefault
 {
 type: DrawFade
