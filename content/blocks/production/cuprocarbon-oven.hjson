@@ -21,7 +21,9 @@
     size: 3,
     health: 600,
 drawer: [
+{
 type: DrawDefault
+}
 {
 type: DrawFade
 suffix: -glow //verserium thanks
