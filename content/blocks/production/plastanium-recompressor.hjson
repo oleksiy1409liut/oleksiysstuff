@@ -1,0 +1,45 @@
+{
+    type: "GenericCrafter",
+    category: "crafting",
+    name: "Plastanium Recompressor",
+    description: "Compresses petroleum into cuprocarbon at high temperature to produce plastanium.",
+    itemCapacity: 20
+    liquidCapacity: 100
+    squareSprite: false
+
+      "consumes": {
+      items: [
+      cuprocarbon/2
+        ]
+      liquids: [
+      petroleum/0.5
+        ]
+      power: 2.5
+      },
+      craftTime: 120
+
+    outputItems: [
+      plastanium/1
+    ]
+
+    size: 2,
+    health: 600,
+drawer: [
+{
+type: DrawDefault
+}
+{
+type: DrawFade
+suffix: -glow //verserium thanks squared
+alpha: 6
+scale: 0
+}
+]
+
+    requirements: [
+        "copper/70",
+        "lead/45",
+        "silicon/40",
+        "cuprocarbon/30"
+    ],
+}
