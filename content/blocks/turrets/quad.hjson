@@ -7,7 +7,7 @@ outlineColor: 36363C
 size: 2
 health: 760
 reload: 40
-range: 100
+range: 160
 maxAmmo: 20
 recoil: 0.7
 rotateSpeed: 3.5
@@ -46,17 +46,35 @@ ammoTypes: {
     shrinkX: 0
     shrinkY: 0
     speed: 3.5
-    lifetime: 60
+    lifetime: 90
     width: 9
     height: 9
-    damage: 15
+    damage: 16
     trailColor: CBD97FFF
     trailParam: 2
-    trailLength: 8
+    trailLength: 4
     trailWidth: 2
     trailEffect: none
     status: slow
     statusDuration: 60
+    }
+  cuprocarbon: {
+    type: BasicBulletType
+    absorbable: true
+    shrinkX: 0
+    shrinkY: 0
+    speed: 4
+    lifetime: 90
+    width: 9
+    height: 9
+    damage: 45
+    trailColor: CBD97FFF
+    trailParam: 2
+    trailLength: 4
+    trailWidth: 2
+    trailEffect: none
+    status: slow
+    statusDuration: 90
     }
   }
 
