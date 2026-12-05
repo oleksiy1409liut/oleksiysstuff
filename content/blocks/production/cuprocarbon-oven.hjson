@@ -4,6 +4,7 @@
     name: "Cuprocarbon Oven",
     description: "ok.",
     itemCapacity: 20
+    squareSprite: false
 
       "consumes": {
       items: [
