@@ -1,7 +1,7 @@
 outlineColor: 252525FF
 type: tank
 name: Bertha
-  description: A heavy-class artillery tank that fires shells that burst into incendiary shrapnel to cause maximum damage, it can be used as a turret on frontlines for its armor and range to bombard enemies.
+  description: A heavy-class artillery tank that fires shells that burst into incendiary shrapnel to cause maximum damage, it can be used as a turret on frontlines for its armor and range to bombard enemies. (HEAVY credit to small gubby (wolfsplays on discord) for the new shooting effects)
 research: {
   parent: core-nucleus
   research: core-nucleus
