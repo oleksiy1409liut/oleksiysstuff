@@ -25,13 +25,14 @@ weapons: [
     name: crossbow-gun1
     mirror: false
     top: false
-    x: 7
+    x: 8.5
     y: 0
     layerOffset: 0
     rotate: false
     alternate: false
     inaccuracy: 4
-    shootY: 2.2
+    shootY: 3.3
+    shootX: 1
     reload: 10
     recoil: 0.9
     shootSound: shoot
@@ -58,7 +59,7 @@ weapons: [
     name: crossbow-gun2
     mirror: false
     top: false
-    x: -7
+    x: -8.5
     y: 0
     layerOffset: 0
     rotate: false
