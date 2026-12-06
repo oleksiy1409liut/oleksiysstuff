@@ -32,7 +32,7 @@ weapons: [
     x: 2.5
     y: 0
     layerOffset: 0
-    rotate: false
+    rotate: true
     inaccuracy: 3
     shootY: 0
     reload: 90
