@@ -57,6 +57,7 @@ weapons: [
     name: karl-gun2
     mirror: true
     top: false
+    alternate: false
     x: 6
     y: 8
     layerOffset: 1
@@ -79,8 +80,8 @@ weapons: [
     damage: 10
     trailColor: CBD97F
     trailParam: 1
-    trailLength: 2
-    trailWidth: 2
+    trailLength: 1
+    trailWidth: 1
     trailEffect: none
     statusEffect: slow
     statusDuration: 30
