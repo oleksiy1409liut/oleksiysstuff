@@ -22,18 +22,6 @@
 
     size: 3,
     health: 690,
-drawer: [
-{
-type: DrawDefault
-}
-{
-type: DrawFade
-suffix: -glow //verserium thanks
-alpha: 6
-scale: 0
-}
-]
-
     requirements: [
         "cuprocarbon/60",
         "lead/120",
