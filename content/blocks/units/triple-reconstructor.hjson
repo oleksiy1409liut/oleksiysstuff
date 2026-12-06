@@ -1,0 +1,33 @@
+{
+    "type": "Reconstructor",
+    "name": "Triple Reconstructor",
+    "description": "Upgrades units created in the enhanced reconstructor to the third tier.",
+    "health": 2000,
+    "size": 5,
+    "constructTime": 2100,
+    "upgrades": [
+        ["karl", "gustav"],
+        ["gust", "wind"],
+        ["crossbow", "bow"],
+    ],
+    "consumes": {
+        "power": 6.5,
+        "items": {
+            "items": [
+              "silicon/120",
+              "cuprocarbon/90", 
+              "titanium/75",
+              "electric-processor/30",
+            ]
+        }
+    },
+    "requirements": [
+      "cuprocarbon/250",
+      "lead/550",
+      "silicon/450",
+      "electric-processor/75",
+      "titanium/350"
+    ],
+    "category": "units",
+    "research": "enhanced-reconstructor"
+ }
