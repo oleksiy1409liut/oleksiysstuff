@@ -1,0 +1,89 @@
+outlineColor: 252525FF
+type: tank
+name: Gustav
+  description: Tier 3 tank that shoots from a rifle and with artillery.
+research: {
+  parent: karl
+  research: karl
+}
+armor: 6
+hitSize: 32
+squareShape: true
+singleTarget: false
+omniMovement: false
+rotateMoveFirst: true
+rotateSpeed: 2.25
+speed: 0.85
+flying: false
+health: 1000
+range: 160
+weapons: [
+  {
+    name: karl-gun1
+    mirror: false
+    top: false
+    x: 0
+    y: 0
+    layerOffset: 1
+    rotate: true
+    inaccuracy: 9
+    rotateSpeed: 2.5
+    shootY: 10
+    reload: 120
+    recoil: 1
+    shootSound: shoot
+    bullet: {
+      type: ArtilleryBulletType
+    absorbable: false
+    shrinkY: 0
+    shrinkX: 0
+    speed: 3.5
+    lifetime: 90
+    height: 8
+    width: 6
+    damage: 10
+    splashDamage: 60
+    splashDamageRadius: 32
+    trailColor: CBD97F
+    trailParam: 1
+    trailLength: 2
+    trailWidth: 2
+    trailEffect: none
+    statusEffect: blasted
+    statusDuration: 120
+    }
+  }
+    {
+    name: karl-gun2
+    mirror: true
+    top: false
+    x: 6
+    y: 8
+    layerOffset: 1
+    rotate: true
+    inaccuracy: 5
+    rotateSpeed: 3.2
+    shootY: 4
+    reload: 20
+    recoil: 0.9
+    shootSound: shoot
+    bullet: {
+      type: BasicBulletType
+    absorbable: false
+    shrinkY: 0
+    shrinkX: 0
+    speed: 3.75
+    lifetime: 120
+    height: 4
+    width: 2
+    damage: 10
+    trailColor: CBD97F
+    trailParam: 1
+    trailLength: 2
+    trailWidth: 2
+    trailEffect: plasticBurn
+    statusEffect: slow
+    statusDuration: 30
+    }
+  }
+]
