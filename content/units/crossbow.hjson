@@ -25,7 +25,7 @@ weapons: [
     name: crossbow-gun1
     mirror: false
     top: false
-    x: 8.5
+    x: 10
     y: 0
     layerOffset: 0
     rotate: false
@@ -59,7 +59,7 @@ weapons: [
     name: crossbow-gun2
     mirror: false
     top: false
-    x: -8.5
+    x: -10
     y: 0
     layerOffset: 0
     rotate: false
