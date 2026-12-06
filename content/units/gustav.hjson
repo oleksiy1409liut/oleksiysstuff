@@ -19,7 +19,7 @@ health: 1000
 range: 160
 weapons: [
   {
-    name: karl-gun1
+    name: gustav-gun1
     mirror: false
     top: false
     x: 0
@@ -54,7 +54,7 @@ weapons: [
     }
   }
     {
-    name: karl-gun2
+    name: gustav-gun2
     mirror: true
     top: false
     alternate: false
