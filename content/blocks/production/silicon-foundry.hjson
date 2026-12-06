@@ -1,0 +1,47 @@
+{
+    type: "GenericCrafter",
+    category: "crafting",
+    name: "Silicon Foundry",
+    description: "Uses sand and pyratite with oil to produce silicon.",
+    itemCapacity: 35
+    liquidCapacity: 200
+    squareSprite: false
+
+      "consumes": {
+      items: [
+      sand/8
+      pyratite/2
+        ]
+      liquids: [
+      oil/0.3
+        ]
+      power: 3
+      },
+      craftTime: 90
+
+    outputItems: [
+      silicon/7
+    ]
+
+    size: 3,
+    health: 600,
+drawer: [
+{
+type: DrawDefault
+}
+{
+type: DrawFade
+suffix: -glow //verserium thanks
+alpha: 6
+scale: 0
+}
+]
+
+    requirements: [
+        "titanium/60",
+        "lead/100",
+        "plastanium/45",
+        "cuprocarbon/70",
+        "silicon/70"
+    ],
+}
