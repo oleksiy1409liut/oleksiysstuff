@@ -1,0 +1,43 @@
+{
+    type: "GenericCrafter",
+    category: "crafting",
+    name: "Processor Printer",
+    description: "Prints electric processors from silicon, cuprocarbon and lead.",
+    itemCapacity: 30
+    squareSprite: false
+
+      "consumes": {
+      items: [
+      cuprocarbon/1
+      silicon/2
+      lead/1
+        ]
+      power: 3
+      },
+      craftTime: 120
+
+    outputItems: [
+      electric-processor/1
+    ]
+
+    size: 3,
+    health: 690,
+drawer: [
+{
+type: DrawDefault
+}
+{
+type: DrawFade
+suffix: -glow //verserium thanks
+alpha: 6
+scale: 0
+}
+]
+
+    requirements: [
+        "cuprocarbon/60",
+        "lead/120",
+        "titanium/70",
+        "silicon/90"
+    ],
+}
