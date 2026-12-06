@@ -60,8 +60,9 @@ weapons: [
     mirror: false
     alternate: false
     top: false
+    rotate: false
     x: 0
-    y: 6
+    y: 4
     layerOffset: 0
     rotate: true
     inaccuracy: 3
