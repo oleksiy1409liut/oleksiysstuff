@@ -1,0 +1,60 @@
+outlineColor: 252525FF
+type: flying
+name: Wind
+  description: Light-middle class bomber plane, fires freezing bombs.
+research: {
+  parent: gust
+  research: gust
+}
+armor: 5
+hitSize: 24
+squareShape: false
+singleTarget: true
+omniMovement: false
+rotateSpeed: 2
+speed: 1.2
+flying: true
+health: 780
+range: 80
+circleTarget: true
+engines: { 
+  0: {
+    y: -3
+    radius: 1.8
+   }
+}
+weapons: [
+  {
+    name: wind-bomber
+    mirror: true
+    alternate: false
+    top: false
+    x: 3
+    y: 0
+    layerOffset: 0
+    rotate: false
+    inaccuracy: 10
+    shootY: 0
+    reload: 120
+    recoil: 0
+    minShootVelocity: 1
+    shootSound: shoot
+    bullet: {
+      type: BombBulletType
+    absorbable: true
+    shrinkY: 0
+    shrinkX: 0
+    speed: 1
+    lifetime: 60
+    height: 6
+    width: 7
+    backColor: 919fe7
+    frontColor: a4b8fa
+    damage: 5
+    status: freezing
+    statusDuration: 300
+    splashDamage: 45
+    splashDamageRadius: 24
+    }
+  }
+]
