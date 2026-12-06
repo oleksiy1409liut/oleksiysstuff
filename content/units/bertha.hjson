@@ -31,7 +31,6 @@ immunities: [
   tarred
   sapped
   shocked
-  
 ]
 weapons: [
   {
@@ -69,7 +68,7 @@ weapons: [
     ]
     shootSound: shoot
     bullet: {
-    {
+  {
   type: BasicBulletType
   speed: 13
   lifetime: 38
