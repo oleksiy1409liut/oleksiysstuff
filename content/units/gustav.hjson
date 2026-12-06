@@ -81,7 +81,7 @@ weapons: [
     trailParam: 1
     trailLength: 2
     trailWidth: 2
-    trailEffect: plasticBurn
+    trailEffect: none
     statusEffect: slow
     statusDuration: 30
     }
