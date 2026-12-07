@@ -25,6 +25,7 @@ engines: {
 }
 weapons: [
       {
+        name: pinix-lighter
         y: -1
         x: 0
         rotate: false
