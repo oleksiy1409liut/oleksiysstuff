@@ -1,0 +1,47 @@
+outlineColor: 252525FF
+type: flying
+name: Pinix
+  description: Light ship that fires lightning.
+research: {
+  parent: enhanced-constructor
+  research: enhanced-constructor
+}
+armor: 1
+hitSize: 10
+squareShape: false
+singleTarget: true
+omniMovement: true
+rotateSpeed: 3.5
+speed: 1.6
+flying: true
+health: 130
+range: 72
+circleTarget: true
+engines: { 
+  0: {
+    y: -4
+    radius: 1.4
+   }
+}
+weapons: [
+      {
+        y: -1
+        x: 0
+        rotate: false
+        shoot: {
+          shots: 2
+        }
+        bullet: {
+          type: LightningBulletType
+          lifetime: 2
+          damage: 9
+          pierceCap: 2
+          lightningLength: 13
+        }
+        reload: 40
+      }
+    ]
+  }
+}
+
+]
