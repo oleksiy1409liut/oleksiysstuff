@@ -30,6 +30,15 @@ plans: [
         ]
         time: 600
     }
+    {
+        unit: pinix
+        requirements: [
+            silicon/20
+            titanium/10
+            cuprocarbon/10
+        ]
+        time: 900
+    }
 ]
 requirements: [
     copper/90
