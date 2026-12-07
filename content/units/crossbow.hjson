@@ -3,8 +3,8 @@ type: legs
 name: Crossbow
   description: Tier 2 mech unit that shoots artillery and boolets (thanks to nadir (twcash) for sprite)
 research: {
-  parent: enhanced-reconstructor
-  research: enhanced-reconstructor
+  parent: bow
+  research: bow
 }
 armor: 3
 hitSize: 16
