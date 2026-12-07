@@ -15,11 +15,11 @@ rotateSpeed: 3.5
 speed: 1.6
 flying: true
 health: 130
-range: 72
+range: 100
 engines: { 
   0: {
-    y: -4
-    radius: 1.4
+    y: -3
+    radius: 1.5
    }
 }
 weapons: [
@@ -34,10 +34,10 @@ weapons: [
         bullet: {
           type: LightningBulletType
           lifetime: 2
-          damage: 9
+          damage: 10
           pierceCap: 2
-          lightningLength: 13
+          lightningLength: 15
         }
-        reload: 40
+        reload: 35
       }
     ]
