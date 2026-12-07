@@ -1,7 +1,7 @@
 outlineColor: 252525FF
 type: tank
 name: Bertha
-  description: A heavy-class artillery tank that fires shells that burst into incendiary shrapnel to cause maximum damage, it can be used as a turret on frontlines for its armor and range to bombard enemies. (HEAVY credit to small gubby (wolfsplays on discord) for the new shooting effects)
+  description: (credit to worlfsplays or small gubby for new effect) A heavy-class artillery tank that fires shells that burst into incendiary shrapnel to cause maximum damage, it can be used as a turret on frontlines for its armor and range to bombard enemies.
 research: {
   parent: core-nucleus
   research: core-nucleus
@@ -31,6 +31,7 @@ immunities: [
   tarred
   sapped
   shocked
+
 ]
 weapons: [
   {
@@ -47,6 +48,51 @@ weapons: [
     shootY: 42
     reload: 300
     recoil: 0.2
+    ejectEffect: {
+      type: MultiEffect
+      effects: [
+        {
+          type: ParticleEffect
+          particles: 1
+          lifetime: 42
+          length: 34
+          cone: 28
+          baseLength: 2
+          sizeFrom: 5.5
+          sizeTo: 5.5
+          colorFrom: d4a373
+          colorTo: 8d5b4c
+          interp: pow2Out
+          sizeInterp: linear
+        }
+        {
+          type: ParticleEffect
+          particles: 6
+          lifetime: 55
+          length: 26
+          cone: 42
+          baseLength: 2
+          sizeFrom: 4.5
+          sizeTo: 12
+          colorFrom: ced4da
+          colorTo: 21252900
+          interp: pow3Out
+          sizeInterp: pow2Out
+        }
+        {
+          type: ParticleEffect
+          particles: 4
+          lifetime: 20
+          length: 22
+          cone: 35
+          sizeFrom: 3
+          sizeTo: 0.2
+          colorFrom: ffe66d
+          colorTo: ff540000
+          interp: pow2Out
+        }
+      ]
+    }
     shoot: {
       shots: 1
       shotDelay: 0
@@ -68,36 +114,198 @@ weapons: [
     ]
     shootSound: shoot
     bullet: {
-  {
-  type: BasicBulletType
-  speed: 13
-  lifetime: 38
-  damage: 950
-  splashDamage: 620
-  splashDamageRadius: 62
-  width: 17
-  height: 32
-  shrinkX: 0
-  shrinkY: 0
-  frontColor: ffffff
-  backColor: ff8c00
-  lightColor: ffd166
-  lightRadius: 53
-  lightOpacity: 0.9
-  pierce: false
-  pierceBuilding: false
-  hitShake: 10
-  despawnShake: 10
-  knockback: 13
-  impact: true
-  collidesAir: true
-  collidesGround: true
-  trailLength: 16
-  trailWidth: 4.5
-  trailColor: ff9e00
-  trailChance: 1
-  trailRotation: true
-  fragBullets: 25
+      type: ArtilleryBulletType
+      absorbable: false
+      shrinkY: 0
+      shrinkX: 0
+      speed: 3.5
+      lifetime: 480
+      splashDamage: 1300
+      splashDamageRadius: 120
+      trailColor: CBD97F
+      trailParam: 2
+      trailLength: 8
+      trailWidth: 2
+      trailEffect: {
+        type: MultiEffect
+        effects: [
+          {
+            type: ParticleEffect
+            particles: 3
+            lifetime: 22
+            length: 10
+            cone: 35
+            sizeFrom: 4.5
+            sizeTo: 0.7
+            colorFrom: ffd166
+            colorTo: ff4d0000
+            interp: pow2Out
+          }
+          {
+            type: ParticleEffect
+            particles: 4
+            lifetime: 68
+            length: 13
+            cone: 45
+            sizeFrom: 5.6
+            sizeTo: 12.5
+            colorFrom: adb5bd
+            colorTo: 21252900
+            interp: pow3Out
+            sizeInterp: pow2Out
+          }
+        ]
+      }
+      hitEffect: {
+        type: MultiEffect
+        effects: [
+          {
+            type: WaveEffect
+            lifetime: 6
+            sizeFrom: 1
+            sizeTo: 18
+            strokeFrom: 12
+            strokeTo: 0
+            colorFrom: ffffff
+            colorTo: fff8d6
+            sides: 24
+            interp: pow4Out
+          }
+          {
+            type: WaveEffect
+            lifetime: 14
+            sizeFrom: 4
+            sizeTo: 42
+            strokeFrom: 7.5
+            strokeTo: 0
+            colorFrom: ffd166
+            colorTo: ff7b00
+            sides: 20
+            interp: pow3Out
+          }
+          {
+            type: WaveEffect
+            lifetime: 26
+            sizeFrom: 8
+            sizeTo: 72
+            strokeFrom: 5
+            strokeTo: 0
+            colorFrom: ff5400
+            colorTo: 6c757d00
+            interp: pow4Out
+          }
+          {
+            type: WaveEffect
+            lifetime: 38
+            sizeFrom: 12
+            sizeTo: 96
+            strokeFrom: 3.2
+            strokeTo: 0
+            colorFrom: ced4da
+            colorTo: 21252900
+            interp: pow4Out
+          }
+          {
+            type: ParticleEffect
+            particles: 34
+            lifetime: 28
+            length: 82
+            cone: 360
+            baseLength: 3
+            sizeFrom: 6.5
+            sizeTo: 0.3
+            colorFrom: fff8d6
+            colorTo: ff2a00
+            interp: pow3Out
+            sizeInterp: pow2In
+          }
+          {
+            type: ParticleEffect
+            particles: 22
+            lifetime: 46
+            length: 68
+            cone: 360
+            baseLength: 5
+            sizeFrom: 9.5
+            sizeTo: 2
+            colorFrom: ff9e00
+            colorTo: 343a40
+            interp: pow2Out
+            sizeInterp: linear
+          }
+          {
+            type: ParticleEffect
+            particles: 18
+            lifetime: 64
+            length: 54
+            cone: 360
+            baseLength: 4
+            sizeFrom: 11
+            sizeTo: 4.5
+            colorFrom: d90429
+            colorTo: 21252900
+            interp: pow2Out
+            sizeInterp: linear
+          }
+          {
+            type: ParticleEffect
+            particles: 28
+            lifetime: 125
+            length: 84
+            cone: 360
+            baseLength: 8
+            sizeFrom: 13
+            sizeTo: 28
+            colorFrom: dee2e6
+            colorTo: 21252900
+            interp: pow3Out
+            sizeInterp: pow2Out
+          }
+          {
+            type: ParticleEffect
+            particles: 22
+            lifetime: 165
+            length: 58
+            cone: 360
+            baseLength: 6
+            sizeFrom: 16
+            sizeTo: 36
+            colorFrom: 6c757d
+            colorTo: 161a1d00
+            interp: pow4Out
+            sizeInterp: pow2Out
+          }
+          {
+            type: ParticleEffect
+            particles: 12
+            lifetime: 195
+            length: 34
+            cone: 360
+            baseLength: 4
+            sizeFrom: 18
+            sizeTo: 42
+            colorFrom: 495057
+            colorTo: 0b090a00
+            interp: pow4Out
+            sizeInterp: pow2Out
+          }
+          {
+            type: ExplosionEffect
+            lifetime: 22
+            waveLife: 10
+            waveRad: 52
+            waveStroke: 4.2
+            waveColor: fff3b0
+            sparks: 0
+            smokes: 16
+            smokeRad: 58
+            smokeSize: 12
+            smokeColor: 343a40
+          }
+        ]
+      }
+      incendAmount: 9
+      fragBullets: 25
       fragBullet: {
         type: ArtilleryBulletType
         lifetime: 60
@@ -109,3 +317,4 @@ weapons: [
       }
     }
   }
+]
