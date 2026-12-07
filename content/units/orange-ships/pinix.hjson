@@ -16,7 +16,6 @@ speed: 1.6
 flying: true
 health: 130
 range: 72
-circleTarget: true
 engines: { 
   0: {
     y: -4
