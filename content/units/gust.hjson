@@ -3,8 +3,8 @@ type: flying
 name: Gust
   description: Tier 2 bomber plane, shoots bullets and bombs. (first unit made and coded on mobile ok)
 research: {
-  parent: enhanced-constructor
-  research: enhanced-constructor
+  parent: breeze
+  research: breeze
 }
 armor: 2
 hitSize: 15
