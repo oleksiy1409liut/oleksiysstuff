@@ -3,8 +3,8 @@ type: tank
 name: Karl
   description: medium tank that shoots weak artillery shots that create fires.
 research: {
-  parent: core-shard
-  research: core-shard
+  parent: thumper
+  research: thumper
 }
 armor: 4
 hitSize: 24
