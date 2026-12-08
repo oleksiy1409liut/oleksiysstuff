@@ -24,14 +24,7 @@ jsonRecipes: [
         craftTime: 60  # = 3.5 seconds
 
         # This recipe will be unlocked and the player unlocks this research
-        unlocked: false
-        research: {
-            parent: thermite-blender
-            requirements: ["alumite/10"]
-            objectives: [
-          alumite,
-         ]
-        }
+        unlocked: true
     }
 ]
 
