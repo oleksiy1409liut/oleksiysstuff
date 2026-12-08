@@ -1,0 +1,8 @@
+localizedName: Ground One
+description: You have found a rift in the planets atmosphere and have landed in this sector, defnd from the enemies and establish a base with production of materials.
+captureWave: 16
+planet: mechara
+sector: 1
+research: core-gear
+difficulty: 1
+alwaysUnlocked: true
