@@ -1,0 +1,17 @@
+type: CoreBlock
+name: Core: Gear
+description: Designed to connect into the factory floor of mechara, light armor.
+requirements: [
+ copper/700
+ cuprocarbon/500
+ alumite/350
+]
+isFirstTier: true
+size: 3
+squareSprite: false
+alwaysUnlocked: true
+unitType: alpha
+health: 1200
+itemCapacity: 2800
+unitCapModifier: 6
+category: effect
