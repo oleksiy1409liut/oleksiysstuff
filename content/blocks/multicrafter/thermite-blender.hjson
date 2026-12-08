@@ -27,7 +27,15 @@ jsonRecipes: [
         research: {
             parent: thermite-blender
             requirements: ["alumite/10"]
-            objectives: []
+            objectives: [
+          alumite,
+          sand,
+          coal,
+          {
+            type: SectorComplete
+            preset: groundZero
+          }
+         ]
         }
     }
 ]
