@@ -15,3 +15,9 @@ health: 1200
 itemCapacity: 2800
 unitCapModifier: 6
 category: effect
+research: {
+  planet: mechara
+  root: true
+  name: Mechara
+  requiresUnlock: false
+}
