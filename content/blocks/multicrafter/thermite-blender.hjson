@@ -19,6 +19,7 @@ jsonRecipes: [
         }
         output: {
             items: ["pyratite/1"]
+            heat: 1
         }
         craftTime: 60  # = 3.5 seconds
 
