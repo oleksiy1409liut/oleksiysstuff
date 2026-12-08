@@ -149,7 +149,7 @@ campaignRuleDefaults: {
 }
 
 atmosphereRadIn: 0
-atmosphereRadOut: 0.3
+atmosphereRadOut: 0.6
 startSector: 0
 sectorSize: 4
 sectorSeed: 67228
@@ -159,7 +159,7 @@ tidalLock: false
 drawOrbit: true
 orbitRadius: 80
 orbitSpacing: 1
-radius: 2
+radius: 1
 minZoom: 0.5
 
 showRtsAIRule: true
