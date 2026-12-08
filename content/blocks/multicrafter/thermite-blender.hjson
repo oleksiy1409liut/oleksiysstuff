@@ -1,0 +1,32 @@
+# Mandatory, defines the block as a multicrafter
+type: MultiCrafter
+
+# You can define any block variable below, as long as it is supported by the game.
+name: "Thermite Blender"
+description: "Can make pyratite from different materials, the recipes go: carbon fuel, metal, metal oxide/sand."
+size: 2
+itemCapacity: 60
+health: 200
+
+# The library specific variables
+jsonRecipes: [
+    {
+        name: alumite-thermite
+        input: {
+            items: ["sand/1", "coal/1", "alumite/1"]
+            liquids: []
+            power: 0.5
+        }
+        output: {
+            items: ["pyratite/1"]
+        }
+        craftTime: 60  # = 3.5 seconds
+
+        # This recipe will be unlocked and the player unlocks this research
+        unlocked: true
+    }
+]
+
+# Back to the default game variables
+requirements: ["copper/30", "lead/20", "alumite/10"]
+category: "crafting"
