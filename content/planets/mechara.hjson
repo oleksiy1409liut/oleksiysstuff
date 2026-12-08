@@ -149,8 +149,8 @@ campaignRuleDefaults: {
 }
 
 atmosphereRadIn: 0
-atmosphereRadOut: 0.6
-startSector: 0
+atmosphereRadOut: 0.3
+startSector: 1
 sectorSize: 4
 sectorSeed: 67228
 parent: sun
@@ -159,7 +159,7 @@ tidalLock: false
 drawOrbit: true
 orbitRadius: 80
 orbitSpacing: 1
-radius: 1
+radius: 1.2
 minZoom: 0.5
 
 showRtsAIRule: true
@@ -169,4 +169,4 @@ defaultCore: core-shard
 enemyCoreSpawnReplace: false
 updateLighting: false
 
-launchCandidates: [serpulo]
+launchCandidates: []
