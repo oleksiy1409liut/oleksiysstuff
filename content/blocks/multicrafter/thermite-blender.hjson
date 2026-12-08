@@ -23,8 +23,20 @@ jsonRecipes: [
         craftTime: 60  # = 3.5 seconds
 
         # This recipe will be unlocked and the player unlocks this research
-        unlocked: true
+        unlocked: false
     }
+]
+
+drawer: [
+{
+type: DrawDefault
+}
+{
+type: DrawFade
+suffix: -glow //verserium thanks
+alpha: 6
+scale: 0
+}
 ]
 
 # Back to the default game variables
