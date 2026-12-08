@@ -32,10 +32,10 @@ jsonRecipes: [
           alumite,
           sand,
           coal,
-#{
-#type: SectorComplete
-#preset: groundZero
-#}
+         {
+         type: OnSector
+         preset: groundZero
+         }
          ]
         }
     }
