@@ -1,4 +1,4 @@
-type: FloorBlock
+type: Floor
 name: alumite
 itemDrop: alumite
 cost: 1
