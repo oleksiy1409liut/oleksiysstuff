@@ -80,6 +80,4 @@ enemyCoreSpawnReplace: false
 updateLighting: false
 
 launchCandidates: [serpulo]
-itemWhitelist: [
-  copper, lead, graphite, cuprocarbon, electric-processor, tungsten
-]
+itemWhitelist: []
