@@ -1,0 +1,39 @@
+type: ItemTurret
+name: One
+description: An alternative to the duo which fires alumite shells at enemies.
+researchCostMultiplier: 2
+squareSprite: false
+outlineColor: 36363C
+size: 1
+health: 250
+reload: 20
+range: 160
+maxAmmo: 10
+recoil: 0.7
+rotateSpeed: 3.5
+shootSound: bang
+
+ammoTypes: {
+  alumite: {
+    type: BasicBulletType
+    absorbable: true
+    shrinkX: 0
+    shrinkY: 0
+    speed: 3
+    lifetime: 60
+    width: 4
+    height: 4
+    damage: 10
+    trailColor: CBD97FFF
+    trailParam: 2
+    trailLength: 2
+    trailWidth: 1
+    trailEffect: none
+    }
+  }
+
+requirements: [
+  alumite/25
+]
+category: turret
+research: core-gear
