@@ -39,7 +39,6 @@ scale: 0
         "lead/60",
         "graphite/40"
     ],
-}
 research: [
   parent: thermite-blender
   objectives: [
@@ -51,3 +50,4 @@ research: [
  }
 ]
 ]
+}
