@@ -170,3 +170,6 @@ enemyCoreSpawnReplace: false
 updateLighting: false
 
 launchCandidates: []
+hiddenItems: [
+ beryllium, carbide, oxide, phase-fabric
+]
