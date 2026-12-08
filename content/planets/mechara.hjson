@@ -170,6 +170,6 @@ enemyCoreSpawnReplace: false
 updateLighting: false
 
 launchCandidates: []
-hiddenItems: [
- beryllium, carbide, oxide, phase-fabric
+itemWhitelist: [
+  copper, lead, graphite, silicon, tungsten, surge-alloy, cuprocarbon, electric-processor, carbide
 ]
