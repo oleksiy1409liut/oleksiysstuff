@@ -1,5 +1,7 @@
 const PLANET = "mechara"; // file name without .hjson
 
+Log.info("Mixtech script loaded");
+
 Events.on(WorldLoadEvent, e => {
     Core.app.post(() => {
         const s = Vars.state.rules.sector;
@@ -7,7 +9,8 @@ Events.on(WorldLoadEvent, e => {
 
         Vars.state.rules.planet = Planets.sun;
         Vars.state.rules.env = Vars.defaultEnv;
-        Vars.state.rules.hiddenBuildItems.clear();
         Vars.ui.hudfrag.blockfrag.rebuild();
+
+        Log.info("Mixtech enabled on sector " + s.id);
     });
 });
