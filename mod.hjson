@@ -1,12 +1,12 @@
 name: "oleksiyresprites"
 description: 
 ''' 
-random additional stuff in the game, beta versions only, credit to photon_gravity for the galvanized subunit sprite that i used for GSS
+random additional stuff in the game, beta versions only, credits: nadir(twcash), small gubby(wolfsplays), gander(ganderr)
 does he know
 '''
 author: "oleskiy"
 minGameVersion: 154
-version: "0.15"
+version: "0.21"
 displayName: "oleksiy's stuff"
-subtitle: "im pink and in a valley"
-dependencies: []
+subtitle: "scientists reveal the hi"
+dependencies: [multicrafter]
