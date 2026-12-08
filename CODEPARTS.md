@@ -4,7 +4,7 @@ research objectives:
    copper,
    lead,
  {
-  type: SectorComplete
+  type: SectorComplete/OnSector/OnPlanet
   preset: groundZero
  }
 ]
