@@ -1,175 +1,85 @@
-alwaysUnlocked: true
+generator: "PlanetGenerator"
+localizedName: Mechara
+description: Mechanized planet made by other factions as well as crux and the new Rhodes.
 accessible: true
 visible: true
-name: mechara
-localizedName: Mechara
+alwaysUnlocked: true
 mesh: [
- {
+    {
     type: NoiseMesh
     planet: mechara
     divisions: 5
-    seed: 7
-    radius: 1.229
+    seed: 52
+    radius: 1.100
     color1: 989aa3
-    color2: 989aa7
-    octaves: 3.7
+    color2: 666cc2
+    octaves: 3
     persistence: 1.1
-  }
-  {
-    type: NoiseMesh
-    planet: mechara
-    divisions: 5
-    radius: 1.22
-    seed: 94
-    color1: 989aa3
-    color2: 989aa3
-    octaves: 3.7
-    persistence: 0.6
-  }
-  {
-    type: NoiseMesh
-    planet: mechara
-    seed: 69
-    divisions: 5
-    color1: 789aa9
-    color2: 959aa4
-    radius: 1.212
-    octaves: 4
-    persistence: 1
-    scale: 0.75
-    mag: 1
-  }
-  {
-    type: NoiseMesh
-    planet: mechara
-    divisions: 5
-    seed: 19
-    radius: 1.247
-    color1: 989aa3
-    color2: 989aa3
-    octaves: 4.5
-    persistence: 1.1
-  }
-  {
-    type: NoiseMesh
-    planet: mechara
-    divisions: 6
-    seed: 61
-    radius: 1.248
-    color1: 989aa3
-    color2: 969fa3
-    octaves: 4.5
-    persistence: 1.1
-  }
-  { 
-    type: NoiseMesh
-    planet: mechara
-    divisions: 6
-    seed: 17
-    radius: 1.2514
-    color1: 986aaf
-    color2: 989aa3
-    octaves: 5.7
-    persistence: 0.9
-  }
+    }
 ]
 cloudMesh: [
- {
+   {
    type: HexSkyMesh
    planet: mechara
-   speed: 1.21
-   radius: 0.1
-   divisions: 6
+   seed: 3
+   speed: 0.45
+   radius: 0.15
+   divisions: 5
    color: 989aa3
    octaves: 3
    persistence: 0.3
    scl: 1
-   thresh: 0.6
-  }
-  {
-   type: HexSkyMesh
-   planet: mechara
-   speed: 1.01
-   radius: 0.11
-   divisions: 6
-   color: 989aa3
-   octaves: 3
-   persistence: 0.4
-   scl: 0.9
-   thresh: 0.6
-  }
-  {
-   type: HexSkyMesh
-   planet: mechara
-   speed: 0.891
-   radius: 0.091
-   divisions: 6
-   color: 989aa3
-   octaves: 3
-   persistence: 0.5
-   scl: 1.1
-   thresh: 0.6
-  }
+   thresh: 0.45
+   }
 ]
-generator: {
-  octaves: 3
-  persistence: 0.52
-  scale: 22
-  mag: 0.721
-  thresh: 1.152
-  min: 100
-  max: 100
-  radMin: 220
-  radMax: 600
-  iceChance: 0.3
-  carbonChance: 0.7
-  berylChance: 0
-  ferricChance: 0.0
-}
+
 allowCampaignRules: true
-allowLaunchLoadout: true
+allowLaunchLoadout: false
 allowLaunchSchematics: false
 allowLaunchToNumbered: true
 allowLegacyLaunchPads: false
-allowSectorInvasion: false
-allowSelfSectorLaunch: false
-allowWaves: true
+allowSectorInvasion: true
+allowSelfSectorLaunch: true
 
-iconColor: 666359
+iconColor: 98c1f5
+landCloudColor: e2effc60
 hasAtmosphere: true
-atmosphereColor: 666359
 bloom: true
 
 rules: {
+ fog: false
+ staticFog: false
  coreDestroyClear: true
+ onlyDepositCore: false
 }
 
 campaignRuleDefaults: {
+ fog: false
  hideSpawns: false
+ rtsAI: true
 }
 
-atmosphereRadIn: 0
+atmosphereRadIn: 0.02
 atmosphereRadOut: 0.3
 startSector: 1
+sectorSeed: 2
 sectorSize: 4
-sectorSeed: 67228
 parent: sun
 solarSystem: sun
 tidalLock: false
-drawOrbit: true
-orbitRadius: 80
+orbitRadius: 65
+orbitTime: 3000
 orbitSpacing: 1
 radius: 1.2
-minZoom: 0.5
 
-showRtsAIRule: true
-prebuildBase: false
+prebuildBase: true
 clearSectorOnLose: true
 defaultCore: core-shard
+enemyBuildSpeedMultiplier: 0.5
 enemyCoreSpawnReplace: false
 updateLighting: false
 
-launchCandidates: []
-hiddenItems: [
- oxide, phase-fabric
+launchCandidates: [serpulo]
+itemWhitelist: [
+  copper, lead, graphite, cuprocarbon, electric-processor, tungsten
 ]
