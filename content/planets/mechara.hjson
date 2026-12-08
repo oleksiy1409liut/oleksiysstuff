@@ -1,0 +1,172 @@
+alwaysUnlocked: true
+accessible: true
+visible: true
+name: mechara
+localizedName: Mechara
+mesh: [
+ {
+    type: NoiseMesh
+    planet: mechara
+    divisions: 5
+    seed: 7
+    radius: 1.229
+    color1: 587d89
+    color2: 5e95a8
+    octaves: 3.7
+    persistence: 1.1
+  }
+  {
+    type: NoiseMesh
+    planet: mechara
+    divisions: 5
+    radius: 1.22
+    seed: 94
+    color1: e9e9de
+    color2: c2c1b4
+    octaves: 3.7
+    persistence: 0.6
+  }
+  {
+    type: NoiseMesh
+    planet: mechara
+    seed: 69
+    divisions: 5
+    color1: d5c995
+    color2: 989aa3
+    radius: 1.212
+    octaves: 4
+    persistence: 1
+    scale: 0.75
+    mag: 1
+  }
+  {
+    type: NoiseMesh
+    planet: mechara
+    divisions: 5
+    seed: 19
+    radius: 1.247
+    color1: f8efe6
+    color2: bab4ae
+    octaves: 4.5
+    persistence: 1.1
+  }
+  {
+    type: NoiseMesh
+    planet: mechara
+    divisions: 6
+    seed: 61
+    radius: 1.248
+    color1: 989aa3
+    color2: 969fa3
+    octaves: 4.5
+    persistence: 1.1
+  }
+  { 
+    type: NoiseMesh
+    planet: mechara
+    divisions: 6
+    seed: 17
+    radius: 1.2514
+    color1: 986aaf
+    color2: 989aa3
+    octaves: 5.7
+    persistence: 0.9
+  }
+]
+cloudMesh: [
+ {
+   type: HexSkyMesh
+   planet: mechara
+   speed: 1.21
+   radius: 0.1
+   divisions: 6
+   color: 989aa3
+   octaves: 3
+   persistence: 0.3
+   scl: 1
+   thresh: 0.6
+  }
+  {
+   type: HexSkyMesh
+   planet: mechara
+   speed: 1.01
+   radius: 0.11
+   divisions: 6
+   color: 989aa3
+   octaves: 3
+   persistence: 0.4
+   scl: 0.9
+   thresh: 0.6
+  }
+  {
+   type: HexSkyMesh
+   planet: mechara
+   speed: 0.891
+   radius: 0.091
+   divisions: 6
+   color: 989aa3
+   octaves: 3
+   persistence: 0.5
+   scl: 1.1
+   thresh: 0.6
+  }
+]
+generator: {
+  octaves: 3
+  persistence: 0.52
+  scale: 22
+  mag: 0.721
+  thresh: 1.152
+  min: 100
+  max: 100
+  radMin: 220
+  radMax: 600
+  iceChance: 0.1
+  carbonChance: 0.1
+  berylChance: 0
+  ferricChance: 0.6
+}
+allowCampaignRules: true
+allowLaunchLoadout: true
+allowLaunchSchematics: false
+allowLaunchToNumbered: true
+allowLegacyLaunchPads: false
+allowSectorInvasion: false
+allowSelfSectorLaunch: false
+allowWaves: true
+
+iconColor: 666359
+hasAtmosphere: true
+atmosphereColor: 666359
+bloom: true
+
+rules: {
+ coreDestroyClear: true
+}
+
+campaignRuleDefaults: {
+ hideSpawns: false
+}
+
+atmosphereRadIn: 0
+atmosphereRadOut: 0.3
+startSector: 0
+sectorSize: 2
+sectorSeed: 67228
+parent: sun
+solarSystem: sun
+tidalLock: false
+drawOrbit: true
+orbitRadius: 20
+orbitSpacing: 1
+radius: 1.2
+minZoom: 1
+
+showRtsAIRule: true
+prebuildBase: false
+clearSectorOnLose: true
+defaultCore: core-shard
+enemyCoreSpawnReplace: false
+updateLighting: false
+
+launchCandidates: [serpulo]
