@@ -121,10 +121,10 @@ generator: {
   max: 100
   radMin: 220
   radMax: 600
-  iceChance: 0.1
-  carbonChance: 0.1
+  iceChance: 0.3
+  carbonChance: 0.7
   berylChance: 0
-  ferricChance: 0.6
+  ferricChance: 0.0
 }
 allowCampaignRules: true
 allowLaunchLoadout: true
@@ -170,6 +170,6 @@ enemyCoreSpawnReplace: false
 updateLighting: false
 
 launchCandidates: []
-itemWhitelist: [
-  copper, lead, graphite, silicon, tungsten, surge-alloy, cuprocarbon, electric-processor, carbide
+hiddenItems: [
+ oxide, phase-fabric
 ]
