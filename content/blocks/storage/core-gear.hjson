@@ -3,7 +3,7 @@ name: Core: Gear
 description: Designed to connect into the factory floor of mechara, light armor.
 requirements: [
  copper/700
- cuprocarbon/500
+ lead/500
  alumite/350
 ]
 isFirstTier: true
