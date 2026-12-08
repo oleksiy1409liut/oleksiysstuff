@@ -30,12 +30,6 @@ jsonRecipes: [
             requirements: ["alumite/10"]
             objectives: [
           alumite,
-          sand,
-          coal,
-         {
-         type: OnSector
-         preset: groundZero
-         }
          ]
         }
     }
