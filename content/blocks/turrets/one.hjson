@@ -1,7 +1,7 @@
 type: ItemTurret
 name: One
 description: An alternative to the duo which fires alumite shells at enemies.
-researchCostMultiplier: 2
+researchCostMultiplier: 0.1
 squareSprite: false
 outlineColor: 36363C
 size: 1
