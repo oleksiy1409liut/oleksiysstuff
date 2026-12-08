@@ -157,10 +157,10 @@ parent: sun
 solarSystem: sun
 tidalLock: false
 drawOrbit: true
-orbitRadius: 20
+orbitRadius: 80
 orbitSpacing: 1
-radius: 1.2
-minZoom: 1
+radius: 2
+minZoom: 0.5
 
 showRtsAIRule: true
 prebuildBase: false
