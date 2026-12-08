@@ -2,7 +2,7 @@
     type: "GenericCrafter",
     category: "crafting",
     name: "Cuprocarbon Oven",
-    description: "ok.",
+    description: "Smelts graphite, copper and pyratite into cuprocarbon.",
     itemCapacity: 20
     squareSprite: false
 
@@ -10,8 +10,9 @@
       items: [
       copper/2
       graphite/1
+      pyratite/1
         ]
-      power: 1.5
+      power: 1
       },
       craftTime: 90
 
@@ -34,8 +35,8 @@ scale: 0
 ]
 
     requirements: [
-        "copper/100",
-        "lead/70",
-        "silicon/40"
+        "copper/80",
+        "lead/60",
+        "alumite/60"
     ],
 }
