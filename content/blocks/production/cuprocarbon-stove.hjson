@@ -1,0 +1,49 @@
+{
+    type: "GenericCrafter",
+    category: "crafting",
+    name: "Cuprocarbon Stove",
+    description: "A furnace designed for mechara to consume less ingredients to produce cuprocarbon.",
+    itemCapacity: 15
+    squareSprite: false
+
+      "consumes": {
+      items: [
+      copper/1
+      graphite/1
+      pyratite
+      ]
+      },
+      craftTime: 90
+
+    outputItems: [
+      cuprocarbon/2
+    ]
+
+    size: 2,
+    health: 300,
+drawer: [
+{
+type: DrawDefault
+}
+{
+type: DrawFade
+suffix: -glow //verserium thanks
+alpha: 6
+scale: 0
+}
+]
+
+    requirements: [
+        "copper/50",
+        "lead/35",
+        "alumite/30"
+    ],
+research: {
+  parent: thermite-blender
+  objectives: [
+   copper,
+   graphite,
+   pyratite,
+]
+}
+}
