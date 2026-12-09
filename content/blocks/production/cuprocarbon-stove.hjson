@@ -46,5 +46,6 @@ research: {
    graphite,
    pyratite,
 ]
+requirements: ["copper/100", "lead/100", "graphite/50"]
 }
 }
