@@ -1,0 +1,13 @@
+type: Wall
+name: Small Cuprocarbon Wall
+description: Wall made from cuprocarbon, blocks lightning and power connections.
+size: 1
+health: 450
+category: defense
+research: cuprocarbon
+requirements: [
+  cuprocarbon/5
+]
+squareSprite: false
+researchCostMultiplier: 0.5
+insulated: true
