@@ -7,6 +7,7 @@ description: "Can make pyratite from different materials, the recipes go: carbon
 size: 2
 itemCapacity: 60
 health: 200
+squareSprite: false
 
 # The library specific variables
 jsonRecipes: [
