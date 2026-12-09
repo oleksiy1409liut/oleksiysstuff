@@ -6,7 +6,7 @@ research: {
   parent: thumper
   research: thumper
 }
-armor: 4
+armor: 5
 hitSize: 24
 squareShape: true
 singleTarget: false
@@ -15,7 +15,7 @@ rotateMoveFirst: true
 rotateSpeed: 2.75
 speed: 1
 flying: false
-health: 760
+health: 500
 range: 180
 weapons: [
   {
