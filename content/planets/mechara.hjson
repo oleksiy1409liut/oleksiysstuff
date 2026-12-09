@@ -21,7 +21,7 @@ mesh: [
     planet: mechara
     divisions: 5
     seed: 1
-    radius: 1
+    radius: 1.1
     color1: 544deb
     color2: 544deb
     octaves: 5
