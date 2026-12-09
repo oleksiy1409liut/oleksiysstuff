@@ -14,7 +14,7 @@ rotateSpeed: 3.5
 shootSound: bang
 
 shoot: {
-  shots: 4
+  shots: 3
   barrels: 2
   spread: 6
   firstShotDelay: 0
