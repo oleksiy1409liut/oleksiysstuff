@@ -12,6 +12,7 @@ health: 250
 jsonRecipes: [
     {
         name: silicate-coal
+        localizedName: "Silicate Coal"
         input: {
             items: ["sand/2", "coal/1"]
             liquids: []
@@ -23,9 +24,11 @@ jsonRecipes: [
 
         # This recipe will be unlocked and the player unlocks this research
         unlocked: true
+        craftEffect: producesmoke
     }
     {
         name: silicate-pyratite
+        localizedName: "Silicate Pyratite"
         input: {
             items: ["sand/1", "pyratite/1"]
             liquids: []
@@ -37,6 +40,7 @@ jsonRecipes: [
 
         # This recipe will be unlocked and the player unlocks this research
         unlocked: true
+        craftEffect: producesmoke
     }
 ]
 
