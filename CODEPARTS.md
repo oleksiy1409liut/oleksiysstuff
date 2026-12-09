@@ -8,3 +8,4 @@ research objectives:
   preset: groundZero
  }
 ]
+craftEffect: smeltsmoke
