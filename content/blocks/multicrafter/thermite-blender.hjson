@@ -12,6 +12,7 @@ health: 200
 jsonRecipes: [
     {
         name: alumite-thermite
+        localizedName: "Alumite Thermite"
         input: {
             items: ["sand/1", "coal/1", "alumite/1"]
             liquids: []
@@ -25,6 +26,7 @@ jsonRecipes: [
 
         # This recipe will be unlocked and the player unlocks this research
         unlocked: true
+        craftEffect: smeltsmoke
     }
 ]
 
