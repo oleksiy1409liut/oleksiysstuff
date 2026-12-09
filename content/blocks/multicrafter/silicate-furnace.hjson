@@ -1,0 +1,62 @@
+# Mandatory, defines the block as a multicrafter
+type: MultiCrafter
+
+# You can define any block variable below, as long as it is supported by the game.
+name: "Silicate Furnace"
+description: "Produces silicate from sand and certain fuels, some having better efficiency."
+size: 2
+itemCapacity: 20
+health: 250
+
+# The library specific variables
+jsonRecipes: [
+    {
+        name: silicate-coal
+        input: {
+            items: ["sand/2", "coal/1"]
+            liquids: []
+        }
+        output: {
+            items: ["silicon/1"]
+        }
+        craftTime: 90  # = 1.5 seconds
+
+        # This recipe will be unlocked and the player unlocks this research
+        unlocked: true
+    }
+    {
+        name: silicate-pyratite
+        input: {
+            items: ["sand/1", "pyratite/1"]
+            liquids: []
+        }
+        output: {
+            items: ["silicon/1"]
+        }
+        craftTime: 40  # = 1.5 seconds
+
+        # This recipe will be unlocked and the player unlocks this research
+        unlocked: true
+    }
+]
+
+drawer: [
+{
+type: DrawDefault
+}
+{
+type: DrawFade
+suffix: -glow //verserium thanks
+alpha: 6
+scale: 0
+}
+]
+
+# Back to the default game variables
+requirements: ["copper/50", "lead/35", "alumite/20"]
+category: "crafting"
+research: {
+            parent: thermite-blender
+            requirements: ["alumite/100", "copper/75", "lead/75"]
+            objectives: []
+        }
