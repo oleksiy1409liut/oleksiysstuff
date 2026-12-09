@@ -1,0 +1,13 @@
+type: Wall
+name: Large Cuprocarbon Wall
+description: Large wall made from cuprocarbon, blocks lightning and power connections.
+size: 1
+health: 1600
+category: defense
+research: cuprocarbon-wall
+requirements: [
+  cuprocarbon/20
+]
+squareSprite: false
+researchCostMultiplier: 0.5
+insulated: true
