@@ -8,5 +8,11 @@ radioactivity: 0.0
 reactivity: 0.0
 hardness: 0.2
 explosiveness: 0
-research: graphite
+research: {
+parent: core-gear
+objectives: [
+  cuprocarbon-stove,
+  copper,
+  graphite,
+]
 }
