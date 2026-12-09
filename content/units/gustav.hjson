@@ -65,7 +65,7 @@ weapons: [
     inaccuracy: 5
     rotateSpeed: 3.2
     shootY: 4
-    reload: 20
+    reload: 10
     recoil: 0.9
     shootSound: shoot
     bullet: {
