@@ -10,13 +10,13 @@
       items: [
       copper/2
       graphite/1
-      pyratite/1
         ]
+      power: 1.5
       },
       craftTime: 90
 
     outputItems: [
-      cuprocarbon/3
+      cuprocarbon/2
     ]
 
     size: 3,
@@ -39,14 +39,10 @@ scale: 0
         "graphite/40"
     ],
 research: {
-  parent: thermite-blender
+  parent: silicon-smelter
   objectives: [
    copper,
-   pyratite,
- {
-  type: SectorComplete
-  preset: ground-one
- }
+   graphite,
 ]
 }
 }
