@@ -7,6 +7,7 @@ description: "Produces silicate from sand and certain fuels, some having better 
 size: 2
 itemCapacity: 20
 health: 250
+squareSprite: false
 
 # The library specific variables
 jsonRecipes: [
