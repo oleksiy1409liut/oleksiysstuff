@@ -1,0 +1,11 @@
+localizedName: Division
+description: This sector contains more materials but also an enemy base, use the enhanced cobstructor and silicon to win.
+planet: mechara
+sector: 1
+research: {
+objectives: [
+  cuprocarbon,
+  silicate-furnace,
+  
+difficulty: 2
+alwaysUnlocked: true
