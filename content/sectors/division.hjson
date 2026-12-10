@@ -1,7 +1,7 @@
 localizedName: Division
 description: This sector contains more materials but also an enemy base, use the enhanced cobstructor and silicon to win.
 planet: mechara
-sector: 1
+sector: 277
 research: {
 parent: ground-one
 objectives: [
