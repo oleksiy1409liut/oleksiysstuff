@@ -55,7 +55,7 @@ type: DrawMulti
 }
 {
 type: DrawFade
-suffix: -glow //verserium thanks
+suffix: -gloww //verserium thanks
 alpha: 6
 scale: 0
 }
