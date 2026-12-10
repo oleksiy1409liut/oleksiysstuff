@@ -61,6 +61,7 @@ scale: 0
 }
     {
      type: DrawHeatOutput
+     suffix: -heat
     }
 ]
 
