@@ -3,9 +3,15 @@ description: This sector contains more materials but also an enemy base, use the
 planet: mechara
 sector: 1
 research: {
+parent: ground-one
 objectives: [
   cuprocarbon,
   silicate-furnace,
-  
+  {
+  type: SectorComplete
+  preset: ground-one
+  }
+]
+}
 difficulty: 2
 alwaysUnlocked: true
