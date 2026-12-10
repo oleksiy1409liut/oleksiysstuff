@@ -59,10 +59,10 @@ suffix: -gloww //verserium thanks
 alpha: 6
 scale: 0
 }
-    {
-     type: DrawHeatOutput
-     suffix: -heat
-    }
+#{
+#type: DrawHeatOutput
+#suffix: -heat
+#}
 ]
 
 # Back to the default game variables
