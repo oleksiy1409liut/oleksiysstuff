@@ -51,7 +51,7 @@ jsonRecipes: [
 
 drawer: [
 {
-type: DrawMulti
+type: DrawDefault
 }
 {
 type: DrawFade
