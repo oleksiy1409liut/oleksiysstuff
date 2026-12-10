@@ -27,8 +27,8 @@ drawer: {
     {
       type: RegionPart
       suffix: -barrel
-      under: false
-      y: 4
+      under: true
+      y: 8
       moves: [
         {
           progress: recoil
