@@ -24,7 +24,7 @@
         "silicon/55",
     ],
 research: {
-parent: waste
+parent: cuprocarbon-stove
   objectives: [
  waste,
  cuprocarbon,
