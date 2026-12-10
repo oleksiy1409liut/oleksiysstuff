@@ -29,6 +29,24 @@ jsonRecipes: [
         unlocked: true
         craftEffect: smeltsmoke
     }
+    {
+        name: chromium-thermite
+        localizedName: "Chromium Thermite"
+        input: {
+            items: ["sand/2", "coal/1", "chromium/1"]
+            liquids: []
+            power: 0.6
+        }
+        output: {
+            items: ["pyratite/2"]
+            heat: 2
+        }
+        craftTime: 90  # = 3.5 seconds
+
+        # This recipe will be unlocked and the player unlocks this research
+        unlocked: true
+        craftEffect: smeltsmoke
+    }
 ]
 
 drawer: [
