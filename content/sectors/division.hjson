@@ -7,6 +7,7 @@ parent: ground-one
 objectives: [
   cuprocarbon,
   silicate-furnace,
+  enhanced-constructor,
   {
   type: SectorComplete
   preset: ground-one
