@@ -3,3 +3,4 @@ name: Chromium Ore
 itemDrop: chromium
 cost: 3
 variants: 1
+hardness: 2
