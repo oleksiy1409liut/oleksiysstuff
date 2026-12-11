@@ -1,1 +1,5 @@
-
+type: OreBlock
+name: Chromium Ore
+itemDrop: chromium
+cost: 2
+variants: 1
