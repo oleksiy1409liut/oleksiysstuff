@@ -30,6 +30,24 @@ ammoTypes: {
     trailWidth: 1
     trailEffect: none
     }
+  chromium: {
+    type: BasicBulletType
+    absorbable: true
+    shrinkX: 0
+    shrinkY: 0
+    speed: 3.5
+    lifetime: 50
+    width: 4
+    height: 4
+    damage: 15
+    trailColor: CBD97FFF
+    trailParam: 2
+    trailLength: 2
+    trailWidth: 1
+    trailEffect: none
+    status: pierced
+    statusDuration: 60
+    }
   }
 
 requirements: [
