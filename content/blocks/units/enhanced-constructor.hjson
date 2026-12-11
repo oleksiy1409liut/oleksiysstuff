@@ -34,16 +34,27 @@ plans: [
         unit: pinix
         requirements: [
             silicon/20
-            titanium/10
+            chromium/10
             cuprocarbon/10
         ]
         time: 900
     }
 ]
 requirements: [
-    copper/90
-    lead/110
-    silicon/40
+    cuprocarbon/60
+    lead/90
+    silicon/50
 ]
 category: units
-research: ground-factory
+research: {
+parent: core-gear
+objectives: [
+copper,
+cuprocarbon,
+silicon,
+{
+type: OnSector
+preset: division
+}
+]
+}
