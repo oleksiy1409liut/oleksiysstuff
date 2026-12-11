@@ -3,6 +3,7 @@
     category: "crafting",
     name: "waste recycler",
     rotate: true,
+    squareSprite: false
     rotateDraw: false,
     liquidOutputDirections: [1,3],
 
