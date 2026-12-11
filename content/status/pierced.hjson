@@ -1,0 +1,10 @@
+name: Pierced
+    damageMultiplier: 1
+    healthMultiplier: 0.9
+    buildSpeedMultiplier: 0.9
+    reloadMultiplier: 0.9
+    speedMultiplier: 0.9
+    damage: 0.08
+    affinities.+: [
+      burning
+    ]
