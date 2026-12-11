@@ -1,0 +1,48 @@
+{
+    type: "GenericCrafter",
+    category: "crafting",
+    name: "Metaglass Oven",
+    description: "Makes metaglass from sand and pyratite.",
+    itemCapacity: 20
+    squareSprite: false
+
+      "consumes": {
+      items: [
+      sand/2
+      pyratite/1
+        ]
+      power: 1
+      },
+      craftTime: 60
+
+    outputItems: [
+      metaglass/2
+    ]
+
+    size: 3,
+    health: 600,
+drawer: [
+{
+type: DrawDefault
+}
+{
+type: DrawFade
+suffix: -glow //verserium thanks
+alpha: 6
+scale: 0
+}
+]
+
+    requirements: [
+        "silicon/30",
+        "lead/60",
+        "cuprocarbon/40"
+    ],
+research: {
+  parent: thermite-blender
+  objectives: [
+   cuprocarbon,
+   pyratite,
+]
+}
+}
