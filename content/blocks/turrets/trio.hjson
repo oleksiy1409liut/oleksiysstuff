@@ -63,7 +63,7 @@ research: {
   parent: quad
 objectives: [
   chromium,
-  silicon-stove,
-  graphite,
+  silicon,
+  cuprocarbon,
 ]
 }
