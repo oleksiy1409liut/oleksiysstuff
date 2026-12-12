@@ -6,7 +6,7 @@ squareSprite: false
 outlineColor: 36363C
 size: 2
 health: 870
-reload: 10
+reload: 9
 range: 200
 maxAmmo: 20
 ammoPerShot: 4
@@ -42,7 +42,7 @@ ammoTypes: {
     lifetime: 60
     width: 2
     height: 4
-    damage: 10
+    damage: 13
     trailColor: CBD97FFF
     trailParam: 1
     trailLength: 4
