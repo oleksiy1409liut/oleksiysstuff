@@ -1,0 +1,19 @@
+localizedName: Encircled
+description: Two bases of the bushark lay here, one is weaker and doesnt have a core, seize it first to unlock chromium and new technology with it.
+planet: mechara
+sector: 97
+research: {
+parent: division
+objectives: [
+  metaglass-oven,
+  quad,
+  metaglass,
+  cuprocarbon-wall-large
+  {
+  type: SectorComplete
+  preset: division
+  }
+]
+}
+difficulty: 4
+alwaysUnlocked: false
