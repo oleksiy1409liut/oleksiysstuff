@@ -15,8 +15,8 @@
         "items": {
             "items": [
               "silicon/30",
-              "cuprocarbon/20", 
-              "titanium/20",
+              "cuprocarbon/25", 
+              "chromium/30",
             ]
         }
     },
@@ -24,7 +24,7 @@
       "copper/120",
       "lead/80",
       "silicon/70",
-      "titanium/50"
+      "chromium/60"
     ],
     "category": "units",
     "research": "enhanced-constructor"
