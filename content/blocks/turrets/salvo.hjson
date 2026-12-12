@@ -1,0 +1,6 @@
+shoot: {
+  shots: 10
+  shotDelay: 1
+  }
+reload: 120
+inaccuracy: 8
