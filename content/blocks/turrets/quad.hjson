@@ -46,7 +46,7 @@ ammoTypes: {
     shrinkX: 0
     shrinkY: 0
     speed: 3.5
-    lifetime: 90
+    lifetime: 60
     width: 9
     height: 9
     damage: 16
@@ -63,8 +63,8 @@ ammoTypes: {
     absorbable: true
     shrinkX: 0
     shrinkY: 0
-    speed: 4
-    lifetime: 90
+    speed: 3.5
+    lifetime: 60
     width: 9
     height: 9
     damage: 45
