@@ -1,0 +1,9 @@
+    shoot: {
+      shots: 2
+      shotDelay: 2
+    }
+    inaccuracy: 5
+    reload: 100
+    shootEffect: hitFlameSmall
+  }
+}
