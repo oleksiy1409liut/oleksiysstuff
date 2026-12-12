@@ -44,9 +44,9 @@ ammoTypes: {
     height: 4
     damage: 10
     trailColor: CBD97FFF
-    trailParam: 2
-    trailLength: 4
-    trailWidth: 2
+    trailParam: 1
+    trailLength: 2
+    trailWidth: 1
     trailEffect: none
     status: pierced
     statusDuration: 30
