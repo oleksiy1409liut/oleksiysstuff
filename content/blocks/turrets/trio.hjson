@@ -19,18 +19,6 @@ drawer: {
   parts: [
     {
       type: RegionPart
-      suffix: -barrel
-      under: true
-      y: 0
-      moves: [
-        {
-          progress: recoil
-          y: -2.5
-        }
-      ]
-    }
-    {
-      type: RegionPart
       suffix: -side1
       x: 0.5
       moveY: 0
