@@ -1,5 +1,5 @@
-# Mandatory, defines the block as a multicrafter
-type: MultiCrafter
+
+type: GenericCrafter
 
 # You can define any block variable below, as long as it is supported by the game.
 name: "Spore Purplehouse"
@@ -15,6 +15,7 @@ consumes: {
   liquids: [
     water/0.5
   ]
+}
 outputItem: spore-pod/1
 craftTime: 120
 
