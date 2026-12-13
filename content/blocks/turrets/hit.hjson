@@ -1,0 +1,40 @@
+type: ItemTurret
+name: Hit
+description: Smaller version of the breach turret, fires beryllium at enemies.
+researchCostMultiplier: 0.1
+squareSprite: false
+outlineColor: 36363C
+size: 1
+health: 700
+reload: 20
+range: 160
+maxAmmo: 10
+recoil: 0.9
+rotateSpeed: 4.5
+shootSound: shootDuo
+
+ammoTypes: {
+  beryllium: {
+    type: BasicBulletType
+    absorbable: true
+    shrinkX: 0
+    shrinkY: 0
+    speed: 4
+    lifetime: 60
+    width: 4
+    height: 4
+    damage: 23
+    trailColor: CBD97FFF
+    trailParam: 2
+    trailLength: 2
+    trailWidth: 1
+    trailEffect: none
+    }
+  }
+
+requirements: [
+  beryllium/50
+  graphite/30
+]
+category: turret
+research: beryllium
