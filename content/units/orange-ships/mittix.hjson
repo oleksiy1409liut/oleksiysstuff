@@ -7,7 +7,7 @@ research: {
   research: pinix
 }
 armor: 2
-hitSize: 10
+hitSize: 18
 squareShape: false
 singleTarget: true
 omniMovement: true
