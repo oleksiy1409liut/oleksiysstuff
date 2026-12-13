@@ -38,7 +38,7 @@ weapons: [
           type: BasicBulletType
           lifetime: 60
           speed: 3.5
-          damage: 10
+          damage: 14
           status: pierced
           statusDuration: 30
         }
