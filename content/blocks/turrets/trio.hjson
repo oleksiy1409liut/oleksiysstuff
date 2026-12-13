@@ -29,6 +29,14 @@ drawer: {
         }
       ]
     }
+    {
+      type: RegionPart
+      x: 4
+      moveY: 0
+      rotation: 0
+      moveRot: -30
+      mirror: true
+    }
   ]
 }
 
