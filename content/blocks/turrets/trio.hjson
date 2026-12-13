@@ -38,6 +38,7 @@ drawer: {
       rotation: 0
       moveRot: -30
       mirror: false
+      under: false
     }
     {
       type: RegionPart
@@ -48,6 +49,7 @@ drawer: {
       rotation: 0
       moveRot: 30
       mirror: false
+      under: false
     }
   ]
 }
