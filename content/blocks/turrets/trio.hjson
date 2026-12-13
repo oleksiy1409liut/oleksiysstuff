@@ -8,8 +8,8 @@ size: 2
 health: 870
 reload: 9
 range: 200
-maxAmmo: 60
-ammoPerShot: 4
+maxAmmo: 20
+ammoPerShot: 1
 recoil: 0.8
 rotateSpeed: 4.2
 shootSound: shootDuo
