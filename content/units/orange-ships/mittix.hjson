@@ -28,10 +28,11 @@ weapons: [
         y: -1.5
         x: 0
         inaccuracy: 7
+        mirror: false
         rotate: false
         shoot: {
           shots: 4
-          shotDelay: 2
+          shotDelay: 4
         }
         bullet: {
           type: BasicBulletType
