@@ -21,7 +21,7 @@ drawer: {
       type: RegionPart
       suffix: -barrel
       under: true
-      y: 0.5
+      y: 2
       moves: [
         {
           progress: recoil
