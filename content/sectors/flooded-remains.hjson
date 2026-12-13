@@ -10,5 +10,6 @@ parent: encircled
   trio,
   chromium,
 ]
+}
 difficulty: 5
 alwaysUnlocked: false
