@@ -1,0 +1,38 @@
+# Mandatory, defines the block as a multicrafter
+type: MultiCrafter
+
+# You can define any block variable below, as long as it is supported by the game.
+name: "Spore Purplehouse"
+description: "Grows spores in small amounts by feeding them coal and water."
+size: 3
+itemCapacity: 40
+liquidCapacity: 200
+health: 500
+consumes: {
+  items: [
+    coal/1
+  ]
+  liquids: [
+    water/0.5
+  ]
+outputItem: spore-pod/1
+craftTime: 120
+
+# Back to the default game variables
+drawer: {
+  type: DrawMulti
+  drawers: [
+    {
+      type: DrawRegion
+      suffix: -bottom
+    }
+    {
+      type: DrawLiquidTile
+      drawLiquid: water
+      padding: 3
+    }
+  ]
+}
+
+requirements: ["cuprocarbon/50", "chromium/30", "silicon/40", "alumite/30"]
+category: "crafting"
