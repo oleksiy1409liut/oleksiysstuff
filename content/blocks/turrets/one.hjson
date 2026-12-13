@@ -6,12 +6,16 @@ squareSprite: false
 outlineColor: 36363C
 size: 1
 health: 250
-reload: 20
+reload: 37
 range: 160
 maxAmmo: 10
 recoil: 0.7
 rotateSpeed: 3.5
 shootSound: bang
+shoot: {
+shots: 2
+shotDelay: 2
+}
 
 ammoTypes: {
   alumite: {
