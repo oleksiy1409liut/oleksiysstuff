@@ -1,0 +1,14 @@
+localizedName: Flooded Remains
+description: You have found a rift in the planets atmosphere and have landed in this sector, defnd from the enemies and establish a base with production of materials.
+captureWave: 25
+planet: mechara
+sector: 484
+research: {
+parent: encircled
+  objectives: [
+  metaglass-oven,
+  trio,
+  chromium,
+]
+difficulty: 5
+alwaysUnlocked: false
