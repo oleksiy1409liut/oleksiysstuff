@@ -14,6 +14,7 @@ jsonRecipes: [
     {
         name: alumite-thermite
         localizedName: "Alumite Thermite"
+        craftTime: 60
         input: {
             items: ["sand/1", "coal/1", "alumite/1"]
             liquids: []
@@ -23,15 +24,21 @@ jsonRecipes: [
             items: ["pyratite/1"]
             heat: 1
         }
-        craftTime: 60  # = 3.5 seconds
-
-        # This recipe will be unlocked and the player unlocks this research
         unlocked: true
         craftEffect: smeltsmoke
     }
     {
         name: chromium-thermite
         localizedName: "Chromium Thermite"
+        craftTime: 90
+        unlocked: false
+        research: {
+     parent: oleksiyresprites-thermite-blender
+     requirements: [
+    chromium/100
+    cuprocarbon/25
+    ]
+    }
         input: {
             items: ["sand/2", "coal/1", "chromium/1"]
             liquids: []
@@ -41,10 +48,6 @@ jsonRecipes: [
             items: ["pyratite/2"]
             heat: 2
         }
-        craftTime: 90  # = 3.5 seconds
-
-        # This recipe will be unlocked and the player unlocks this research
-        unlocked: true
         craftEffect: smeltsmoke
     }
 ]
