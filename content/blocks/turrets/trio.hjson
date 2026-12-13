@@ -31,12 +31,23 @@ drawer: {
     }
     {
       type: RegionPart
-      suffix: -side
+      suffix: -side1
       x: 4
       moveY: 0
+      moveX: 2
       rotation: 0
       moveRot: -30
-      mirror: true
+      mirror: false
+    }
+    {
+      type: RegionPart
+      suffix: -side2
+      x: -4
+      moveY: 0
+      moveX: -2
+      rotation: 0
+      moveRot: 30
+      mirror: false
     }
   ]
 }
