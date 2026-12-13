@@ -1,0 +1,45 @@
+outlineColor: 252525FF
+type: flying
+name: Mittix
+  description: Light-medium ship that fires bursts of gunfire.
+research: {
+  parent: pinix
+  research: pinix
+}
+armor: 2
+hitSize: 10
+squareShape: false
+singleTarget: true
+omniMovement: true
+rotateSpeed: 3.5
+speed: 1.4
+flying: true
+health: 450
+range: 160
+engines: { 
+  0: {
+    y: -2
+    radius: 1.75
+   }
+}
+weapons: [
+      {
+        name: mittix-gun
+        y: -1.5
+        x: 0
+        inaccuracy: 7
+        rotate: false
+        shoot: {
+          shots: 4
+        }
+        bullet: {
+          type: BasicBulletType
+          lifetime: 60
+          speed: 3.5
+          damage: 10
+          status: pierced:
+          statusDuration: 30
+        }
+        reload: 90
+      }
+    ]
