@@ -37,7 +37,7 @@ weapons: [
           lifetime: 60
           speed: 3.5
           damage: 10
-          status: pierced:
+          status: pierced
           statusDuration: 30
         }
         reload: 90
