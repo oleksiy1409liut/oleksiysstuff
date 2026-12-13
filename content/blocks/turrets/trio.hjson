@@ -32,7 +32,7 @@ drawer: {
     {
       type: RegionPart
       suffix: -side1
-      x: 4
+      x: 0.5
       moveY: 0
       moveX: 2
       rotation: 0
@@ -43,7 +43,7 @@ drawer: {
     {
       type: RegionPart
       suffix: -side2
-      x: -4
+      x: -0.5
       moveY: 0
       moveX: -2
       rotation: 0
