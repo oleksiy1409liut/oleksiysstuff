@@ -70,10 +70,10 @@ requirements: [
 ]
 category: turret
 research: {
-  parent: quad
+  parent: oleksiysresprites-quad
 objectives: [
   chromium,
-  quad,
+  silicon,
   cuprocarbon,
 ]
 }
