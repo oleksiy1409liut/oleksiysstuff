@@ -37,3 +37,14 @@ drawer: {
 
 requirements: ["cuprocarbon/50", "chromium/30", "silicon/40", "alumite/30"]
 category: "crafting"
+research: {
+ parent: metaglass-oven
+ objectives: [
+   water,
+   chromium,
+  {
+  type: Sector complete
+  preset: m4-flooded-remains
+  }
+ ]
+}
