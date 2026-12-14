@@ -10,7 +10,7 @@ parent: ground-one
   silicate-furnace,
 {
 type: SectorComplete
-preset: ground-one
+preset: m2-division
 }
 ]
 }
