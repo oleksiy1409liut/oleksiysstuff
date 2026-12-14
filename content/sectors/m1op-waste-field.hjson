@@ -8,10 +8,10 @@ parent: ground-one
   objectives: [
   cuprocarbon-stove,
   silicate-furnace,
-{
-type: SectorComplete
-preset: m2-division
-}
+   {
+    type: SectorComplete
+    preset: m2-division
+   }
 ]
 }
 difficulty: 2
