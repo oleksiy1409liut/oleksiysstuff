@@ -31,7 +31,7 @@ parent: cuprocarbon-stove
  cuprocarbon,
   {
   type: SectorComplete
-  preset: waste-field
+  preset: m1op-waste-field
   }
 ]
 }
