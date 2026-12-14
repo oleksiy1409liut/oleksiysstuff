@@ -11,7 +11,7 @@ objectives: [
   cuprocarbon-wall-large
   {
   type: SectorComplete
-  preset: division
+  preset: m2-division
   }
 ]
 }
