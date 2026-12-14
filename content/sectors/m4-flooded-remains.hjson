@@ -12,7 +12,8 @@ parent: encircled
   {
   type: SectorComplete
   preset: m3-encircled
-]
+  }
+ ]
 }
 difficulty: 5
 alwaysUnlocked: false
