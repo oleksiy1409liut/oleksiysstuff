@@ -54,7 +54,7 @@ cuprocarbon,
 silicon,
 {
 type: OnSector
-preset: division
+preset: m2-division
 }
 ]
 }
