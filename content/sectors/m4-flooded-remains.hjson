@@ -9,6 +9,9 @@ parent: encircled
   metaglass-oven,
   trio,
   chromium,
+  {
+  type: SectorComplete
+  preset: m3-encircled
 ]
 }
 difficulty: 5
