@@ -8,12 +8,12 @@ mesh: [
     {
     type: NoiseMesh
     planet: gerra
-    divisions: 7
+    divisions: 5
     seed: 52
     radius: 1.100
     color1: bda000
     color2: 8bd121
-    octaves: 7
+    octaves: 5
     persistence: 0.6
     mag: 0.45
     }
@@ -35,7 +35,7 @@ cloudMesh: [
    type: HexSkyMesh
    planet: mechara
    seed: 3
-   speed: 0.6
+   speed: 0.5
    radius: 0.5
    divisions: 5
    color: a7f127
@@ -75,20 +75,20 @@ campaignRuleDefaults: {
 
 atmosphereRadIn: 0.02
 atmosphereRadOut: 0.3
-startSector: 1
+startSector: 0
 sectorSeed: 2
 sectorSize: 4
 parent: sun
 solarSystem: sun
 tidalLock: false
 orbitRadius: 45
-orbitTime: 6000
+orbitTime: 12000
 orbitSpacing: 1
 radius: 1.05
 
 prebuildBase: true
 clearSectorOnLose: true
-defaultCore: core-shard
+defaultCore: core-heart
 enemyBuildSpeedMultiplier: 0.5
 enemyCoreSpawnReplace: false
 updateLighting: false
