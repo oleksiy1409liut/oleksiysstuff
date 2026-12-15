@@ -24,12 +24,13 @@ alwaysUnlocked: true
 outlineColor: 4f7615
 weapons: [
   {
-    x: -4
-    y: -1
+    x: -5
+    y: 1
     mirror: false
     name: root-weapon
     ejectEffect: none
-    shootY: 1
+    under: true
+    shootY: 2
     reload: 40
     bullet: {
       collides: true
