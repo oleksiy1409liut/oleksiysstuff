@@ -15,6 +15,7 @@ mesh: [
     color2: 8bd121
     octaves: 7
     persistence: 0.8
+    mag: 0.45
     }
     {
     type: NoiseMesh
