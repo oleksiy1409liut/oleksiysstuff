@@ -8,13 +8,13 @@ mesh: [
     {
     type: NoiseMesh
     planet: gerra
-    divisions: 5
+    divisions: 7
     seed: 52
     radius: 1.100
     color1: bda000
     color2: 8bd121
-    octaves: 3
-    persistence: 1.1
+    octaves: 4
+    persistence: 0.8
     }
     {
     type: NoiseMesh
