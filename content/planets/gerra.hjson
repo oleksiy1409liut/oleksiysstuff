@@ -38,7 +38,7 @@ cloudMesh: [
    speed: 0.6
    radius: 0.6
    divisions: 5
-   color: 8bd121
+   color: a7f127
    octaves: 3
    persistence: 0.3
    scl: 1
