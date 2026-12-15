@@ -21,12 +21,12 @@ mesh: [
     planet: gerra
     divisions: 5
     seed: 5
-    radius: 1.15
+    radius: 1.1
     color1: a9ff29
     color2: 97e324
     octaves: 5
     persistence: 0.01
-    mag: 0.3
+    mag: 0.45
     }
 ]
 cloudMesh: [
