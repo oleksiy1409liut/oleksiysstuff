@@ -40,6 +40,8 @@ weapons: [
       length: 3
       width: 2
       damage: 10
+      speed: 2.5
+      lifetime: 90
       backColor: 6e6f76
       frontColor: 8d8f9b
       buildingDamageMultiplier: 0.1
