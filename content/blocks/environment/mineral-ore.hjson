@@ -1,0 +1,6 @@
+type: OreBlock
+name: Mineral Ore
+itemDrop: mineral-chunk
+cost: 3
+variants: 2
+hardness: 1
