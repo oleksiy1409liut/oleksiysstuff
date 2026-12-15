@@ -1,0 +1,60 @@
+type: mech
+legCount: 4
+legSpeed: 0.23
+legForwardScl: 0.56
+legMoveSpace: 0.9
+stepSound: walkerStepTiny
+hovering: true
+groundLayer: 60
+name: Root
+description: A lower lifeform born of the core: heart, designed to protect and supply the heart with materials.
+health: 120
+armor: 1
+mineFloor: true
+mineWalls: true
+speed: 1.3
+hitSize: 8
+isEnemy: false
+mineSpeed: 3.5
+mineTier: 2
+buildSpeed: 1
+drag: 0.4
+itemCapacity: 25
+alwaysUnlocked: true
+outlineColor: 4f7615
+abilities: [
+  {
+    type: ShieldRegenFieldAbility
+    reload: 240
+    range: 80
+    amount: 4
+    max: 16
+  }
+]
+weapons: [
+  {
+    x: -4
+    y: -1
+    mirror: false
+    name: root-weapon
+    ejectEffect: none
+    shootY: 1
+    bullet: {
+      collides: true
+      collidesTiles: true
+      collidesAir: true
+      collidesGround: true
+      type: BasicBulletType
+      length: 3
+      width: 2
+      damage: 10
+      backColor: 6e6f76
+      frontColor: 8d8f9b
+      buildingDamageMultiplier: 0.1
+      pierceArmor: false
+      pierceCap: 1
+      hitEffect: none
+      despawnEffect: none
+    }
+  }
+]
