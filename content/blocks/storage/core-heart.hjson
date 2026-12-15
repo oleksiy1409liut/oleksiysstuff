@@ -7,6 +7,10 @@ requirements: [
 isFirstTier: true
 size: 3
 squareSprite: false
+pollutionPerTick: 0.04
+pollutionDamageThreshold: 30
+pollutionDamage: 10
+takesPollutionDamage: true
 alwaysUnlocked: true
 unitType: alpha
 health: 800
