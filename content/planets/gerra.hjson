@@ -21,7 +21,7 @@ mesh: [
     planet: gerra
     divisions: 5
     seed: 5
-    radius: 1.1
+    radius: 1.15
     color1: a9ff29
     color2: 97e324
     octaves: 5
@@ -82,7 +82,7 @@ tidalLock: false
 orbitRadius: 45
 orbitTime: 6000
 orbitSpacing: 1
-radius: 1
+radius: 1.05
 
 prebuildBase: true
 clearSectorOnLose: true
