@@ -1,0 +1,21 @@
+type: CoreBlock
+name: Core: Heart
+description: The heart of your species, can spread through went systems, needs maintenance and control of pollution it produces from processes.
+requirements: [
+ copper/700
+]
+isFirstTier: true
+size: 3
+squareSprite: false
+alwaysUnlocked: true
+unitType: alpha
+health: 800
+itemCapacity: 2000
+unitCapModifier: 9
+category: effect
+research: {
+  planet: gerra
+  root: true
+  name: Gerra
+  requiresUnlock: false
+}
