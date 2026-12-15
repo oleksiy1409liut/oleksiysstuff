@@ -1,0 +1,95 @@
+generator: "PlanetGenerator"
+localizedName: Gerra
+description: A mostly test planet that was modified by a force from within, now full of life. (pollution mod planet yay)
+accessible: true
+visible: true
+alwaysUnlocked: true
+mesh: [
+    {
+    type: NoiseMesh
+    planet: gerra
+    divisions: 5
+    seed: 52
+    radius: 1.100
+    color1: bda000
+    color2: 8bd121
+    octaves: 3
+    persistence: 1.1
+    }
+    {
+    type: NoiseMesh
+    planet: gerra
+    divisions: 5
+    seed: 1
+    radius: 1.15
+    color1: a9ff29
+    color2: 97e324
+    octaves: 5
+    persistence: 0.01
+    mag: 0.3
+    }
+]
+cloudMesh: [
+   {
+   type: HexSkyMesh
+   planet: mechara
+   seed: 3
+   speed: 0.45
+   radius: 0.4
+   divisions: 5
+   color: 686b7bbf
+   octaves: 3
+   persistence: 0.3
+   scl: 1
+   thresh: 0.4
+   }
+]
+
+allowCampaignRules: true
+allowLaunchLoadout: false
+allowLaunchSchematics: false
+allowLaunchToNumbered: true
+allowLegacyLaunchPads: false
+allowSectorInvasion: true
+allowSelfSectorLaunch: true
+
+iconColor: 98c1f5
+landCloudColor: e2effc60
+hasAtmosphere: true
+bloom: false
+
+rules: {
+ fog: true
+ staticFog: false
+ coreDestroyClear: true
+ onlyDepositCore: false
+}
+
+campaignRuleDefaults: {
+ fog: true
+ hideSpawns: false
+ rtsAI: true
+}
+
+atmosphereRadIn: 0.02
+atmosphereRadOut: 0.3
+startSector: 1
+sectorSeed: 2
+sectorSize: 4
+parent: sun
+solarSystem: sun
+tidalLock: false
+orbitRadius: 50
+orbitTime: 6000
+orbitSpacing: 1
+radius: 1.2
+
+prebuildBase: true
+clearSectorOnLose: true
+defaultCore: core-shard
+enemyBuildSpeedMultiplier: 0.5
+enemyCoreSpawnReplace: false
+updateLighting: false
+
+launchCandidates: [serpulo]
+itemWhitelist: []
