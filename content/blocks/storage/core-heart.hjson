@@ -2,7 +2,7 @@ type: CoreBlock
 name: Core: Heart
 description: The heart of your species, can spread through went systems, needs maintenance and control of pollution it produces from processes.
 requirements: [
- copper/700
+ mineral-chunk/700
 ]
 isFirstTier: true
 size: 3
@@ -12,7 +12,7 @@ pollutionDamageThreshold: 30
 pollutionDamage: 10
 takesPollutionDamage: true
 alwaysUnlocked: true
-unitType: alpha
+unitType: root
 health: 800
 itemCapacity: 2000
 unitCapModifier: 9
