@@ -1,5 +1,7 @@
 code parts i may have found or got from people to use in coding, these are examples:
 research objectives:
+
+```
   objectives: [
    copper,
    lead,
@@ -9,3 +11,14 @@ research objectives:
  }
 ]
 craftEffect: smeltsmoke
+```
+coolant for turrets:
+
+```
+coolant: {
+    type: ConsumeCoolant
+    allowGas: false
+    allowLiquid: true
+    amount: 0.1
+}
+```
