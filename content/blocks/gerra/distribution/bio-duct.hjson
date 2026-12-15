@@ -1,0 +1,18 @@
+type: Duct
+name: Bio Duct
+description: Also called the esophagus by ganderr, this organic part moves items through it by tissue movement.
+category: distribution
+alwaysUnlocked: true
+research: {
+  parent: core-heart
+    requirements: [
+    mineral-chunk/5
+    ]
+  }
+speed: 9
+health: 10
+bridgeReplacement: bridge-conveyor
+requirements: [
+  mineral-chunk/1
+]
+junctionReplacement: junction
