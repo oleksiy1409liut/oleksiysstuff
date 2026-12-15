@@ -35,7 +35,7 @@ cloudMesh: [
    planet: mechara
    seed: 3
    speed: 0.45
-   radius: 0.4
+   radius: 1.3
    divisions: 5
    color: 97e324
    octaves: 3
@@ -79,10 +79,10 @@ sectorSize: 4
 parent: sun
 solarSystem: sun
 tidalLock: false
-orbitRadius: 50
+orbitRadius: 45
 orbitTime: 6000
 orbitSpacing: 1
-radius: 1.2
+radius: 1
 
 prebuildBase: true
 clearSectorOnLose: true
