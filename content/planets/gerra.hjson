@@ -36,7 +36,7 @@ cloudMesh: [
    planet: mechara
    seed: 3
    speed: 0.6
-   radius: 0.9
+   radius: 0.6
    divisions: 5
    color: 8bd121
    octaves: 3
