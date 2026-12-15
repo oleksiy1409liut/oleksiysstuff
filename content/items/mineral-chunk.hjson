@@ -1,0 +1,14 @@
+{
+name: Mineral Chunk
+description: A chunk of minerals from the ground, can be reprocessed by the heart into organic buildings and more.
+cost: 1
+color: c3db20
+flammability: 0.0
+radioactivity: 0.0
+reactivity: 0.0
+hardness: 1
+explosiveness: 0
+research: {
+  parent: core-heart
+}
+}
