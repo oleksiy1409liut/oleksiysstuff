@@ -22,15 +22,6 @@ drag: 0.4
 itemCapacity: 25
 alwaysUnlocked: true
 outlineColor: 4f7615
-abilities: [
-  {
-    type: ShieldRegenFieldAbility
-    reload: 240
-    range: 80
-    amount: 4
-    max: 16
-  }
-]
 weapons: [
   {
     x: -4
@@ -39,6 +30,7 @@ weapons: [
     name: root-weapon
     ejectEffect: none
     shootY: 1
+    reload: 40
     bullet: {
       collides: true
       collidesTiles: true
