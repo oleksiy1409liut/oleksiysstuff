@@ -82,7 +82,7 @@ tidalLock: false
 orbitRadius: 65
 orbitTime: 3000
 orbitSpacing: 1
-radius: 1.2
+radius: 1.1
 
 prebuildBase: true
 clearSectorOnLose: true
