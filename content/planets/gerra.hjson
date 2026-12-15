@@ -13,7 +13,7 @@ mesh: [
     radius: 1.100
     color1: bda000
     color2: 8bd121
-    octaves: 4
+    octaves: 7
     persistence: 0.8
     }
     {
@@ -21,7 +21,7 @@ mesh: [
     planet: gerra
     divisions: 5
     seed: 5
-    radius: 1.2
+    radius: 1
     color1: a9ff29
     color2: 97e324
     octaves: 5
