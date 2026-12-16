@@ -20,6 +20,8 @@ engines: {
    1: {
     y: -8
     radius: 1.75
+    engineOffset: -7
+    engineSize: 1.6
    }
 }
 weapons: [
