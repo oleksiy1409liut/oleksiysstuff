@@ -19,9 +19,7 @@ range: 160
 engines: [
      {
     y: -8
-    radius: 2.75
-    engineOffset: -8.2
-    engineSize: 2.75
+    radius: 4
    }
 ]
 weapons: [
