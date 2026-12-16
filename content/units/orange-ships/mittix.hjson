@@ -18,7 +18,7 @@ health: 450
 range: 160
 engines: { 
   0: {
-    y: -5
+    y: -8
     radius: 2.75
    }
 }
