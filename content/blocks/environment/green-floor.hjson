@@ -1,4 +1,4 @@
 type: Floor
 name: Green Floor
 variants: 3
-pollutionAbsorption: 0.002
+#pollutionAbsorption: 0.002
