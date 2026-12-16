@@ -18,8 +18,8 @@ health: 130
 range: 100
 engines: { 
   0: {
-    y: -3
-    radius: 1.5
+    y: -4
+    radius: 1.75
    }
 }
 weapons: [
