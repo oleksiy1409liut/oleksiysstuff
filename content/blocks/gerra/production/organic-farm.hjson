@@ -18,7 +18,7 @@ craftTime: 90
 
 # grows: filtered rules, "what grows, on what it grows". Extra tiles after the first comma (or |) are all allowed.
 # The tile it grows on can be a floor, an ore or a static wall. growBlocks entries grow anywhere.
-grows: [oleksiysresprites-organic-ore, oleksiysresprites-soil-floor]
+grows: [oleksiyresprites-organic-ore, oleksiyresprites-soil-floor]
 
 growRange: 3                 # tiles from the block's center
 growCooldown: 240            # ticks of running between growths
