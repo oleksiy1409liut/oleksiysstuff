@@ -1,0 +1,17 @@
+name: Algae Water
+description: Water thats grown full of algae and bacteria on Gerra, can be used in growth of plants.
+heatCapacity: 0.2
+viscosity: 0.05
+explosiveness: 0.0
+temperature: 0.2
+coolant: false
+gas: false
+color: a9ff29
+flammability: 0.05
+gasColor: a9ff29
+barColor: a9ff29
+incinerable: false
+lightColor: a9ff29
+research: {
+ parent: core-heart
+}
