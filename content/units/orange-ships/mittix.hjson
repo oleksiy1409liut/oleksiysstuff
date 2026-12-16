@@ -16,14 +16,14 @@ speed: 1.4
 flying: true
 health: 450
 range: 160
-engines: { 
-  1: {
+engines: [
+     {
     y: -8
     radius: 2.75
     engineOffset: -8.2
     engineSize: 2.75
    }
-}
+]
 weapons: [
       {
         name: mittix-gun
