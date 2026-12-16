@@ -1,0 +1,15 @@
+type: Conduit
+name: Bio Pipe
+description: Also called the trachea by ganderr, it moves liquids around by shifting height inside to make them flow.
+category: liquid
+research: core-heart
+requirements: [
+  mineral-chunk/1
+]
+health: 15
+leaks: false
+junctionReplacement: copper-wall
+bridgeReplacement: copper-wall
+underBullets: true
+researchCostMultiplier: 0.1
+liquidCapacity: 20
