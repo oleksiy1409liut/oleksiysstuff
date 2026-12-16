@@ -24,9 +24,6 @@ drawer: {
   type: DrawMulti
   drawers: [
     {
-    type: drawDefault
-    }
-    {
       type: DrawRegion
       suffix: -bottom
     }
@@ -34,6 +31,9 @@ drawer: {
       type: DrawLiquidTile
       drawLiquid: water
       padding: 3
+    }
+    {
+      type: DrawDefault
     }
   ]
 }
