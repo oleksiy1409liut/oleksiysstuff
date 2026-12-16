@@ -5,3 +5,4 @@ liquidMultiplier: 1.2
 isLiquid: true
 cacheLayer: water
 shallow: false
+drownTime: 600
