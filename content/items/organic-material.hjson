@@ -1,0 +1,14 @@
+{
+name: Organic Material
+description: Material made from mostly organic compounds, easily shapeable and generally harvested from plants.
+cost: 1
+color: 73ad1c
+flammability: 0.2
+radioactivity: 0.0
+reactivity: 0.0
+hardness: 2
+explosiveness: 0
+research: {
+  parent: core-heart
+}
+}
