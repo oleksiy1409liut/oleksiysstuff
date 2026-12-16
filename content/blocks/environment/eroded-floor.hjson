@@ -1,4 +1,4 @@
 type: Floor
 name: Eroded Floor
 variants: 2
-pollutionAbsorption: 0.001
+#pollutionAbsorption: 0.001
