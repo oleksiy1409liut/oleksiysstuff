@@ -1,6 +1,6 @@
 type: Floor
 name: Deep Algaic Water
-liquidDrop: water
+liquidDrop: algae-water
 liquidMultiplier: 1.2
 isLiquid: true
 cacheLayer: water
