@@ -1,5 +1,6 @@
-type: TileGrower
-name: "Organic Farm"
+USELESS BECAUSE POLLUTION LIB IS BROKEN
+#type: TileGrower
+#name: "Organic Farm"
 description: "Sprinkles soil to grow organic material on it."
 category: crafting
 size: 2
