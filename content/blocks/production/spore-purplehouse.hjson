@@ -24,6 +24,9 @@ drawer: {
   type: DrawMulti
   drawers: [
     {
+    type: drawDefault
+    }
+    {
       type: DrawRegion
       suffix: -bottom
     }
