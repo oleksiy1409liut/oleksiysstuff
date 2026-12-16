@@ -5,7 +5,7 @@ hasLiquids: false
 size: 2
 itemCapacity: 10
 tier: 2
-drillTime: 100
+drillTime: 300
 drawMineItem: false
 alwaysUnlocked: true
 requirements: [
