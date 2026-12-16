@@ -52,7 +52,7 @@ ammoTypes: {
     lifetime: 60
     width: 2
     height: 4
-    damage: 13
+    damage: 20
     trailColor: CBD97FFF
     trailParam: 1
     trailLength: 4
