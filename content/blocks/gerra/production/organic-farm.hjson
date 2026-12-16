@@ -14,7 +14,7 @@ craftTime: 90
 
 # soil grows anywhere in range
 # organic ore grows only on soil: ONE quoted string, "what grows, on what"
-grows: ["oleksiyresprites-organic-ore, oleksiyresprites-soil-floor"]
+grows: ["organic-ore, soil-floor"]
 
 growRange: 3
 growCooldown: 240
