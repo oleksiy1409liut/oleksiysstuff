@@ -1,0 +1,22 @@
+name: Organic Harvester
+description: Harvests material from the ground by spraying weak acid on it to collect it.
+type: Drill
+hasLiquids: false
+size: 2
+itemCapacity: 10
+tier: 2
+drillTime: 100
+drawMineItem: false
+alwaysUnlocked: true
+requirements: [
+  mineral-chunk/10
+  organic-material/5
+]
+category: production
+research: {
+  parent: core-heart
+  requirements: [
+    mineral-chunk/20
+    organic-material/20
+  ]
+    }
