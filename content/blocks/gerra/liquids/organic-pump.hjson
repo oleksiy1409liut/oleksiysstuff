@@ -1,0 +1,12 @@
+type: Pump
+name: Organic Pump
+description: Uses tissue movement to pump liquid under it.
+size: 2
+category: liquid
+squareSprite: false
+research: core-heart
+requirements: [
+  mineral-chunk/10
+]
+pumpAmount: 0.1
+researchCostMultiplier: 0.1
