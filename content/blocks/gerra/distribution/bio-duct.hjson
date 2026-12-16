@@ -3,9 +3,9 @@ name: Bio Duct
 description: Also called the esophagus by ganderr, this organic part moves items through it by tissue movement.
 category: distribution
 alwaysUnlocked: true
-pollutionDamage: 1
-pollutionDamageThreshold: 15
-takesPollutionDamage: true
+#pollutionDamage: 1
+#pollutionDamageThreshold: 15
+#takesPollutionDamage: true
 research: {
   parent: core-heart
     requirements: [
