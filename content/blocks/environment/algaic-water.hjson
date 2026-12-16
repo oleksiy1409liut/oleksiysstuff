@@ -3,6 +3,6 @@ name: Algaic Water
 liquidDrop: water
 liquidMultiplier: 1
 isLiquid: true
-cacheLayer: water
+cacheLayer: algae-water
 shallow: true
 variants: 2
