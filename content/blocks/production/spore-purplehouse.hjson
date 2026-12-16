@@ -27,13 +27,13 @@ drawer: {
     type: drawDefault
     }
     {
+      type: DrawRegion
+      suffix: -bottom
+    }
+    {
       type: DrawLiquidTile
       drawLiquid: water
       padding: 3
-    }
-    {
-      type: DrawRegion
-      suffix: -bottom
     }
   ]
 }
