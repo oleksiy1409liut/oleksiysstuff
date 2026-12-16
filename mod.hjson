@@ -11,4 +11,4 @@ minGameVersion: 154
 version: "0.22"
 displayName: "oleksiy's stuff"
 subtitle: "scientists reveal the hi"
-dependencies: [multicrafter, pollution]
+dependencies: [multicrafter]
