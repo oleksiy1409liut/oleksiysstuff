@@ -1,0 +1,7 @@
+type: Floor
+name: Deep Algaic Water
+liquidDrop: water
+liquidMultiplier: 1.2
+isLiquid: true
+cacheLayer: water
+shallow: false
