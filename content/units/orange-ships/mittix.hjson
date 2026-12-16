@@ -17,7 +17,7 @@ flying: true
 health: 450
 range: 160
 engines: { 
-   {
+  1: {
     y: -8
     radius: 2.75
    }
