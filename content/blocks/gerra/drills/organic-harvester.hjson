@@ -1,7 +1,8 @@
 name: Organic Harvester
 description: Harvests material from the ground by spraying weak acid on it to collect it.
 type: Drill
-hasLiquids: false
+hasLiquids: fals
+squareSprite: false
 size: 2
 itemCapacity: 10
 tier: 2
