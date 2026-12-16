@@ -4,7 +4,7 @@ description: "Sprinkles soil to grow organic material on it."
 category: crafting
 size: 2
 requirements: [mineral-chunk/20]
-pollutionPerTick: -0.005
+#pollutionPerTick: -0.005
 squareSprite: false
 
 consumes: {
