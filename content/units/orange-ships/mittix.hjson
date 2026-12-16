@@ -20,6 +20,7 @@ engines: [
      {
     y: -8
     radius: 4
+    rotation: -90
    }
 ]
 weapons: [
