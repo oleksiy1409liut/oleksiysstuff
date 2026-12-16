@@ -1,6 +1,3 @@
-# Put in a JSON/HJSON mod at content/blocks/moss-grower.hjson
-# hjson note: a value written without quotes runs to the end of the line, so inside {a, b} on one line quote text values.
-# Needs a sprite named moss-grower.png (2x2 blocks = 64x64) in the mod's sprites/blocks folder.
 type: TileGrower
 name: "Organic Farm"
 description: "Sprinkles soil to grow organic material on it."
@@ -12,20 +9,14 @@ pollutionPerTick: -0.005
 consumes: {
   items: []
   liquids: [algae-water/0.1]
-  pollution: 0.01           
 }
 craftTime: 90
 
-# grows: filtered rules, "what grows, on what it grows". Extra tiles after the first comma (or |) are all allowed.
-# The tile it grows on can be a floor, an ore or a static wall. growBlocks entries grow anywhere.
-grows: [oleksiyresprites-organic-ore, oleksiyresprites-soil-floor]
+# soil grows anywhere in range
+# organic ore grows only on soil: ONE quoted string, "what grows, on what"
+grows: ["oleksiyresprites-organic-ore, oleksiyresprites-soil-floor"]
 
-growRange: 3                 # tiles from the block's center
-growCooldown: 240            # ticks of running between growths
-growAmount: 1                # things per growth
-growRandom: true            # false = spread outward from itself; true = anywhere in range
-
-# optional outputs besides outputItems / outputLiquids:
-# powerProduction: 0.5       # power per tick
-# heatOutput: 4              # heat for adjacent heat-using blocks
-# pollutionPerTick: -0.05    # negative removes pollution while running
+growRange: 3
+growCooldown: 240
+growAmount: 1
+growRandom: true
