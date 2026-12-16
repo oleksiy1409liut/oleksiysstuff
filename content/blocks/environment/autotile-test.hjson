@@ -1,0 +1,5 @@
+type: Floor
+name: Autotile Test
+itemDrop: alumite
+cost: 1
+variants: 1
