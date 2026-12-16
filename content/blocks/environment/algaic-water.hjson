@@ -1,8 +1,8 @@
 type: Floor
 name: Algaic Water
-liquidDrop: water
+liquidDrop: algae-water
 liquidMultiplier: 1
 isLiquid: true
-cacheLayer: algae-water
+cacheLayer: water
 shallow: true
 variants: 2
