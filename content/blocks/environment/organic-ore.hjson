@@ -1,0 +1,6 @@
+type: OreBlock
+name: Organic Ore
+itemDrop: organic-material
+cost: 3
+variants: 1
+hardness: 2
