@@ -1,0 +1,11 @@
+type: PlanetaryItemLandingPad
+category: effect
+name: Planetary Landing Pad
+buildVisibility: shown
+requirements: [thorium/400, phase-fabric/300]
+size: 5
+itemCapacity: 100
+consumeLiquidAmount: -1
+alwaysUnlocked: false
+research: core-nucleus
+envEnabled: -1
