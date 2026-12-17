@@ -5,7 +5,7 @@ health: 700
 size: 3
 hasPower: true
 hasLiquids: true
-liquidCapacity: 
+liquidCapacity: 120
 powerProduction: 5
 itemDuration: 120
 
