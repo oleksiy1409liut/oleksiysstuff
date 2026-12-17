@@ -5,6 +5,7 @@ sector: 277
 research: {
 parent: ground-one
 objectives: [
+  parent: m1-ground-one
   cuprocarbon,
   silicate-furnace,
   {
