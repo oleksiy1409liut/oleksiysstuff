@@ -1,0 +1,73 @@
+generator: "PlanetGenerator"
+localizedName: Thei
+description: Forgotten.
+accessible: false
+visible: true
+alwaysUnlocked: true
+mesh: [
+      {
+    "type": "NoiseMesh",
+    "seed": 5,
+    "divisions": 6,
+    "radius": 0.6,
+    "octaves": 3,
+    "persistence": 0.55,
+    "scale": 5,
+    "mag": 1,
+    "color1": "#623c35",
+    "color2": "#432a3b",
+    "colorOct": 6,
+    "colorPersistence": 0.6,
+    "colorScale": 0.38,
+    "colorThreshold": 0.5
+      }
+]
+
+allowCampaignRules: false
+allowLaunchLoadout: false
+allowLaunchSchematics: false
+allowLaunchToNumbered: true
+allowLegacyLaunchPads: false
+allowSectorInvasion: true
+allowSelfSectorLaunch: true
+
+iconColor: 98c1f5
+landCloudColor: e2effc60
+hasAtmosphere: false
+bloom: true
+
+rules: {
+ fog: false
+ staticFog: false
+ coreDestroyClear: true
+ onlyDepositCore: false
+}
+
+campaignRuleDefaults: {
+ fog: false
+ hideSpawns: false
+ rtsAI: true
+}
+
+atmosphereRadIn: 0.02
+atmosphereRadOut: 0.3
+startSector: 1
+sectorSeed: 2
+sectorSize: 1
+parent: sun
+solarSystem: sun
+tidalLock: false
+orbitRadius: 90
+orbitTime: 30000
+orbitSpacing: 1
+radius: 1.1
+
+prebuildBase: true
+clearSectorOnLose: true
+defaultCore: core-shard
+enemyBuildSpeedMultiplier: 0.5
+enemyCoreSpawnReplace: false
+updateLighting: false
+
+launchCandidates: []
+itemWhitelist: []
