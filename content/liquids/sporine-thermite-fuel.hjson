@@ -1,6 +1,5 @@
 name: Sporine-Thermite Fuel
 description: Made from dissolving pyratite and pore pods in water, great for interplanetary fuel.
-databaseCategory: fuel
 heatCapacity: 0.1
 viscosity: 0.2
 explosiveness: 0.0
