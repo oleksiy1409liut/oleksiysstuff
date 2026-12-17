@@ -22,3 +22,9 @@ coolant: {
     amount: 0.1
 }
 ```
+```
+{
+    type: DrawArcSmelt
+    color: anuke makes this do nothing
+}
+```
