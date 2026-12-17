@@ -4,7 +4,7 @@ captureWave: 25
 planet: mechara
 sector: 484
 research: {
-parent: encircled
+parent: m3-encircled
   objectives: [
   metaglass-oven,
   trio,
