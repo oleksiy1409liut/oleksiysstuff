@@ -4,7 +4,7 @@ captureWave: 11
 planet: mechara
 sector: 507
 research: {
-parent: ground-one
+parent: m3-encircled
   objectives: [
   metaglass-oven,
   chromium,
