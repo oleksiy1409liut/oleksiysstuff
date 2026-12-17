@@ -1,0 +1,16 @@
+localizedName: Escapement
+description: You have escaped the containment facility into a lakeside with many resources to use, produce organic material and chloroplasts to continue, no hazards have been detected.
+captureWave: 1
+planet: gerra
+sector: 275
+research: {
+  parent: 1g-containment
+    objectives: [
+       {
+       type: SectorComplete
+       preset: 1g-containment
+       }
+      ]
+     }
+difficulty: 1
+alwaysUnlocked: false
