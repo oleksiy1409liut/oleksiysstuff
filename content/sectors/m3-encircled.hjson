@@ -3,8 +3,9 @@ description: Two bases of the bushark lay here, one is weaker and doesnt have a 
 planet: mechara
 sector: 97
 research: {
-parent: division
+parent: m2-division
 objectives: [
+  
   metaglass-oven,
   quad,
   metaglass,
