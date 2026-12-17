@@ -1,0 +1,53 @@
+
+type: GenericCrafter
+
+# You can define any block variable below, as long as it is supported by the game.
+name: "Organic Separator"
+description: "Separates organic material into chloroplasts using algae water."
+size: 3
+itemCapacity: 40
+liquidCapacity: 100
+health: 300
+consumes: {
+  items: [
+    organic-material/1
+  ]
+  liquids: [
+    algae-water/0.2
+  ]
+}
+outputItem: chloroplast/2
+craftTime: 120
+
+# Back to the default game variables
+drawer: {
+  type: DrawMulti
+  drawers: [
+    {
+      type: DrawRegion
+      suffix: -bottom
+    }
+    {
+      type: DrawLiquidTile
+      drawLiquid: algae-water
+      padding: 3
+    }
+    {
+      type: DrawDefault
+    }
+  ]
+}
+
+requirements: ["mineral-chunk/30", "organic-material/10"]
+category: "crafting"
+research: {
+ parent: organic-harvester
+ objectives: [
+   algae-water,
+   organic-material,
+  {
+  type: Sector complete
+  preset: 1g-containment
+  }
+ ]
+}
