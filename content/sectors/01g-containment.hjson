@@ -1,0 +1,8 @@
+localizedName: Containment
+description: Your species has been landed on Gerra after being created on Mechara, fend off the enemies that will be sent in and produce the only reaource you can.
+captureWave: 3
+planet: gerra
+sector: 0
+research: core-heart
+difficulty: 1
+alwaysUnlocked: true
