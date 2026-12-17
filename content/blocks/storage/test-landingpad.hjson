@@ -1,9 +1,0 @@
-type: PlanetaryItemLandingPad
-category: effect
-buildVisibility: shown
-requirements: ["copper/600"]
-size: 5
-itemCapacity: 100
-consumeLiquidAmount: -1
-alwaysUnlocked: true
-envEnabled: -1
