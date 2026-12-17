@@ -1,0 +1,24 @@
+name: Small Core Receiver
+description: Links with the planets core to receive small amount of its energy, needs water coolant.
+type: ConsumeGenerator
+health: 700
+size: 3
+hasPower: true
+hasLiquids: true
+liquidCapacity: 
+powerProduction: 5
+itemDuration: 120
+
+consumes: {
+liquids: [
+  water/0.2
+]
+}
+category: power
+research: core-gear
+requirements: [
+copper/550
+cuprocarbon/400
+silicon/450
+chromium/275
+]
