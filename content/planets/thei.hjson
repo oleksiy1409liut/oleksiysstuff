@@ -3,7 +3,7 @@ localizedName: Thei
 description: Forgotten.
 accessible: false
 visible: true
-alwaysUnlocked: true
+alwaysUnlocked: false
 mesh: [
       {
     "type": "NoiseMesh",
