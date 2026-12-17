@@ -1,0 +1,18 @@
+localizedName: Remnant
+description: (OPTIONAL CONTENT) A small experiment field where spores have been mutated into something new, it will attack with the bushark for small amount of time, find the transmission log.
+captureWave: 11
+planet: mechara
+sector: 507
+research: {
+parent: ground-one
+  objectives: [
+  metaglass-oven,
+  chromium,
+   {
+    type: SectorComplete
+    preset: m3-encircled
+   }
+]
+}
+difficulty: 4
+alwaysUnlocked: false
