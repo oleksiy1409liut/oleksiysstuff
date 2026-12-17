@@ -1,0 +1,4 @@
+type: Floor
+name: Dead Moss Floor
+variants: 3
+#pollutionAbsorption: 0.002
