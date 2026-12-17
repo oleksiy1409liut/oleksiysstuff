@@ -4,7 +4,7 @@ captureWave: 10
 planet: mechara
 sector: 101
 research: {
-parent: ground-one
+parent: m1-ground-one
   objectives: [
   cuprocarbon-stove,
   silicate-furnace,
