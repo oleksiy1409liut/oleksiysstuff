@@ -28,7 +28,7 @@ weapons: [
     rotate: true
     inaccuracy: 9
     rotateSpeed: 2.5
-    shootY: 10
+    shootY: 20
     reload: 120
     recoil: 1
     shootSound: shoot
