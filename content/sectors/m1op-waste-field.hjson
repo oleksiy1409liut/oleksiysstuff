@@ -1,7 +1,7 @@
 localizedName: Waste Field
 description: (OPTIONAL CONTENT) One of the dumping fields of the residents of this planet, recover the ruins and use the waste here to build production, the enemies dont seem to care about you being here so dont expect big attacks.
 captureWave: 10
-planet: mechara
+planet: 1-mechara
 sector: 101
 research: {
 parent: m1-ground-one
