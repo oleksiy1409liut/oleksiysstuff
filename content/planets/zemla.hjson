@@ -48,7 +48,7 @@ mesh: [
     "octaves": 7,
     "persistence": 0.45,
     "scale": 0.5,
-    "thresh": 0.55
+    "thresh": 0.43
   }
 allowCampaignRules: false
 allowLaunchLoadout: false
