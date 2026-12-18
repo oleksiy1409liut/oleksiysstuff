@@ -37,6 +37,7 @@ mesh: [
       "colorScale": 0.38,
       "colorThreshold": 0.5
     }
+]
   "cloudMesh": {
     "type": "HexSkyMesh",
     "seed": 1,
@@ -49,7 +50,6 @@ mesh: [
     "scale": 0.5,
     "thresh": 0.4
   }
-]
 allowCampaignRules: false
 allowLaunchLoadout: false
 allowLaunchSchematics: false
