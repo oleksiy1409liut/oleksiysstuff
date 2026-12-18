@@ -13,10 +13,10 @@ alwaysUnlocked: true
 unitType: alpha
 health: 1200
 itemCapacity: 2800
-unitCapModifier: 6
+unitCapModifier: 8
 category: effect
 research: {
-  planet: mechara
+  planet: 1-mechara
   root: true
   name: Mechara
   requiresUnlock: false
