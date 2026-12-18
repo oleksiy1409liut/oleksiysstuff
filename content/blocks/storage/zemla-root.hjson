@@ -1,0 +1,19 @@
+type: CoreBlock
+name: Zemla Root
+description: The root of the Zemla planet research tree.
+buildVisibility: InEditor
+requirements: []
+isFirstTier: true
+size: 3
+squareSprite: false
+alwaysUnlocked: true
+unitType: alpha
+itemCapacity: 67
+unitCapModifier: 67
+category: effect
+research: {
+  planet: 3-zemla
+  root: true
+  name: Zemla
+  requiresUnlock: false
+}
