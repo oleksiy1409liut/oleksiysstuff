@@ -3,17 +3,17 @@ localizedName: Herra
 description: Moon.
 accessible: false
 visible: true
-alwaysUnlocked: true
+alwaysUnlocked: false
 mesh: [
       {
     "type": "NoiseMesh",
     "seed": 76,
     "divisions": 6,
-    "radius": 0.3,
+    "radius": 0.6,
     "octaves": 3,
-    "persistence": 0.5,
+    "persistence": 0.55,
     "scale": 5,
-    "mag": 1.1,
+    "mag": 1,
     "color1": "#686b7b",
     "color2": "#3f4049",
     "colorOct": 6,
