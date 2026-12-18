@@ -1,7 +1,7 @@
 localizedName: Remnant
 description: (OPTIONAL CONTENT) A small experiment field where spores have been mutated into something new, it will attack with the bushark for small amount of time, find the transmission log.
 captureWave: 11
-planet: mechara
+planet: 1-mechara
 sector: 507
 research: {
 parent: m3-encircled
