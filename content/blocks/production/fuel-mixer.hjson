@@ -21,6 +21,7 @@
     outputLiquids: [sporine-thermite-fuel/1],
     craftTime: 120
     craftEffect: formsmoke
+research: core-shard
 
     size: 3,
     health: 600,
