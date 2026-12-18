@@ -5,7 +5,7 @@ accessible: true
 visible: true
 alwaysUnlocked: true
 mesh: [
-  "mesh": [
+  mesh: [
     {
       "type": "NoiseMesh",
       "seed": 5,
