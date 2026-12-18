@@ -7,7 +7,7 @@ alwaysUnlocked: true
   "mesh": [
     {
       "type": "NoiseMesh",
-      "seed": 5,
+      "seed": 8,
       "divisions": 5,
       "radius": 0.88,
       "octaves": 1,
@@ -23,7 +23,7 @@ alwaysUnlocked: true
     },
     {
       "type": "NoiseMesh",
-      "seed": 14,
+      "seed": 3,
       "divisions": 5,
       "radius": 0.91,
       "octaves": 6,
@@ -99,7 +99,7 @@ parent: 0-themelight
 solarSystem: 0-themelight
 tidalLock: true
 orbitRadius: 20
-orbitTime: 
+orbitTime: 7200
 orbitSpacing: 2
 radius: 0.9
 
