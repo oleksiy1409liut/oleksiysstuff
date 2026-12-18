@@ -1,10 +1,11 @@
 planets: [
   { name: sun, axis0: 0, axis120: 0 }
   { name: erekir, axis0: 5, axis120: 2 }
-  { name: oleksiyresprites-gerra, axis0: -5, axis120: 7, size: 1 }
-  { name: oleksiyresprites-thei, axis0: -10, axis120: 5, size: 1 }
+  { name: oleksiyresprites-2-gerra, axis0: -5, axis120: 7, size: 1 }
+  { name: oleksiyresprites-5-thei, axis0: -10, axis120: 5, size: 1 }
   { name: serpulo, axis0: -4, axis120: 1 }
-  { name: oleksiyresprites-herra, axis0: 5, axis120: 4, size: 1 }
-  { name: oleksiyresprites-zemla, axis0: 5, axis120: 5, size: 0.75 }
-  { name: oleksiyresprites-mechara, axis0: -5, axis120: -2, size: 1 }
+  { name: oleksiyresprites-4-herra, axis0: 5, axis120: 4, size: 1 }
+  { name: oleksiyresprites-3-zemla, axis0: 5, axis120: 5, size: 0.75 }
+  { name: oleksiyresprites-1-mechara, axis0: -5, axis120: -2, size: 1 }
+  {  name: oleksiyresprites-0-themelight, axis0: 100, axis120: -9 }
 ]
