@@ -1,5 +1,5 @@
 Events.on(ClientLoadEvent, e => {
-    const mine = Vars.content.planet("oleksiyresprites-mechara");
+    const mine = Vars.content.planet("oleksiyresprites-1-mechara");
 
     const allow = c => {
         // empty means "shown everywhere", so leave those alone
@@ -15,7 +15,7 @@ Events.on(ClientLoadEvent, e => {
     Log.info("All content added to " + mine.name);
 });
 Events.on(ClientLoadEvent, e => {
-    const mine = Vars.content.planet("oleksiyresprites-zemla");
+    const mine = Vars.content.planet("oleksiyresprites-3-zemla");
 
     const allow = c => {
         // empty means "shown everywhere", so leave those alone
