@@ -12,3 +12,4 @@ version: "0.22"
 displayName: "oleksiy's stuff"
 subtitle: "scientists reveal the hi"
 dependencies: [multicrafter, cosmic-out]
+contentOrder: ["zemla", "herra"]
