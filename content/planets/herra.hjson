@@ -1,0 +1,73 @@
+generator: "PlanetGenerator"
+localizedName: Herra
+description: Moon.
+accessible: false
+visible: true
+alwaysUnlocked: false
+mesh: [
+      {
+    "type": "NoiseMesh",
+    "seed": 76,
+    "divisions": 6,
+    "radius": 0.3,
+    "octaves": 3,
+    "persistence": 0.5,
+    "scale": 5,
+    "mag": 1.1,
+    "color1": "#686b7b",
+    "color2": "#3f4049",
+    "colorOct": 6,
+    "colorPersistence": 0.6,
+    "colorScale": 0.38,
+    "colorThreshold": 0.5
+      }
+]
+
+allowCampaignRules: false
+allowLaunchLoadout: false
+allowLaunchSchematics: false
+allowLaunchToNumbered: true
+allowLegacyLaunchPads: false
+allowSectorInvasion: true
+allowSelfSectorLaunch: true
+
+iconColor: 3f4049
+landCloudColor: e2effc60
+hasAtmosphere: false
+bloom: true
+
+rules: {
+ fog: false
+ staticFog: false
+ coreDestroyClear: true
+ onlyDepositCore: false
+}
+
+campaignRuleDefaults: {
+ fog: false
+ hideSpawns: false
+ rtsAI: true
+}
+
+atmosphereRadIn: 0.02
+atmosphereRadOut: 0.3
+startSector: 1
+sectorSeed: 2
+sectorSize: 1
+parent: zemla
+solarSystem: sun
+tidalLock: false
+orbitRadius: 20
+orbitTime: 6000
+orbitSpacing: 1
+radius: 0.4
+
+prebuildBase: true
+clearSectorOnLose: true
+defaultCore: core-shard
+enemyBuildSpeedMultiplier: 0.5
+enemyCoreSpawnReplace: false
+updateLighting: false
+
+launchCandidates: []
+itemWhitelist: []
