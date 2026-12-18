@@ -1,7 +1,7 @@
 planets: [
   { name: sun, axis0: 0, axis120: 0 }
   { name: erekir, axis0: 2, axis120: 0 }
-  { name: oleksiyresprites-gerra, axis0: -4, axis120: 2, size: 1 }
+  { name: oleksiyresprites-gerra, axis0: -5, axis120: 7, size: 1 }
   { name: oleksiyresprites-thei, axis0: -10, axis120: 5, size: 1 }
   { name: serpulo, axis0: -4, axis120: 1 }
   { name: oleksiyresprites-zemla, axis0: 6, axis120: 7, size: 0.9 }
