@@ -3,7 +3,7 @@ localizedName: Herra
 description: Moon.
 accessible: false
 visible: true
-alwaysUnlocked: false
+alwaysUnlocked: true
 mesh: [
       {
     "type": "NoiseMesh",
@@ -57,7 +57,7 @@ sectorSize: 1
 parent: zemla
 solarSystem: sun
 tidalLock: false
-orbitRadius: 20
+orbitRadius: 40
 orbitTime: 6000
 orbitSpacing: 1
 radius: 0.4
