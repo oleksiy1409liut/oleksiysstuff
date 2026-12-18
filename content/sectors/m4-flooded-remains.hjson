@@ -1,7 +1,7 @@
 localizedName: Flooded Remains
 description: You have found a rift in the planets atmosphere and have landed in this sector, defnd from the enemies and establish a base with production of materials.
 captureWave: 25
-planet: mechara
+planet: 1-mechara
 sector: 484
 research: {
 parent: m3-encircled
