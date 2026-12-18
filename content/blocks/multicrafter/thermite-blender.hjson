@@ -50,6 +50,29 @@ jsonRecipes: [
         }
         craftEffect: smeltsmoke
     }
+        {
+        name: beryllium-thermite
+        localizedName: "Beryllium Thermite"
+        craftTime: 100
+        unlocked: false
+        research: {
+     parent: oleksiyresprites-chromium-thermite
+     requirements: [
+    beryllium/100
+    alumite/250
+    ]
+    }
+        input: {
+            items: ["alumite/1", "coal/2", "beryllium/1"]
+            liquids: []
+            power: 0.75
+        }
+        output: {
+            items: ["pyratite/2"]
+            heat: 4
+        }
+        craftEffect: smeltsmoke
+    }
 ]
 
 drawer: [
