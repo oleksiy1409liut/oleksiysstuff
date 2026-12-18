@@ -1,7 +1,7 @@
 type: CoreBlock
 name: Zemla Root
 description: The root of the Zemla planet research tree.
-buildVisibility: InEditor
+buildVisibility: EditorOnly
 requirements: []
 isFirstTier: true
 size: 3
