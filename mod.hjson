@@ -13,4 +13,4 @@ version: "0.22"
 displayName: "Oleksiy's Stuff"
 subtitle: "Check out Zemla!"
 dependencies: [multicrafter, cosmic-out]
-contentOrder: ["zemla", "herra"]
+contentOrder: ["3-zemla", "4-herra"]
