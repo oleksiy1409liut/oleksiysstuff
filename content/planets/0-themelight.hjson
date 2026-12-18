@@ -5,6 +5,7 @@ localizedName: Themelight
 mesh: {
     # Mesh type. Self-explanatory.
     type: SunMesh
+    radius: 4
     # Noise property.
     divisions: 4
     # Noise property.
