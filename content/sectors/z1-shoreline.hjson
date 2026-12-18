@@ -13,7 +13,7 @@ parent: zemla-root
   }
   {
   type: SectorComplete
-  preset: salt-flats
+  preset: saltFlats
   }
  ]
 }
