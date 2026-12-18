@@ -1,11 +1,10 @@
 generator: "PlanetGenerator"
-localizedName: Thei
-description: Forgotten.
-accessible: false
+localizedName: Zemla
+description: Grown.
+accessible: true
 visible: true
-alwaysUnlocked: false
+alwaysUnlocked: true
 mesh: [
-   {
   "mesh": [
     {
       "type": "NoiseMesh",
@@ -52,7 +51,7 @@ mesh: [
     "scale": 0.5,
     "thresh": 0.4
   }
-
+]
 allowCampaignRules: false
 allowLaunchLoadout: false
 allowLaunchSchematics: false
