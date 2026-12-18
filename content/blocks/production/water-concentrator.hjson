@@ -16,10 +16,20 @@
 
     size: 2,
     health: 300,
+research: {
+  parent: metaglass-oven
+  objectives: [
+   metaglass,
+   water,
+   {
+   type: SectorComplete
+   preset: m3-encircled
+   }
+  ]
+ }
 
     requirements: [
         "cuprocarbon/30",
-        "lead/40",
         "metaglass/15",
         "silicon/25"
     ],
