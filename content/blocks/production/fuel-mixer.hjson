@@ -1,0 +1,33 @@
+{
+    type: "GenericCrafter",
+    category: "crafting",
+    name: "Fuel Mixer",
+    description: "Mixes spore pods and pyratite into tiny amounts of water to create sporine-thermite fuel.",
+    rotate: false,
+    rotateDraw: false,
+    squareSprite: false
+
+      "consumes": {
+         "items": [
+         spore-pod/3,
+         pyratite/2
+    ],
+          liquids: [
+         water/0.3
+    ],
+          power: 3
+  },
+
+    outputLiquids: [sporine-thermite-fuel/1],
+    craftTime: 120
+    craftEffect: formsmoke
+
+    size: 3,
+    health: 600,
+
+    requirements: [
+        "silicon/100",
+        "graphite/75",
+        "copper/120"
+    ],
+}
