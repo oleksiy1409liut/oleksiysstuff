@@ -1,0 +1,21 @@
+localizedName: Shoreline
+description: You landed on Zemla, fight off the air enemies to progress further.
+captureWave: 21
+planet: 3-zemla
+sector: 0
+research: {
+parent: zemla-root
+  objectives: [
+  chromium,
+  {
+  type: SectorComplete
+  preset: m5-flying-complex
+  }
+  {
+  type: SectorComplete
+  preset: salt-flats
+  }
+ ]
+}
+difficulty: 6
+alwaysUnlocked: false
