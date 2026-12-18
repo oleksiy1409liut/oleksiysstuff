@@ -1,8 +1,7 @@
 type: CoreBlock
 name: Zemla Root
 description: The root of the Zemla planet research tree.
-buildVisibility: EditorOnly
-requirements: []
+requirements: ["phase-fabric/67000"]
 isFirstTier: true
 size: 3
 squareSprite: false
