@@ -57,7 +57,7 @@ sectorSize: 1
 parent: zemla
 solarSystem: sun
 tidalLock: false
-orbitRadius: 10
+orbitRadius: 5
 orbitTime: 6000
 orbitSpacing: 1
 radius: 0.45
