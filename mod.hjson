@@ -2,14 +2,15 @@ name: "oleksiyresprites"
 description: 
 ''' 
 random additional stuff in the game, beta versions only, credits: nadir(twcash), small gubby(wolfsplays), gander(ganderr)
-does he know
+organic farm may return in pollution library: mobile fix.
 how to play mechara: you should atleats beat frozen forest or craters in serpulo and research everything there, without that a lot of progression will be hard and impossible.
 how to play gerra: its suggested to use a pc or you might envounter file corruption, otherwise you dont need to research anything else. (useless info rn i deleted pollution related code)
+how to play zemla: beat all of serpulo and maybe mechara too, its an optional planet that is good for its exotic resources.
 '''
 author: "oleskiy"
-minGameVersion: 154
+minGameVersion: 160
 version: "0.22"
-displayName: "oleksiy's stuff"
-subtitle: "scientists reveal the hi"
-dependencies: [multicrafter, cosmic-out]
+displayName: "Oleksiy's Stuff"
+subtitle: "Check out Zemla!"
+dependencies: [multicrafter, cosmic-out, multiblock]
 contentOrder: ["zemla", "herra"]
