@@ -1,0 +1,26 @@
+{
+    type: "GenericCrafter",
+    category: "crafting",
+    name: "Water Concentrator",
+    description: "Concentrates and filters water our of the atmosphere.",
+    liquidCapacity: 100
+
+      "consumes": {
+      power: 1
+      },
+      craftTime: 120
+
+    outputLiquids: [
+      water/0.15
+    ]
+
+    size: 2,
+    health: 300,
+
+    requirements: [
+        "cuprocarbon/30",
+        "lead/40",
+        "metaglass/15",
+        "silicon/25"
+    ],
+}
