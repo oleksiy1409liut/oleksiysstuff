@@ -25,7 +25,7 @@ mesh: [
       "type": "NoiseMesh",
       "seed": 14,
       "divisions": 5,
-      "radius": 0.91,
+      "radius": 0.9,
       "octaves": 6,
       "persistence": 0.1,
       "scale": 2.1,
@@ -41,14 +41,14 @@ mesh: [
   "cloudMesh": {
     "type": "HexSkyMesh",
     "seed": 1,
-    "speed": 0.6,
+    "speed": 0.75,
     "radius": 0.1,
     "divisions": 6,
     "color": "#e3e3e3bf",
     "octaves": 7,
     "persistence": 0.45,
     "scale": 0.5,
-    "thresh": 0.4
+    "thresh": 0.55
   }
 allowCampaignRules: false
 allowLaunchLoadout: false
