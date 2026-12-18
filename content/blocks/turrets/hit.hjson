@@ -13,7 +13,8 @@ recoil: 0.9
 rotateSpeed: 4.5
 shootSound: shootDuo
 drawer: {
-  base: reinforced-block-1
+  type: DrawTurret
+  basePrefix: reinforced-
 }
 
 ammoTypes: {
