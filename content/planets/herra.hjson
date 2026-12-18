@@ -9,7 +9,7 @@ mesh: [
     "type": "NoiseMesh",
     "seed": 76,
     "divisions": 6,
-    "radius": 0.6,
+    "radius": 0.4,
     "octaves": 3,
     "persistence": 0.55,
     "scale": 5,
@@ -60,7 +60,7 @@ tidalLock: false
 orbitRadius: 10
 orbitTime: 6000
 orbitSpacing: 1
-radius: 0.4
+radius: 0.45
 
 prebuildBase: true
 clearSectorOnLose: true
