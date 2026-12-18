@@ -18,7 +18,7 @@ itemCapacity: 2000
 unitCapModifier: 9
 category: effect
 research: {
-  planet: gerra
+  planet: 2-gerra
   root: true
   name: Gerra
   requiresUnlock: false
