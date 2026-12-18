@@ -4,9 +4,15 @@ buildVisibility: shown
 name: Planetary Launch Pad
 requirements: [copper/400, lead/300, chromium/200, cuprocarbon/400]
 size: 5
-itemCapacity: 100
-launchTime: 1200
-maxPath: 80
+itemCapacity: 200
+launchTime: 2400
+maxPath: 40
 alwaysUnlocked: false
 research: core-gear
 envEnabled: -1
+consumes: {
+  liquids: [
+   sporine-thermite-fuel/2
+]
+ power: 15
+}
