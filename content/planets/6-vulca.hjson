@@ -1,0 +1,114 @@
+generator: "PlanetGenerator"
+localizedName: Vulca
+description: A vast planet full of mountains and molten lava, home to unknown enemies.
+accessible: true
+visible: true
+alwaysUnlocked: true
+  "mesh": [
+    {
+      "type": "NoiseMesh",
+      "seed": 5,
+      "divisions": 5,
+      "radius": 0.88,
+      "octaves": 1,
+      "persistence": 0.55,
+      "scale": 5,
+      "mag": 1,
+      "color1": "#4d4e52",
+      "color2": "#2c2c2e",
+      "colorOct": 6,
+      "colorPersistence": 0.6,
+      "colorScale": 0.38,
+      "colorThreshold": 0.5
+    },
+    {
+      "type": "NoiseMesh",
+      "seed": 14,
+      "divisions": 5,
+      "radius": 0.91,
+      "octaves": 6,
+      "persistence": 0.1,
+      "scale": 2.1,
+      "mag": 0.4,
+      "color1": "#f67e00",
+      "color2": "#bf4200",
+      "colorOct": 3,
+      "colorPersistence": 0.6,
+      "colorScale": 0.38,
+      "colorThreshold": 0.5
+    }
+  ],
+  "cloudMesh": [
+    {
+      "type": "HexSkyMesh",
+      "seed": 1,
+      "speed": 0.6,
+      "radius": 0.1,
+      "divisions": 5,
+      "color": "#545873",
+      "octaves": 7,
+      "persistence": 0.45,
+      "scale": 0.6,
+      "thresh": 0.4
+    },
+    {
+      "type": "HexSkyMesh",
+      "seed": 5,
+      "speed": 0.6,
+      "radius": 0.15,
+      "divisions": 5,
+      "color": "#73789a",
+      "octaves": 7,
+      "persistence": 0.45,
+      "scale": 0.8,
+      "thresh": 0.4
+    }
+  ]
+allowCampaignRules: true
+allowLaunchLoadout: false
+allowLaunchSchematics: false
+allowLaunchToNumbered: true
+allowLegacyLaunchPads: false
+allowSectorInvasion: true
+allowSelfSectorLaunch: true
+
+iconColor: 464a61
+landCloudColor: e2effc60
+hasAtmosphere: true
+bloom: true
+
+rules: {
+ fog: false
+ staticFog: false
+ coreDestroyClear: true
+ onlyDepositCore: false
+}
+
+campaignRuleDefaults: {
+ fog: false
+ hideSpawns: false
+ rtsAI: true
+}
+
+atmosphereRadIn: 0.02
+atmosphereRadOut: 0.3
+startSector: 0
+sectorSeed: 3
+sectorSize: 4
+parent: 0-themelight
+solarSystem: 0-themelight
+tidalLock: true
+orbitRadius: 20
+orbitTime: 
+orbitSpacing: 2
+radius: 0.9
+
+prebuildBase: true
+clearSectorOnLose: true
+defaultCore: core-shard
+enemyBuildSpeedMultiplier: 0.5
+enemyCoreSpawnReplace: false
+updateLighting: false
+
+launchCandidates: []
+itemWhitelist: []
