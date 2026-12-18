@@ -54,7 +54,7 @@ atmosphereRadOut: 0.3
 startSector: 1
 sectorSeed: 2
 sectorSize: 1
-parent: zemla
+parent: 3-zemla
 solarSystem: sun
 tidalLock: false
 orbitRadius: 5
