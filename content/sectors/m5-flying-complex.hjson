@@ -1,0 +1,19 @@
+localizedName: Flying Complex
+description: A big base of the bushark that produces materials and flying units is here, you have shape for 2 cores, build flying tier 2 units and defeat the enemy.
+planet: mechara
+sector: 37
+research: {
+parent: m4-flooded-remains
+objectives: [
+  mittix,
+  trio,
+  gust,
+  water-concentrator,
+  {
+  type: SectorComplete
+  preset: m4-flooded-remains
+  }
+]
+}
+difficulty: 5
+alwaysUnlocked: false
