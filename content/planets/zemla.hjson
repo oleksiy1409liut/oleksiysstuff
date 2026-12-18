@@ -5,7 +5,6 @@ accessible: true
 visible: true
 alwaysUnlocked: true
 mesh: [
-  mesh: [
     {
       "type": "NoiseMesh",
       "seed": 5,
@@ -38,7 +37,6 @@ mesh: [
       "colorScale": 0.38,
       "colorThreshold": 0.5
     }
-  ]
   "cloudMesh": {
     "type": "HexSkyMesh",
     "seed": 1,
