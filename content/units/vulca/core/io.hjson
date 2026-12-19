@@ -15,7 +15,8 @@ buildSpeed: 1.2
 drag: 0.4
 itemCapacity: 35
 alwaysUnlocked: true
-outlineColor: 4f7615
+research: core-melt
+outlineColor: 242323
 weapons: [
   {
     x: 0
