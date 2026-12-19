@@ -32,6 +32,7 @@ weapons: [
           type: BasicBulletType
           lifetime: 60
           damage: 10
+          speed: 3
           width: 4
           length: 6
         }
