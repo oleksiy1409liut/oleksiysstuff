@@ -8,7 +8,7 @@ isFirstTier: true
 size: 3
 squareSprite: false
 alwaysUnlocked: true
-unitType: alpha
+unitType: io
 health: 1000
 itemCapacity: 4300
 unitCapModifier: 10
