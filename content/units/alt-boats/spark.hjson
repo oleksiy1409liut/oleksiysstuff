@@ -1,0 +1,38 @@
+outlineColor: 252525FF
+type: naval
+name: Spark
+  description: A light boat equipped with a small turret.
+research: {
+  parent: enhanced-constructor
+  research: enhanced-constructor
+}
+armor: 1
+hitSize: 12
+squareShape: false
+singleTarget: true
+omniMovement: false
+rotateSpeed: 3.5
+speed: 1.5
+flying: false
+health: 150
+range: 160
+weapons: [
+      {
+        name: spark-gun
+        y: 0
+        inaccuracy: 5
+        x: 0
+        rotate: true
+        shoot: {
+          shots: 6
+        }
+        bullet: {
+          type: BasicBulletType
+          lifetime: 60
+          damage: 10
+          width: 4
+          length: 6
+        }
+        reload: 120
+      }
+    ]
