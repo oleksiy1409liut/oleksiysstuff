@@ -1,0 +1,18 @@
+type: Duct
+name: Heatproof Duct
+description: Moves items through while protecting them from the heat of vulca.
+category: distribution
+alwaysUnlocked: true
+#research: {
+#  parent: 
+#    requirements: [
+#    mineral-chunk/5
+#    ]
+#  }
+speed: 7
+health: 10
+bridgeReplacement: bridge-conveyor
+#requirements: [
+#  mineral-chunk/1
+#]
+junctionReplacement: junction
