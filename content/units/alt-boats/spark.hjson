@@ -21,6 +21,8 @@ weapons: [
         name: spark-gun
         y: 0
         inaccuracy: 5
+        mirror: false
+        alternate: false
         x: 0
         rotate: true
         shoot: {
