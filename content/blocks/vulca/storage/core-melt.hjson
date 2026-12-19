@@ -1,0 +1,21 @@
+type: CoreBlock
+name: Core: Melt
+description: Made to withstand the heat of Vulca, relatively cheap.
+requirements: [
+ rock/1200
+]
+isFirstTier: true
+size: 3
+squareSprite: false
+alwaysUnlocked: true
+unitType: alpha
+health: 1000
+itemCapacity: 4300
+unitCapModifier: 10
+category: effect
+research: {
+  planet: 6-vulca
+  root: true
+  name: Vulca
+  requiresUnlock: false
+}
