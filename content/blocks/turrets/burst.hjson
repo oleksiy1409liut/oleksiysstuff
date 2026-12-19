@@ -1,0 +1,135 @@
+type: ItemTurret
+name: Burst
+description: An upgrade to salvo, fires bursts of shells at enemies.
+researchCostMultiplier: 0.1
+squareSprite: false
+outlineColor: 36363C
+size: 3
+health: 1000
+reload: 120
+range: 200
+maxAmmo: 30
+recoil: 0.9
+rotateSpeed: 3
+
+shoot: {
+  shots: 6
+  barrels: 2
+  spread: 6
+  firstShotDelay: 20
+  shotDelay: 3
+}
+    drawer: {
+      parts: [
+        {
+          type: RegionPart
+          mirror: true
+          x: -4
+          moves: {
+            +: [
+              {
+                type: PartMove
+                x: -1
+                rot: 20
+              }
+            ]
+          }
+          moveY: -2
+          moveX: -1
+          moveRot: 10
+        }
+        {
+          type: RegionPart
+          moveY: -4
+          layerOffset: -1
+        }
+      ]
+    }
+    shootSound: shootCleroi
+
+ammoTypes: {
+  graphite: {
+    type: BasicBulletType
+    absorbable: true
+    shrinkX: 0
+    shrinkY: 0
+    speed: 3.5
+    lifetime: 60
+    width: 11
+    height: 11
+    damage: 25
+    trailColor: CBD97FFF
+    trailParam: 2
+    trailLength: 10
+    trailWidth: 2
+    trailEffect: none
+    status: pierced
+    statusDuration: 60
+    }
+  plastanium: {
+    type: BasicBulletType
+    absorbable: true
+    shrinkX: 0
+    shrinkY: 0
+    speed: 4
+    lifetime: 70
+    width: 11
+    height: 11
+    damage: 50
+    trailColor: CBD97FFF
+    trailParam: 2
+    trailLength: 18
+    trailWidth: 2
+    trailEffect: none
+    status: slow
+    statusDuration: 120
+    }
+  pyratite: {
+    type: BasicBulletType
+    absorbable: true
+    shrinkX: 0
+    shrinkY: 0
+    speed: 4
+    lifetime: 90
+    width: 11
+    height: 11
+    damage: 30
+    trailColor: CBD97FFF
+    trailParam: 2
+    trailLength: 8
+    trailWidth: 2
+    trailEffect: none
+    status: melting
+    statusDuration: 30
+    }
+  thorium: {
+    type: BasicBulletType
+    absorbable: true
+    shrinkX: 0
+    shrinkY: 0
+    speed: 2.75
+    lifetime: 60
+    width: 11
+    height: 11
+    damage: 75
+    trailColor: CBD97FFF
+    trailParam: 2
+    trailLength: 12
+    trailWidth: 2
+    trailEffect: none
+    status: pierced
+    statusDuration: 90
+    }
+  }
+
+requirements: [
+  graphite/200
+  titanium/150
+  thorium/100
+]
+envRequired: 0
+envDisabled: 4
+category: turret
+research: {
+  parent: salvo
+    }
