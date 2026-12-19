@@ -1,0 +1,6 @@
+type: OreBlock
+name: Alumite Ore
+itemDrop: alumite
+cost: 3
+variants: 3
+hardness: 3
