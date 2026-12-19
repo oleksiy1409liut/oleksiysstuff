@@ -6,7 +6,7 @@ flying: true
 armor: 1
 mineFloor: true
 mineWalls: true
-speed: 1.4
+speed: 3.5
 hitSize: 12
 isEnemy: false
 mineSpeed: 7
