@@ -74,6 +74,7 @@ allowSelfSectorLaunch: true
 
 iconColor: 464a61
 landCloudColor: e2effc60
+atmosphereColor: ffa665
 hasAtmosphere: true
 bloom: true
 
