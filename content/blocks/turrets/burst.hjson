@@ -9,7 +9,7 @@ health: 1000
 reload: 120
 range: 200
 maxAmmo: 30
-recoil: 0.9
+recoil: 0.7
 rotateSpeed: 3
 inaccuracy: 10
 
