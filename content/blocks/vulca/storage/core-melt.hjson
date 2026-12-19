@@ -1,6 +1,6 @@
 type: CoreBlock
 name: Core: Melt
-description: Made to withstand the heat of Vulca, relatively cheap.
+description: Made to withstand the heat of Vulca, relatively cheap. (sprite made by logichive)
 requirements: [
  rock/1200
 ]
