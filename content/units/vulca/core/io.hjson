@@ -1,0 +1,50 @@
+type: fly
+name: Io
+description: A small flying unit from the core: melt, builds and mines things.
+health: 150
+flying: true
+armor: 1
+mineFloor: true
+mineWalls: true
+speed: 1.4
+hitSize: 12
+isEnemy: false
+mineSpeed: 7
+mineTier: 2
+buildSpeed: 1.2
+drag: 0.4
+itemCapacity: 35
+alwaysUnlocked: true
+outlineColor: 4f7615
+weapons: [
+  {
+    x: 0
+    y: 6
+    mirror: false
+    name: io-gun
+    ejectEffect: none
+    top: false
+    shootY: 2.5
+    reload: 60
+    bullet: {
+      collides: true
+      collidesTiles: true
+      collidesAir: true
+      collidesGround: true
+      type: BasicBulletType
+      length: 3
+      width: 4
+      damage: 12
+      speed: 2.5
+      lifetime: 60
+      backColor: 6e6f76
+      frontColor: 8d8f9b
+      buildingDamageMultiplier: 0.1
+      pierceArmor: false
+      pierceCap: 1
+      despawnEffect: coreBurn
+      hitEffect: coreBurn
+      shootEffect: lightningShoot
+    }
+  }
+]
