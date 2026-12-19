@@ -39,6 +39,15 @@ plans: [
         ]
         time: 900
     }
+    {
+        unit: spark
+        requirements: [
+            silicon/15
+            metaglass/15
+            cuprocarbon/10
+        ]
+        time: 900
+    }
 ]
 requirements: [
     cuprocarbon/60
