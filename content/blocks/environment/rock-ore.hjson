@@ -1,0 +1,6 @@
+type: OreBlock
+name: Rock Ore
+itemDrop: rock
+cost: 3
+variants: 2
+hardness: 1
