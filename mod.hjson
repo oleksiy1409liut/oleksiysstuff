@@ -12,5 +12,5 @@ minGameVersion: 160
 version: "0.22"
 displayName: "Oleksiy's Stuff"
 subtitle: "Check out Zemla!"
-dependencies: [multicrafter, cosmic-out]
+dependencies: [multicrafter, cosmic-out, multiblock]
 contentOrder: ["0-themelight", "3-zemla", "4-herra"]
