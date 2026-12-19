@@ -20,7 +20,7 @@ outlineColor: 242323
 weapons: [
   {
     x: 0
-    y: 6
+    y: 4
     mirror: false
     name: io-gun
     ejectEffect: none
