@@ -1,4 +1,4 @@
-type: fly
+type: flying
 name: Io
 description: A small flying unit from the core: melt, builds and mines things.
 health: 150
