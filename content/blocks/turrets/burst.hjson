@@ -24,25 +24,15 @@ shoot: {
       parts: [
         {
           type: RegionPart
+          suffix: -side
           mirror: true
           x: -4
-          moves: {
-            +: [
-              {
-                type: PartMove
-                x: -1
-                rot: 20
-              }
-            ]
-          }
-          moveY: -2
-          moveX: -1
-          moveRot: 10
         }
         {
           type: RegionPart
           moveY: -4
           layerOffset: -1
+          suffix: -under
         }
       ]
     }
