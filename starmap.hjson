@@ -7,7 +7,7 @@ planets: [
   { name: oleksiyresprites-4-herra, axis0: 5, axis120: 4, size: 1 }
   { name: oleksiyresprites-3-zemla, axis0: 5, axis120: 5, size: 0.75 }
   { name: oleksiyresprites-1-mechara, axis0: -5, axis120: -2, size: 1 }
-  {  name: oleksiyresprites-0-themelight, axis0: 100, axis120: -9, size: 3 }
-  {  name: oleksiyresprites-6-vulca, axis0: 105, axis120: -9, size: 0.9 }
-  {  name: oleksiyresprites-7-desurta, axis0: 109, axis120: -8, size: 1.1 }
+  {  name: oleksiyresprites-0-themelight, axis0: 100, axis120: -9 }
+  {  name: oleksiyresprites-6-vulca, axis0: 105, axis120: -90, size: 0.9 }
+  {  name: oleksiyresprites-7-desurta, axis0: 109, axis120: -80, size: 1.1 }
 ]
