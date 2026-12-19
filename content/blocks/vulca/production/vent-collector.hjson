@@ -1,0 +1,33 @@
+type: AttributeCrafter
+attribute: heat
+name: Vent Collector
+description: Collects hydrogen peroxide from vents in the ground.
+size: 3
+hasLiquids: true
+squareSprite: false
+outputLiquid: hydrogen-peroxide/0.2
+baseEfficiency: 0
+squareSprite: false
+minEfficiency: 1
+researchCostMultiplier: 0.5
+category: crafting
+research: core-melt
+requirements: [
+  rock/50
+]
+drawer: {
+  type: DrawMulti
+  drawers: [
+    {
+      type: DrawDefault
+    }
+    {
+      type: DrawRegion
+      suffix: -rotator
+      spinSprite: true
+      rotateSpeed: 0.8
+    }
+  ]
+}
+ambientSound: loopHum
+ambientSoundVolume: 0.1
