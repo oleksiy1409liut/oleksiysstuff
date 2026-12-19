@@ -28,6 +28,10 @@ drawer: {
       rotateSpeed: 3.5
       under: true
     }
+    {
+      type: DrawRegion
+      suffix: -top
+    }
   ]
 }
 ambientSound: loopHum
