@@ -1,0 +1,17 @@
+name: Hydrogen Peroxide
+description: Abundant under the surface of vulca, found in vents.
+heatCapacity: 0.1
+viscosity: 0.0
+explosiveness: 0.0
+temperature: 0.4
+coolant: true
+gas: false
+color: 8fafab
+flammability: 0.05
+gasColor: a6cfcf
+barColor: 8fafab
+incinerable: true
+lightColor: a6cfcf
+research: {
+parent: rock
+  }
