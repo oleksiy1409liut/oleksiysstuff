@@ -11,6 +11,7 @@ range: 200
 maxAmmo: 30
 recoil: 0.9
 rotateSpeed: 3
+inaccuracy: 10
 
 shoot: {
   shots: 6
