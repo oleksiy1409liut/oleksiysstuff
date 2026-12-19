@@ -1,0 +1,12 @@
+{
+name: Rock
+description: The main material on vulca, can only be mined in specific places.
+cost: 1
+color: 515151
+flammability: 0.0
+radioactivity: 0.0
+reactivity: 0.0
+hardness: 3
+explosiveness: 0
+research: copper
+}
