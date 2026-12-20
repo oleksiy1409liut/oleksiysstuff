@@ -8,7 +8,7 @@ mineFloor: true
 mineWalls: true
 speed: 3.5
 hitSize: 12
-isEnemy: false
+isEnemy: true
 mineSpeed: 7
 mineTier: 2
 buildSpeed: 1.2
