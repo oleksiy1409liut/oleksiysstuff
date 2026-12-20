@@ -1,0 +1,12 @@
+{
+name: Iron Chunk
+description: A secondary material on vulca, lightweight and strong, but is weak to corrosion.
+cost: 1
+color: 8d8f9b
+flammability: 0.0
+radioactivity: 0.0
+reactivity: 0.0
+hardness: 2
+explosiveness: 0
+research: rock
+}
