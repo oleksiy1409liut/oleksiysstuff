@@ -5,6 +5,7 @@ health: 300
 size: 2
 hasPower: true
 hasLiquids: true
+squareSprite: false
 liquidCapacity: 200
 powerProduction: 2
 itemDuration: 1200
