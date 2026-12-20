@@ -1,0 +1,40 @@
+{
+    type: "GenericCrafter",
+    category: "crafting",
+    name: "Steel Furnace",
+    description: "Forges steel out of iron chunks, carbonic parts of rock and power, requires hydrogen as catalyst.",
+    liquidCapacity: 100
+    itemCapacity: 90
+    squareSprite: false
+    size: 3
+
+      "consumes": {
+      liquids: [
+        hydrogen/0.1
+      ]
+      items: [
+        rock/1
+        iron-chunk/2
+      ]
+      power: 1.5
+      },
+      craftTime: 120
+      craftEffect: producesmoke
+
+    outputItem: steel-plate/3
+
+    health: 300,
+
+    requirements: [
+        rock/80
+        iron-chunk/50
+    ],
+research: {
+  parent: peroxide-separator
+  objectives: [
+   hydrogen,
+   hydrogen-fuel-cell,
+]
+requirements: [rock/200, iron-chunk/180]
+}
+}
