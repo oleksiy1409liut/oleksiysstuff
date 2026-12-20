@@ -9,6 +9,7 @@ research: excavator-drill
    liquids: [
      hydrogen-peroxide/0.1
   ]
+}
 requirements: [
   rock/30
   steel-plate/15
