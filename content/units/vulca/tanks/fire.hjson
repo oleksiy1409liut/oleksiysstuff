@@ -1,0 +1,51 @@
+outlineColor: 252525FF
+type: tank
+name: Fire
+  description: Tier 2 tanks with a burst rifle.
+research: {
+  parent: heat
+  research: heat
+}
+armor: 2
+hitSize: 16
+squareShape: true
+singleTarget: false
+omniMovement: false
+rotateMoveFirst: true
+rotateSpeed: 3
+speed: 1.05
+flying: false
+health: 560
+range: 160
+  shoot: {
+  shots: 12
+  shotDelay: 0
+    }
+weapons: [
+  {
+    name: fire-gun
+    mirror: false
+    top: false
+    x: 0
+    y: 0
+    layerOffset: 1
+    rotate: true
+    inaccuracy: 6
+    rotateSpeed: 3.5
+    shootY: 8
+    reload: 120
+    recoil: 0.2
+    shootSound: shoot
+    bullet: {
+      type: BasicBulletType
+    absorbable: false
+    shrinkY: 0
+    shrinkX: 0
+    speed: 2.5
+    lifetime: 90
+    height: 4
+    width: 2
+    damage: 15
+    }
+  }
+]
