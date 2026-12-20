@@ -4,7 +4,7 @@ captureWave: 10
 planet: 6-vulca
 sector: 0
 research: {
-parent: zemla-root
+parent: core-melt
   objectives: [
   core-gear,
   {
