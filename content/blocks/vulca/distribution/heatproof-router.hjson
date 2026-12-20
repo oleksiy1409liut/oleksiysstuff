@@ -1,0 +1,14 @@
+type: Router
+name: Heatproof Router
+description: Separates duct outputs.
+size: 1
+speed: 12
+health: 20
+itemCapacity: 3
+requirements: [
+  rock/4
+]
+squareSprite: false
+category: distribution
+research: heatproof-duct
+researchCostMultiplier: 0.5
