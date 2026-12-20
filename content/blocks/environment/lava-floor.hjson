@@ -1,0 +1,8 @@
+type: Floor
+name: Lava Liquid
+liquidDrop: lava
+liquidMultiplier: 1.1
+isLiquid: true
+cacheLayer: water
+shallow: false
+variants: 1
