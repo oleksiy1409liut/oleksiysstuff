@@ -1,0 +1,14 @@
+type: Junction
+name: Heatproof Junction
+description: Crosses 2 ducts in one spot.
+size: 1
+speed: 10
+health: 20
+itemCapacity: 3
+requirements: [
+  rock/5
+]
+squareSprite: false
+category: distribution
+research: heatproof-duct
+researchCostMultiplier: 0.5
