@@ -17,10 +17,10 @@ speed: 1.05
 flying: false
 health: 560
 range: 160
-  shoot: {
+  shoot: [
   shots: 12
   shotDelay: 0
-    }
+    ]
 weapons: [
   {
     name: fire-gun
