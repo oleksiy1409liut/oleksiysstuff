@@ -10,7 +10,8 @@ range: 140
 maxAmmo: 20
 recoil: 0.7
 rotateSpeed: 3.5
-shootSound: bang
+shootSound: shootCleroi
+inaccuracy: 8
 shoot: {
 shots: 6
 shotDelay: 2
