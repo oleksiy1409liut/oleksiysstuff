@@ -1,0 +1,20 @@
+type: Wall
+name: Small Rock Wall
+description: Wall made from Rock, weak.
+size: 1
+health: 325
+category: defense
+requirements: [
+  rock/6
+]
+squareSprite: false
+researchCostMultiplier: 0.5
+research: {
+parent: core-melt
+objectives: [
+  hale,
+]
+requiremenets: [
+rock/50
+]
+}
