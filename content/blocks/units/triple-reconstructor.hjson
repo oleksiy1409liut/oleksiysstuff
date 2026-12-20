@@ -1,7 +1,7 @@
 {
     "type": "Reconstructor",
     "name": "Triple Reconstructor",
-    "description": "Upgrades units created in the enhanced reconstructor to the third tier.",
+    "description": "Upgrades units created in the enhanced reconstructor to the third tier. (credits to ganderr for sprite)",
     "health": 2000,
     "size": 5,
     "constructTime": 2100,
