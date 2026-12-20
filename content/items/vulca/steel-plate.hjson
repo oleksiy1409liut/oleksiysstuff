@@ -1,0 +1,12 @@
+{
+name: Steel Plate
+description: Refined form of steel and carbon, way stronger than the unpure iron.
+cost: 1.5
+color: afb1bf
+flammability: 0.0
+radioactivity: 0.0
+reactivity: 0.0
+hardness: 2
+explosiveness: 0
+research: iron-chunk
+}
