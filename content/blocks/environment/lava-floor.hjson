@@ -1,6 +1,7 @@
 type: Floor
 name: Lava Liquid
 liquidDrop: lava
+drownTime: 240
 liquidMultiplier: 1.1
 isLiquid: true
 placeableOn: true
