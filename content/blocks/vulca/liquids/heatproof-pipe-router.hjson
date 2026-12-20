@@ -1,0 +1,15 @@
+type: LiquidRouter
+name: Heatproof Pipe Router
+description: Splits liquids into other pipes.
+size: 1
+solid: false
+underBullets: true
+health: 25
+liquidCapacity: 50
+category: liquid
+squareSprite: false
+research: heatproof-pipe
+requirements: [
+  rock/4
+]
+researchCostMultiplier: 0.5
