@@ -1,0 +1,16 @@
+type: WallCrafter
+name: Iron Grinder
+description: Grinds the gray walls of vulca into usable iron.
+size: 2
+category: production
+research: core-melt
+requirements: [
+  rock/20
+]
+drillTime: 240
+output: iron-chunk
+attribute: iron
+ambientSound: loopDrill
+ambientSoundVolume: 0.08
+alwaysUnlocked: true
+squareSprite: false
