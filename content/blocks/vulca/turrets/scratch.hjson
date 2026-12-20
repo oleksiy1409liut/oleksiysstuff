@@ -1,0 +1,70 @@
+type: ItemTurret
+name: Scratch
+description: The second turret on vulca, fires bullets of different materials at enemy ground targets.
+squareSprite: false
+outlineColor: 36363C
+size: 2
+health: 650
+reload: 60
+range: 170
+maxAmmo: 25
+recoil: 0.9
+targetsAir: false
+rotateSpeed: 4.5
+shootSound: shootScatter
+inaccuracy: 2
+shoot: {
+shots: 2
+shotDelay: 1
+}
+drawer: {
+  type: DrawTurret
+  basePrefix: vulca-
+}
+
+ammoTypes: {
+  rock: {
+    type: BasicBulletType
+    absorbable: true
+    shrinkX: 0
+    shrinkY: 0
+    speed: 4
+    lifetime: 60
+    width: 4
+    height: 4
+    damage: 12
+    backColor: 8d8f9b
+    frontColor: afb1bf
+    }
+  steel-plate: {
+    type: BasicBulletType
+    absorbable: true
+    shrinkX: 0
+    shrinkY: 0
+    speed: 3.75
+    lifetime: 50
+    width: 4
+    height: 4
+    damage: 20
+    backColor: 8d8f9b
+    frontColor: afb1bf
+    }
+  }
+
+requirements: [
+  rock/75
+  iron-chunk/50
+]
+category: turret
+research: {
+parent: hale
+  objectives: [
+  {
+  type: SectorComplete
+  preset: offworld
+  }
+  requirements: [
+    rock/250
+    iron-chunk/150
+  ]
+ }
