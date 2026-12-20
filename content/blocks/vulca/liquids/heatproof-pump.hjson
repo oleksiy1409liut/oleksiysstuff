@@ -1,0 +1,17 @@
+type: Pump
+name: Heatproof Pump
+description: Pumps liquids out of liquid tiles, needs hydrogen peroxide cooling.
+size: 2
+category: liquid
+squareSprite: false
+research: excavator-drill
+  consumes: {
+   liquids: [
+     hydrogen-peroxide/0.1
+  ]
+requirements: [
+  rock/30
+  steel-plate/15
+]
+pumpAmount: 0.1
+researchCostMultiplier: 0.1
