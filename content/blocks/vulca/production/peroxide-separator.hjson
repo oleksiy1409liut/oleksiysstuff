@@ -1,0 +1,38 @@
+{
+    type: "RectGenericCrafter",
+    category: "crafting",
+    name: "Peroxide Separator",
+    description: "Separates hydrogen peroxide into hydrogen and vents out the water.",
+    liquidCapacity: 100
+    squareSprite: false
+    shape: [
+      XXXX
+      XXXX
+    ]
+
+      "consumes": {
+      liquids: [
+        hydrogen-peroxide/0.2
+      ]
+      },
+      craftTime: 90
+      craftEffect: producesmoke
+
+    outputLiquids: [
+      hydrogen/0.4
+    ]
+
+    health: 300,
+
+    requirements: [
+        rock/65
+        iron-chunk/35
+    ],
+research: {
+  parent: core-melt
+  objectives: [
+   hydrogen-peroxide,
+]
+requirements: [rock/100, iron-chunk/80]
+}
+}
