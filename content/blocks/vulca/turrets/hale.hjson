@@ -18,7 +18,7 @@ shotDelay: 0.5
 }
 drawer: {
   type: DrawTurret
-  basePrefix: vulca-2
+  basePrefix: vulca-base-
 }
 
 ammoTypes: {
