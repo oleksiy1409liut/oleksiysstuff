@@ -61,7 +61,7 @@ parent: hale
   objectives: [
   {
   type: SectorComplete
-  preset: offworld
+  preset: v1-offworld
   }
   requirements: [
     rock/250
