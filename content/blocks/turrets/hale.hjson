@@ -16,6 +16,10 @@ shoot: {
 shots: 6
 shotDelay: 0.5
 }
+drawer: {
+  type: DrawTurret
+  basePrefix: vulca-
+}
 
 ammoTypes: {
   iron-chunk: {
