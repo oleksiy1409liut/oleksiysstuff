@@ -2,9 +2,7 @@ type: RectDrill
 name: Excavator Drill
 description: Works on vulca by using its long shape to spread heat out better.
 shape: [
-  X
-  X
-  X
+  XXX
 ]
 tier: 2
 drillTime: 300
