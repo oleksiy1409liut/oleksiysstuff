@@ -1,0 +1,15 @@
+type: PowerNode
+name: Iron Node
+description: Connects buildings over medium distances to power.
+size: 1
+squareSprite: false
+laserRange: 12
+maxNodes: 8
+health: 35
+requirements: [
+  iron-chunk/4
+  rock/2
+]
+category: power
+research: core-melt
+researchCostMultiplier: 0.5
