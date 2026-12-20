@@ -1,0 +1,35 @@
+name: Hydrogen Fuel Cell
+description: Burns hydrogen in a contained cell, needs iron for maintenance
+type: ConsumeGenerator
+health: 300
+size: 2
+hasPower: true
+hasLiquids: true
+liquidCapacity: 200
+powerProduction: 2
+itemDuration: 1200
+
+consumes: {
+liquids: [
+  hydrogen/0.3
+]
+  items: [
+   iron-chunk/1
+  ]
+}
+category: power
+research: {
+  parent: peroxide-separator
+    objectives: [
+     hydrogen,
+     hydrogen-peroxide,
+    {
+    type: SectorComplete
+    preset: v1-offworld
+    }
+  ]
+}
+requirements: [
+  rock/60
+  iron-chunk/40
+]
