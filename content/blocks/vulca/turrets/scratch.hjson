@@ -63,6 +63,7 @@ parent: hale
   type: SectorComplete
   preset: v1-offworld
   }
+]
   requirements: [
     rock/250
     iron-chunk/150
