@@ -15,4 +15,4 @@ bridgeReplacement: bridge-conveyor
 requirements: [
   rock/1
 ]
-junctionReplacement: junction
+junctionReplacement: heatproof-junction
