@@ -6,6 +6,8 @@ squareSprite: false
 laserRange: 12
 maxNodes: 8
 health: 35
+laser: iron-laser
+laserEnd: iron-laser-end
 requirements: [
   iron-chunk/4
   rock/2
