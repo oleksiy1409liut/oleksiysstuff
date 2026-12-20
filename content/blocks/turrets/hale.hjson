@@ -14,7 +14,7 @@ shootSound: shootCleroi
 inaccuracy: 8
 shoot: {
 shots: 6
-shotDelay: 2
+shotDelay: 0.5
 }
 
 ammoTypes: {
