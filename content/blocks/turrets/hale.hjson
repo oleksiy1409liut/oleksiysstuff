@@ -17,7 +17,7 @@ shotDelay: 2
 }
 
 ammoTypes: {
-  alumite: {
+  iron-chunk: {
     type: BasicBulletType
     absorbable: true
     shrinkX: 0
