@@ -8,7 +8,7 @@ requirements: [
 ]
 health: 15
 leaks: false
-junctionReplacement: copper-wall
+junctionReplacement: heatproof-pipe-junction
 bridgeReplacement: copper-wall
 underBullets: true
 researchCostMultiplier: 0.1
