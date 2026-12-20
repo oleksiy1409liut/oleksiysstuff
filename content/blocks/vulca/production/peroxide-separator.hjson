@@ -1,5 +1,5 @@
 {
-    type: "RectGenericCrafter",
+    type: "RectCrafter",
     category: "crafting",
     name: "Peroxide Separator",
     description: "Separates hydrogen peroxide into hydrogen and vents out the water.",
