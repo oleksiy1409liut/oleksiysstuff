@@ -1,0 +1,17 @@
+name: Lava
+description: The main liquid on vulca, appears in lakes and oceans all around the planet.
+heatCapacity: 0.0
+viscosity: 0.0
+explosiveness: 0.0
+temperature: 0.7
+coolant: false
+gas: false
+color: d37f47
+flammability: 0.1
+gasColor: ffaa5f
+barColor: d37f47
+incinerable: true
+lightColor: ffaa5f
+research: {
+parent: hydrogen-peroxide
+  }
