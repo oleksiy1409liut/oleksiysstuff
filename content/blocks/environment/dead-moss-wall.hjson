@@ -1,3 +1,6 @@
 type: StaticWall
 name: Dead Moss Wall
 variants: 2
+attributes: {
+ iron: 1
+ }
