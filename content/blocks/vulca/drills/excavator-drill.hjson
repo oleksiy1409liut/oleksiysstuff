@@ -1,0 +1,15 @@
+type: RectDrill
+name: Excavator Drill
+description: Works on vulca by using its long shape to spread heat out better.
+width: 1
+height: 3
+tier: 2
+drillTime: 300
+requirements: ["rock/10"]
+category: production
+research: {
+  parent: core-melt
+    requirements: [
+    rock/20
+    ]
+   }
