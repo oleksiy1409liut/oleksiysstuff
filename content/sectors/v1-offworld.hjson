@@ -1,0 +1,17 @@
+localizedName: Offworld
+description: One of the sharded landing pods has malfunctioned and driven into another solar system before the crux have started existing, now it has arrived as a new opportunity in expansion, presence on mechara is required as a relay station.
+captureWave: 10
+planet: 6-vulca
+sector: 0
+research: {
+parent: zemla-root
+  objectives: [
+  core-gear,
+  {
+  type: SectorComplete
+  preset: m4-flooded-remains
+  }
+ ]
+}
+difficulty: 1
+alwaysUnlocked: false
