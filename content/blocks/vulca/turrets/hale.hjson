@@ -1,0 +1,51 @@
+type: ItemTurret
+name: Hale
+description: The first turret on vulca, fires iron chunk pieces at enemy targets in a shotgun-like pattern.
+squareSprite: false
+outlineColor: 36363C
+size: 2
+health: 400
+reload: 90
+range: 140
+maxAmmo: 20
+recoil: 0.7
+rotateSpeed: 3.5
+shootSound: shootCleroi
+inaccuracy: 8
+shoot: {
+shots: 6
+shotDelay: 0.5
+}
+drawer: {
+  type: DrawTurret
+  basePrefix: vulca-
+}
+
+ammoTypes: {
+  iron-chunk: {
+    type: BasicBulletType
+    absorbable: true
+    shrinkX: 0
+    shrinkY: 0
+    speed: 3.5
+    lifetime: 40
+    width: 4
+    height: 4
+    damage: 11
+    backColor: 8d8f9b
+    frontColor: afb1bf
+    }
+  }
+
+requirements: [
+  rock/30
+  iron-chunk/20
+]
+category: turret
+research: {
+parent: core-melt
+  requirements: [
+    rock/50
+    iron-chunk/40
+  ]
+ }
