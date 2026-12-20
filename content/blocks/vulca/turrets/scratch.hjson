@@ -32,7 +32,7 @@ ammoTypes: {
     lifetime: 60
     width: 4
     height: 4
-    damage: 12
+    damage: 18
     backColor: 8d8f9b
     frontColor: afb1bf
     }
@@ -45,7 +45,7 @@ ammoTypes: {
     lifetime: 50
     width: 4
     height: 4
-    damage: 20
+    damage: 32
     backColor: 8d8f9b
     frontColor: afb1bf
     }
