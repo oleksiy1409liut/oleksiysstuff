@@ -1,0 +1,54 @@
+type: ItemTurret
+name: Electron
+description: Plasmifies carbon into energy to fire it as arcs of plasma.
+squareSprite: false
+outlineColor: 36363C
+size: 2
+health: 750
+reload: 30
+range: 160
+maxAmmo: 15
+recoil: 0.5
+targetsAir: false
+rotateSpeed: 3
+shootSound: shootArc
+  consumes: {
+    power: 6
+      }
+
+drawer: {
+  type: DrawTurret
+  basePrefix: vulca-
+}
+
+ammoTypes: {
+  carbon: {
+    type: LightningBulletType
+    lifetime: 2
+    lightningLength: 20
+    damage: 40
+    }
+  }
+
+requirements: [
+  steel-plate/30
+  iron-chunk/60
+  carbon/25
+]
+category: turret
+research: {
+parent: thermo
+  objectives: [
+  carbon,
+  hydrogen-fuel-cell,
+  {
+  type: SectorComplete
+  preset: v2-lava-valley
+  }
+]
+  requirements: [
+    iron-chunk/700
+    steel-plate/400
+    carbon/150
+  ]
+ }
