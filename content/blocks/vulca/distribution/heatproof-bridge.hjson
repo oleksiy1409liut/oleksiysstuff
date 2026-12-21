@@ -1,4 +1,4 @@
-type: Bridge
+type: ItemBridge
 name: Heatproof Bridge
 description: Moves items over buildings or terrain.
 health: 50
