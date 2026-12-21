@@ -16,6 +16,9 @@ drawer: {
   type: DrawTurret
   basePrefix: vulca-
 }
+consumes: {
+  power: 0.75
+}
 
 ammoTypes: {
   lava: {
