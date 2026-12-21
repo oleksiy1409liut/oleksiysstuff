@@ -1,0 +1,45 @@
+type: ItemTurret
+name: Glymorph
+description: A small living turret of the gerran organic species, spits out mineral chunks at high speed.
+researchCostMultiplier: 0.1
+squareSprite: false
+outlineColor: 36363C
+size: 2
+health: 400
+reload: 40
+range: 160
+maxAmmo: 15
+recoil: 0.8
+rotateSpeed: 4.5
+shootSound: shootDuo
+drawer: {
+  type: DrawTurret
+  basePrefix: reinforced-
+}
+
+ammoTypes: {
+  mineral-chunk: {
+    type: BasicBulletType
+    absorbable: true
+    shrinkX: 0
+    shrinkY: 0
+    speed: 4
+    lifetime: 40
+    width: 4
+    height: 4
+    damage: 20
+    trailColor: CBD97FFF
+    trailParam: 2
+    trailLength: 2
+    trailWidth: 1
+    trailEffect: none
+    }
+  }
+
+requirements: [
+  mineral-chunk/35
+  organic-material/20
+  chloroplast/10
+]
+category: turret
+research: core-heart
