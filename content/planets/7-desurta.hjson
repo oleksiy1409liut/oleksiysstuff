@@ -64,7 +64,6 @@ alwaysUnlocked: false
       "thresh": 0.35
     }
   ]
-  
 allowCampaignRules: true
 allowLaunchLoadout: false
 allowLaunchSchematics: false
