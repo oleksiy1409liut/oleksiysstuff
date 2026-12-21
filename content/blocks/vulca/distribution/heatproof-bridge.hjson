@@ -1,0 +1,15 @@
+type: Bridge
+name: Heatproof Bridge
+description: Moves items over buildings or terrain.
+health: 50
+size: 1
+requirements: [
+  rock/4
+  iron-chunk/2
+] 
+category: distribution
+research: heatproof-junction
+squareSprite: false
+range: 5
+speed: 8
+researchCostMultiplier: 0.5
