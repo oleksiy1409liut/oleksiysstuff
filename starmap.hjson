@@ -10,5 +10,5 @@ planets: [
   {  name: oleksiyresprites-0-themelight, axis0: 60, axis120: -9 }
   {  name: oleksiyresprites-6-vulca, axis0: 65, axis120: -9, size: 0.7 }
   {  name: oleksiyresprites-7-desurta, axis0: 69, axis120: -8, size: 1 }
-  {  name: oleksiyresprites-8-kyiva, axis0: 79, axis120: -5, size: 0.8 }
+  {  name: oleksiyresprites-8-kyiva, axis0: 74, axis120: -5, size: 0.8 }
 ]
