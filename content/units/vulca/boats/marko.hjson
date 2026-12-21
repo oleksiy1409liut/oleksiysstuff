@@ -3,8 +3,8 @@ type: naval
 name: Marko
   description: A light boat on vulca, defends with electric arcs.
 research: {
-  parent: heat
-  research: heat
+  parent: basic-constructor
+  research: basic-constructor
 }
 armor: 1
 hitSize: 10
