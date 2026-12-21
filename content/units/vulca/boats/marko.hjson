@@ -29,13 +29,12 @@ weapons: [
           shots: 2
         }
         bullet: {
-          type: ElectricBulletType
+         type: LightningBulletType
           lifetime: 1
           damage: 11
-          speed: 3
-          width: 4
-          length: 6
+          pierceCap: 4
+          lightningLength: 10
         }
-        reload: 80
+        reload: 90
       }
     ]
