@@ -1,4 +1,4 @@
-type: LiquidRouter
+type: LiquidJunction
 name: Heatproof Pipe Junction
 description: Allows passing of 2 separate pipes.
 size: 1
