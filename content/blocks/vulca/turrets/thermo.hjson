@@ -1,0 +1,61 @@
+type: LiquidTurret
+name: Thermo
+description: Fires hot lava at enemies to burn them.
+squareSprite: false
+outlineColor: 36363C
+size: 2
+health: 700
+reload: 10
+range: 140
+recoil: 0.9
+targetAir: true
+rotateSpeed: 4.5
+shootSound: shootAvert
+inaccuracy: 2
+drawer: {
+  type: DrawTurret
+  basePrefix: vulca-
+}
+
+ammoTypes: {
+  lava: {
+        type: LiquidBulletType
+        radius: 1
+        damage: 13
+        lifetime: 70
+        lengthInterp: fade
+        liquid: slag
+        puddleLiquid: slag
+        puddleSize: 12
+        puddles: 3
+        puddleRange: 8
+        puddleAmount: 8
+        status: burning
+        makeFire: true
+        statusDuration: 90
+      }
+    }
+
+    }
+  }
+
+requirements: [
+  rock/80
+  iron-chunk/60
+  steel-plate/40
+]
+category: turret
+research: {
+parent: hale
+  objectives: [
+  {
+  type: SectorComplete
+  preset: v2-lava-valley
+  }
+]
+  requirements: [
+    rock/500
+    iron-chunk/350
+    steel-plate/150
+  ]
+ }
