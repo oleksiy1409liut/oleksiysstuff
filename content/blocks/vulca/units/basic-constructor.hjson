@@ -1,0 +1,41 @@
+type: unitFactory
+name: "Basic Constructor"
+description: "Produces tier 1 vulca units."
+size: 3
+consumes: {
+    power: 3
+}
+plans: [
+    {
+        unit: heat
+        requirements: [
+            carbon/10
+            steel-plate/15
+        ]
+        time: 900
+    }
+    {
+        unit: marko
+        requirements: [
+            carbon/20
+            iron-chunk/15
+            steel-plate/10
+        ]
+        time: 1200
+    }
+]
+requirements: [
+     carbon/50
+     steel-plate/40
+     rock/100
+]
+category: units
+research: {
+parent: core-melt
+objectives: [
+{
+type: OnSector
+preset: v2-lava-valley
+}
+]
+}
