@@ -23,7 +23,7 @@
     outputItems: [
       iron-chunk/2
       carbon/4
-
+]
     health: 325,
 
     requirements: [
