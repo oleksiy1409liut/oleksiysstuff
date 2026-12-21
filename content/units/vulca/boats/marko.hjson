@@ -1,0 +1,41 @@
+outlineColor: 252525FF
+type: naval
+name: Marko
+  description: A light boat on vulca, defends with electric arcs.
+research: {
+  parent: heat
+  research: heat
+}
+armor: 1
+hitSize: 10
+squareShape: false
+singleTarget: true
+omniMovement: false
+rotateSpeed: 3.5
+speed: 1.5
+flying: false
+health: 130
+range: 160
+weapons: [
+      {
+        name: heat-gun
+        y: 0
+        inaccuracy: 0
+        mirror: false
+        alternate: false
+        x: 0
+        rotate: true
+        shoot: {
+          shots: 2
+        }
+        bullet: {
+          type: ElectricBulletType
+          lifetime: 1
+          damage: 11
+          speed: 3
+          width: 4
+          length: 6
+        }
+        reload: 80
+      }
+    ]
