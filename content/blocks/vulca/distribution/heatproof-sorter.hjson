@@ -1,0 +1,14 @@
+type: Sorter
+name: Heatproof Sorter
+description: Sorts duct outputs by items.
+size: 1
+speed: 12
+health: 25
+requirements: [
+  rock/4
+  iron-chunk/3
+]
+squareSprite: false
+category: distribution
+research: heatproof-router
+researchCostMultiplier: 0.5
