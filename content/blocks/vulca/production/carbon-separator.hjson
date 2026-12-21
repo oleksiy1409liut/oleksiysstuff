@@ -1,0 +1,41 @@
+{
+    type: "GenericCrafter",
+    category: "crafting",
+    name: "Carbon Separator",
+    description: "Centrifuges big amounts of rock in hydrogen peroxide to separate it into iron and carbon.",
+    liquidCapacity: 150
+    itemCapacity: 20
+    squareSprite: false
+    size: 3
+
+      "consumes": {
+      liquids: [
+        hydrogen-peroxide/0.15
+      ]
+      items: [
+        rock/8
+      ]
+      power: 1
+      },
+      craftTime: 90
+      craftEffect: reactorsmoke
+
+    outputItems: [
+      iron-chunk/2
+      carbon/4
+
+    health: 325,
+
+    requirements: [
+        rock/120
+        iron-chunk/60
+        steel-plate/25
+    ],
+research: {
+  parent: steel-furnace
+  objectives: [
+   hydrogen-fuel-cell,
+]
+requirements: [rock/600, iron-chunk/400, steel-plate/150]
+}
+}
