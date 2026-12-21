@@ -4,7 +4,6 @@ description: Frozen in time.
 accessible: false
 visible: true
 alwaysUnlocked: false
-  {
   "mesh": [
     {
       "type": "NoiseMesh",
