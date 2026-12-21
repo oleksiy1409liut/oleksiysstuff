@@ -1,0 +1,12 @@
+{
+name: Carbon
+description: The element contained in most rock on vulca, if shapes well enough can serve as fuel or for units.
+cost: 1.5
+color: 515151
+flammability: 0.3
+radioactivity: 0.0
+reactivity: 0.0
+hardness: 2
+explosiveness: 0
+research: rock
+}
