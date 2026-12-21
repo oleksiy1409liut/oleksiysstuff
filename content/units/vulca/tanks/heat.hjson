@@ -3,8 +3,8 @@ type: tank
 name: Heat
   description: light tank with a small rifle.
 research: {
-  parent: core-melt
-  research: core-melt
+  parent: basic-constructor
+  research: basic-constructor
 }
 armor: 1
 hitSize: 10
