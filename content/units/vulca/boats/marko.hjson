@@ -31,10 +31,10 @@ weapons: [
         bullet: {
          type: LightningBulletType
           lifetime: 1
-          damage: 11
-          pierceCap: 4
-          lightningLength: 10
+          damage: 12
+          pierceCap: 3
+          lightningLength: 14
         }
-        reload: 90
+        reload: 80
       }
     ]
