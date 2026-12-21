@@ -1,4 +1,4 @@
-type: LiquidJunction
+type: LiquidRouter
 name: Heatproof Pipe Router
 description: Splits liquids into other pipes.
 size: 1
