@@ -39,9 +39,6 @@ ammoTypes: {
       }
     }
 
-    }
-  }
-
 requirements: [
   rock/80
   iron-chunk/60
