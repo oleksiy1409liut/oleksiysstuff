@@ -33,7 +33,7 @@ weapons: [
     recoil: 0.2
     shootSound: shoot
       shoot: {
-  shots: 12
+  shots: 11
   shotDelay: 0
 }
     bullet: {
@@ -45,7 +45,7 @@ weapons: [
     lifetime: 90
     height: 4
     width: 2
-    damage: 15
+    damage: 14
     }
   }
 ]
