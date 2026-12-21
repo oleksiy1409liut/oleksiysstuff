@@ -24,7 +24,7 @@ ammoTypes: {
   lava: {
         type: LiquidBulletType
         radius: 1
-        damage: 13
+        damage: 11
         lifetime: 70
         lengthInterp: fade
         liquid: slag
