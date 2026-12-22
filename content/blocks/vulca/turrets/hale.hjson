@@ -35,6 +35,19 @@ ammoTypes: {
     backColor: 8d8f9b
     frontColor: afb1bf
     }
+    manganese: {
+    type: BasicBulletType
+    absorbable: true
+    shrinkX: 0
+    shrinkY: 0
+    speed: 3.75
+    lifetime: 50
+    width: 4
+    height: 4
+    damage: 18
+    backColor: 8d8f9b
+    frontColor: afb1bf
+    }
   }
 
 requirements: [
