@@ -1,0 +1,76 @@
+type: ItemTurret
+name: Bite
+description: Upgrade to the scratch turret, shoots quickly into air enemies.
+squareSprite: false
+outlineColor: 36363C
+size: 2
+health: 860
+reload: 10
+range: 200
+maxAmmo: 25
+recoil: 0.7
+targetAir: true
+targetGround: false
+rotateSpeed: 4
+shootSound: shootScatter
+inaccuracy: 2
+drawer: {
+  type: DrawTurret
+  basePrefix: vulca-
+}
+
+ammoTypes: {
+  steel-plate: {
+    type: BasicBulletType
+    absorbable: true
+    shrinkX: 0
+    shrinkY: 0
+    speed: 4
+    lifetime: 50
+    width: 4
+    height: 4
+    damage: 10
+    splashDamage: 10
+    splashDamageRadius: 24
+    backColor: 8d8f9b
+    frontColor: afb1bf
+    }
+  manganese: {
+    type: BasicBulletType
+    absorbable: true
+    shrinkX: 0
+    shrinkY: 0
+    speed: 4.25
+    lifetime: 35
+    width: 6
+    height: 6
+    damage: 12
+    splashDamage: 18
+    splashDamageRadius: 30
+    status: pierced
+    statusDuration: 30
+    backColor: 8d8f9b
+    frontColor: afb1bf
+    }
+  }
+
+requirements: [
+  iron-chunk/60
+  carbon/35
+  manganese/40
+]
+category: turret
+research: {
+parent: scratch
+  objectives: [
+  {
+  type: SectorComplete
+  preset: v3-lavaside-base
+  }
+]
+  requirements: [
+    iron-chunk/1000
+    carbon/400
+    manganese/300
+  ]
+ }
