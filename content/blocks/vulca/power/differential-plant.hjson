@@ -1,0 +1,35 @@
+name: Differential Plant
+description: Produces power from the difference in temperature of hydrogen peroxide and lava.
+type: ConsumeGenerator
+health: 250
+size: 2
+hasPower: true
+hasLiquids: true
+squareSprite: false
+liquidCapacity: 150
+powerProduction: 4
+
+consumes: {
+liquids: [
+  hydrogen-peroxide/0.1
+  lava/0.2
+]
+}
+category: power
+research: {
+  parent: hydrogen-fuel-cell
+    objectives: [
+     lava,
+     hydrogen-peroxide,
+     hydrogen-fuel-cell
+    {
+    type: SectorComplete
+    preset: v2-lava-valley
+    }
+  ]
+}
+requirements: [
+  rock/50
+  iron-chunk/50
+  steel-plate/30
+]
