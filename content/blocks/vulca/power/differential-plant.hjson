@@ -28,6 +28,32 @@ research: {
     }
   ]
 }
+
+drawer: {
+  type: DrawMulti
+  drawers: [
+    {
+      type: DrawRegion
+      suffix: -bottom
+    }
+    {
+      type: DrawLiquidTile
+      drawLiquid: lava
+      suffix: -liquid1
+      padding: 3
+    }
+    {
+      type: DrawLiquidTile
+      drawLiquid: hydrogen-peroxide
+      suffix: -liquid2
+      padding: 3
+    }
+    {
+      type: DrawDefault
+    }
+  ]
+}
+
 requirements: [
   rock/50
   iron-chunk/50
