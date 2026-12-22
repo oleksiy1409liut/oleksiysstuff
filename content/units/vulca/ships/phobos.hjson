@@ -1,0 +1,46 @@
+type: flying
+name: Phobos
+description: A small flying unit, shoots with a small rifle
+health: 120
+flying: true
+armor: 2
+mineFloor: true
+mineWalls: true
+speed: 4
+hitSize: 10
+isEnemy: true
+drag: 0.6
+alwaysUnlocked: false
+research: basic-constructor
+outlineColor: 242323
+weapons: [
+  {
+    x: 0
+    y: 4
+    mirror: false
+    name: phobos-gun
+    ejectEffect: none
+    top: false
+    shootY: 2
+    reload: 30
+    bullet: {
+      collides: true
+      collidesTiles: true
+      collidesAir: true
+      collidesGround: true
+      type: BasicBulletType
+      length: 4
+      width: 3
+      damage: 14
+      speed: 3
+      lifetime: 70
+      backColor: 6e6f76
+      frontColor: 8d8f9b
+      pierceArmor: false
+      pierceCap: 1
+      despawnEffect: coreBurn
+      hitEffect: coreBurn
+      shootEffect: lightningShoot
+    }
+  }
+]
