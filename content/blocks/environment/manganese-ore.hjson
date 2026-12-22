@@ -1,0 +1,6 @@
+type: OreBlock
+name: Manganese Ore
+itemDrop: manganese
+cost: 2
+variants: 2
+hardness: 2
