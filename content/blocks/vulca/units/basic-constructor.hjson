@@ -24,7 +24,7 @@ plans: [
         time: 1200
     }
     {
-        unit: marko
+        unit: phobos
         requirements: [
             carbon/15
             steel-plate/15
