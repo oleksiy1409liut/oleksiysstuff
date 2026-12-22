@@ -27,10 +27,10 @@ ammoTypes: {
     shrinkY: 0
     speed: 4
     lifetime: 50
-    width: 4
-    height: 4
-    damage: 10
-    splashDamage: 10
+    width: 6
+    height: 6
+    damage: 12
+    splashDamage: 12
     splashDamageRadius: 24
     backColor: 8d8f9b
     frontColor: afb1bf
@@ -42,13 +42,13 @@ ammoTypes: {
     shrinkY: 0
     speed: 4.25
     lifetime: 35
-    width: 6
-    height: 6
-    damage: 12
-    splashDamage: 18
+    width: 8
+    height: 8
+    damage: 15
+    splashDamage: 23
     splashDamageRadius: 30
     status: pierced
-    statusDuration: 30
+    statusDuration: 40
     backColor: 8d8f9b
     frontColor: afb1bf
     }
