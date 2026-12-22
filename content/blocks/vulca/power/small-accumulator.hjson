@@ -1,0 +1,16 @@
+type: Battery
+name: Small Accumulator
+description: Stores power within it to be released when production of it is less than consumption.
+health: 80
+size: 1
+squareSprite: true
+consumes: {
+  powerBuffered: 2400
+}
+requirements: [
+  rock/5
+  iron-chunk/25
+]
+category: power
+research: iron-node
+researchCostMultiplier: 0.5
