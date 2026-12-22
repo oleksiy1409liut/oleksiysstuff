@@ -23,6 +23,14 @@ plans: [
         ]
         time: 1200
     }
+    {
+        unit: marko
+        requirements: [
+            carbon/15
+            steel-plate/15
+        ]
+        time: 600
+    }
 ]
 requirements: [
      carbon/50
