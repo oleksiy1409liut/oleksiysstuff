@@ -1,0 +1,17 @@
+localizedName: Lavaside Base
+description: 2 Enemy bases lay here with production of units, obtain carbon and defeat the enemy bases.
+planet: 6-vulca
+sector: 93
+research: {
+parent: v2-lava-valley
+objectives: [
+  carbon-separator,
+  steel-furnace,
+  {
+  type: SectorComplete
+  preset: v2-lava-valley
+  }
+]
+}
+difficulty: 5
+alwaysUnlocked: false
