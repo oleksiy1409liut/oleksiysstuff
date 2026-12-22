@@ -6,7 +6,7 @@ outlineColor: 36363C
 size: 2
 health: 750
 reload: 25
-range: 160
+range: 180
 maxAmmo: 15
 recoil: 0.5
 targetsAir: false
@@ -26,7 +26,7 @@ ammoTypes: {
     type: LightningBulletType
     lifetime: 2
     lightningLength: 20
-    damage: 43
+    damage: 45
     }
   }
 
