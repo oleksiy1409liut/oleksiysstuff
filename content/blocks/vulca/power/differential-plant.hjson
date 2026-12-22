@@ -37,13 +37,13 @@ drawer: {
       suffix: -bottom
     }
     {
-      type: DrawLiquidTile
+      type: DrawLiquidRegion
       drawLiquid: lava
       suffix: -liquid1
       padding: 3
     }
     {
-      type: DrawLiquidTile
+      type: DrawLiquidRegion
       drawLiquid: hydrogen-peroxide
       suffix: -liquid2
       padding: 3
