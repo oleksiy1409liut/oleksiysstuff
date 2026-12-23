@@ -1,0 +1,41 @@
+{
+    type: "GenericCrafter",
+    category: "crafting",
+    name: "Carbon Synthesizer",
+    description: "Synthesizes carbon from rock and water.",
+    liquidCapacity: 120
+    itemCapacity: 10
+    squareSprite: false
+    size: 2
+
+      "consumes": {
+      liquids: [
+        water/0.1
+      ]
+      items: [
+        rock/2
+      ]
+      power: 0.75
+      },
+      craftTime: 30
+      craftEffect: smeltsmoke
+
+    outputItems: [
+      carbon/1
+]
+    health: 200,
+
+    requirements: [
+        rock/40
+        steel-plate/15
+        manganese/30
+    ],
+research: {
+  parent: carbon-separator
+  objectives: [
+   peroxide-electrolyzer,
+   water,
+]
+requirements: [rock/600, steel-plate/400, manganese/350]
+}
+}
