@@ -2,7 +2,7 @@ type: LiquidTurret
 name: Thermo
 description: Fires hot lava at enemies to burn them.
 squareSprite: false
-outlineColor: 36363C
+outlineColor: 1b1b1b
 size: 2
 health: 700
 reload: 10
