@@ -2,7 +2,7 @@ type: ItemTurret
 name: Electron
 description: Plasmifies carbon into energy to fire it as arcs of plasma.
 squareSprite: false
-outlineColor: 36363C
+outlineColor: 1b1b1b
 size: 2
 health: 750
 reload: 25
