@@ -54,36 +54,16 @@ ammoTypes: {
 }
 
 requirements: [
-  rock/30
-  iron-chunk/20
+  steel-plate/30
+  carbon/20
+  manganese/15
 ]
 category: turret
 research: {
-parent: core-melt
+parent: hale
   requirements: [
-    rock/50
-    iron-chunk/40
+    manganese/600
+    steel-plate/500
+    carbon/300
   ]
  }
-   
-   intervalBullet: {
-      status: slow
-      damage: 1
-      lifetime: 60
-      speed: 1.5
-      type: BasicBulletType
-      lightningLength: 15
-    }
-    intervalBullets: 2
-    bulletInterval: 20
-    intervalRandomSpread: 5
-    spin: 0
-    fragBullets: 4
-    fragAngle: 0
-    fragBullet: {
-      type: BasicBulletType
-      speed: 2
-    }
-    fragRandomSpread: 10
-  }
-}
