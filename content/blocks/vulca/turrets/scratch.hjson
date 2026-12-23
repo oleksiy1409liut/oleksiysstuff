@@ -2,7 +2,7 @@ type: ItemTurret
 name: Scratch
 description: The second turret on vulca, fires bullets of different materials at enemy ground targets.
 squareSprite: false
-outlineColor: 36363C
+outlineColor: 1b1b1b
 size: 2
 health: 650
 reload: 60
