@@ -8,7 +8,6 @@ objectives: [
   mittix,
   trio,
   gust,
-  water-concentrator,
   {
   type: SectorComplete
   preset: m4-flooded-remains
