@@ -1,0 +1,60 @@
+outlineColor: 252525FF
+type: flying
+name: Monsoon
+  description: Middle-heavy class bomber plane, rapidly drops bombs onto enemy targets
+research: {
+  parent: wind
+  research: wind
+}
+armor: 5
+hitSize: 36
+squareShape: false
+singleTarget: true
+omniMovement: false
+rotateSpeed: 1.75
+speed: 1.05
+flying: true
+health: 7600
+range: 120
+circleTarget: true
+engines: { 
+  0: {
+    y: -8
+    radius: 4
+   }
+}
+weapons: [
+  {
+    name: monsoon-bomber
+    mirror: true
+    alternate: true
+    top: false
+    x: 8
+    y: 0
+    layerOffset: 0
+    rotate: true
+    inaccuracy: 10
+    shootY: 0
+    reload: 10
+    recoil: 0
+    minShootVelocity: 0.9
+    shootSound: shoot
+    bullet: {
+      type: BombBulletType
+    absorbable: true
+    shrinkY: 0
+    shrinkX: 0
+    speed: 1
+    lifetime: 40
+    height: 9
+    width: 9
+    backColor: 919fe7
+    frontColor: a4b8fa
+    damage: 10
+    status: freezing
+    statusDuration: 300
+    splashDamage: 60
+    splashDamageRadius: 32
+    }
+  }
+]
