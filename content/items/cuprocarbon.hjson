@@ -1,7 +1,7 @@
 {
 name: Cuprocarbon
 description: An alloy of graphite and copper that is sturdy and flexible while blocking out power.
-cost: 2.5
+cost: 1
 color: ac9db9
 flammability: 0.0
 radioactivity: 0.0
