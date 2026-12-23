@@ -1,0 +1,21 @@
+   intervalBullet: {
+      status: slow
+      damage: 1
+      lifetime: 60
+      speed: 1.5
+      type: BasicBulletType
+      lightningLength: 15
+    }
+    intervalBullets: 2
+    bulletInterval: 20
+    intervalRandomSpread: 5
+    spin: 0
+    fragBullets: 4
+    fragAngle: 0
+    fragBullet: {
+      type: BasicBulletType
+      speed: 2
+    }
+    fragRandomSpread: 10
+  }
+}
