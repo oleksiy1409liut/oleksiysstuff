@@ -22,6 +22,7 @@ recoilTime: 150
 
 drawer: {
   type: DrawTurret
+  basePrefix: vulca-
   parts: [
     {
       type: RegionPart
