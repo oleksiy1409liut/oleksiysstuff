@@ -2,7 +2,7 @@ type: ItemTurret
 name: Hale
 description: The first turret on vulca, fires iron chunk pieces at enemy targets in a shotgun-like pattern.
 squareSprite: false
-outlineColor: 36363C
+outlineColor: 1b1b1b
 size: 2
 health: 400
 reload: 90
