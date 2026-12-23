@@ -1,0 +1,43 @@
+{
+    type: "GenericCrafter",
+    category: "crafting",
+    name: "Peroxide Electrolyzer",
+    description: "Electrolyzes hydrogen peroxide into hydrogen and some water, needs iron chunks to sustain the reaction.",
+    liquidCapacity: 175
+    itemCapacity: 20
+    squareSprite: false
+    size: 3
+    outputDirections: [1,3]
+
+      "consumes": {
+      liquids: [
+        hydrogen-peroxide/0.3
+      ]
+      items: [
+        iron-chunk/1
+      ]
+      power: 2.5
+      },
+      craftTime: 120
+      craftEffect: reactorsmoke
+
+    outputLiquids: [
+      hydrogen/0.3
+      water/0.2
+]
+    health: 400,
+
+    requirements: [
+        iron-chunk/60
+        steel-plate/40
+        manganese/25
+    ],
+research: {
+  parent: peroxide-separator
+  objectives: [
+   hydrogen,
+   manganese.
+]
+}
+researchCostMultiplier: 0.5
+}
