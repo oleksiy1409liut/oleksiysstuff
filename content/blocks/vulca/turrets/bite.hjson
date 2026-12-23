@@ -2,7 +2,7 @@ type: ItemTurret
 name: Bite
 description: Upgrade to the scratch turret, shoots quickly into air enemies.
 squareSprite: false
-outlineColor: 36363C
+outlineColor: 1b1b1b
 size: 2
 health: 860
 reload: 10
