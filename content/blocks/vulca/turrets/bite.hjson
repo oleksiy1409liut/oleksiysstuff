@@ -6,7 +6,7 @@ outlineColor: 1b1b1b
 size: 2
 health: 860
 reload: 10
-range: 200
+range: 240
 maxAmmo: 25
 recoil: 0.7
 targetAir: true
@@ -26,11 +26,11 @@ ammoTypes: {
     shrinkX: 0
     shrinkY: 0
     speed: 4
-    lifetime: 50
+    lifetime: 60
     width: 6
     height: 6
-    damage: 12
-    splashDamage: 12
+    damage: 11
+    splashDamage: 11
     splashDamageRadius: 24
     backColor: 8d8f9b
     frontColor: afb1bf
@@ -41,11 +41,11 @@ ammoTypes: {
     shrinkX: 0
     shrinkY: 0
     speed: 4.25
-    lifetime: 35
+    lifetime: 55
     width: 8
     height: 8
-    damage: 15
-    splashDamage: 23
+    damage: 14
+    splashDamage: 24
     splashDamageRadius: 30
     status: pierced
     statusDuration: 40
