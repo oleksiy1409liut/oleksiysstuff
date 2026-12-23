@@ -1,0 +1,45 @@
+type: flying
+name: Tethys
+description: Tier 2 flying unit on vulca, fires lava at targets.
+health: 460
+flying: true
+armor: 2
+mineFloor: true
+mineWalls: true
+speed: 3.25
+hitSize: 16
+isEnemy: true
+drag: 0.6
+alwaysUnlocked: false
+research: phobos
+outlineColor: 242323
+weapons: [
+  {
+    x: 0
+    y: 0
+    mirror: false
+    name: heat-gun
+    ejectEffect: none
+    top: false
+    shootY: 2
+    reload: 10
+    bullet: {
+      collides: true
+      collidesTiles: true
+      collidesAir: true
+      collidesGround: true
+      type: LiquidBulletType
+      liquid: slag
+      puddleSize: 16
+      orbSize: 4
+      damage: 25
+      speed: 3
+      lifetime: 55
+      status: burning
+      statusDuration: 60
+      despawnEffect: coreBurn
+      hitEffect: coreBurn
+      shootEffect: lightningShoot
+    }
+  }
+]
