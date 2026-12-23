@@ -25,6 +25,25 @@
 ]
     health: 200,
 
+drawer: {
+  type: DrawMulti
+  drawers: [
+    {
+      type: DrawRegion
+      suffix: -bottom
+    }
+    {
+      type: DrawLiquidRegion
+      drawLiquid: water
+      suffix: -liquid
+      padding: 3
+    }
+    {
+      type: DrawDefault
+    }
+  ]
+}
+
     requirements: [
         rock/40
         steel-plate/15
