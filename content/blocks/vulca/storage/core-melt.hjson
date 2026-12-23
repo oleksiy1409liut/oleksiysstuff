@@ -2,14 +2,15 @@ type: CoreBlock
 name: Core: Melt
 description: Made to withstand the heat of Vulca, relatively cheap. (sprite made by logichive)
 requirements: [
- rock/1200
+ rock/1600
+ iron-chunk/900
 ]
 isFirstTier: true
 size: 3
 squareSprite: false
 alwaysUnlocked: true
 unitType: io
-health: 1000
+health: 2000
 itemCapacity: 4300
 unitCapModifier: 10
 category: effect
