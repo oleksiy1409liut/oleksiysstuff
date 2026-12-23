@@ -1,0 +1,18 @@
+localizedName: Vent Entrance
+description: This sector is within a cave system under a vent with hig concentration of hydrogen peroxide and manganese.
+captureWave: 20
+planet: 6-vulca
+sector: 454
+research: {
+parent: v3-lavaside-base
+  objectives: [
+  lava,
+  electron,
+  {
+  type: SectorComplete
+  preset: v3-lavaside-base
+  }
+ ]
+}
+difficulty: 5
+alwaysUnlocked: false
