@@ -10,8 +10,8 @@ how to use multiblock library on mobile: download multicrafter lib with it, if i
 '''
 author: "oleskiy"
 minGameVersion: 160
-version: "0.22"
+version: "0.23"
 displayName: "Oleksiy's Stuff"
-subtitle: "Check out Zemla!"
+subtitle: "Check out Vulca!"
 dependencies: [multicrafter, cosmic-out, multiblock]
 contentOrder: ["0-themelight", "3-zemla", "4-herra"]
