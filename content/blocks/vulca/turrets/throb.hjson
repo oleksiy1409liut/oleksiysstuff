@@ -1,3 +1,71 @@
+type: ItemTurret
+name: Throb
+description: An upgrade to hale, fires shells that frag into many more bullets.
+squareSprite: false
+outlineColor: 1b1b1b
+size: 2
+health: 670
+reload: 60
+range: 160
+maxAmmo: 20
+recoil: 0.9
+rotateSpeed: 3
+shootSound: shootCleroi
+inaccuracy: 1
+drawer: {
+  type: DrawTurret
+  basePrefix: vulca-
+}
+
+ammoTypes: {
+    manganese: {
+    type: BasicBulletType
+    absorbable: true
+    shrinkX: 0
+    shrinkY: 0
+    speed: 4
+    lifetime: 60
+    width: 7
+    height: 7
+    damage: 15
+    backColor: 8d8f9b
+    frontColor: afb1bf
+   intervalBullet: {
+      status: slow
+      damage: 10
+      lifetime: 60
+      speed: 1.5
+      type: BasicBulletType
+    }
+    intervalBullets: 2
+    bulletInterval: 20
+    intervalRandomSpread: 5
+    fragBullets: 4
+    fragAngle: 0
+    fragBullet: {
+      type: BasicBulletType
+      speed: 2
+      damage: 10
+      lifetime: 20
+      speed: 3.5
+    }
+    fragRandomSpread: 10
+  }
+}
+
+requirements: [
+  rock/30
+  iron-chunk/20
+]
+category: turret
+research: {
+parent: core-melt
+  requirements: [
+    rock/50
+    iron-chunk/40
+  ]
+ }
+   
    intervalBullet: {
       status: slow
       damage: 1
