@@ -4,7 +4,7 @@ description: uhh i made this for testing part movements with data patcher.
 researchCostMultiplier: 0.1
 squareSprite: false
 outlineColor: 36363C
-size: 2
+size: 8
 health: 760
 reload: 40
 range: 160
