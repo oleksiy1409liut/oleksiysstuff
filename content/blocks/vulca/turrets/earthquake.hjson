@@ -29,6 +29,7 @@ shootSound: shootDiffuse
           moves: [
             {
               type: PartMove
+              progress: recoil
               x: -6
               y: -6
             }
