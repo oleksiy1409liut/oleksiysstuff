@@ -21,6 +21,7 @@ shoot: {
   shotDelay: 3
 }
     drawer: {
+    type: DrawTurret
       parts: [
         {
           type: RegionPart
