@@ -30,8 +30,11 @@ weapons: [
       collidesGround: true
       type: LiquidBulletType
       liquid: slag
+      puddleLiquid: slag
+      puddles: 1
+      puddleRange: 8
       puddleSize: 16
-      orbSize: 4
+      orbSize: 2
       damage: 25
       speed: 3
       lifetime: 55
@@ -39,7 +42,7 @@ weapons: [
       statusDuration: 60
       despawnEffect: coreBurn
       hitEffect: coreBurn
-      shootEffect: lightningShoot
+      shootEffect: fireHit
     }
   }
 ]
