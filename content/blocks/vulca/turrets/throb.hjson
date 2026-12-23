@@ -27,12 +27,12 @@ ammoTypes: {
     lifetime: 60
     width: 7
     height: 7
-    damage: 15
+    damage: 22
     backColor: 8d8f9b
     frontColor: afb1bf
    intervalBullet: {
       status: slow
-      damage: 10
+      damage: 16
       lifetime: 60
       speed: 1.5
       type: BasicBulletType
@@ -45,7 +45,7 @@ ammoTypes: {
     fragBullet: {
       type: BasicBulletType
       speed: 2
-      damage: 10
+      damage: 18
       lifetime: 20
       speed: 3.5
     }
