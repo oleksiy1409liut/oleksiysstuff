@@ -2,103 +2,108 @@ type: ItemTurret
 name: Earthquake
 description: Ancient weapon remnant of the old incursions, still intact but has been captured by the enemies, fires a shotgun burst of rail shells.
 squareSprite: false
-outlineColor: 242323
+outlineColor: 0d0d0eff
 size: 8
 health: 86000
 maxAmmo: 50
-recoil: 1
+ammoPerShot: 50
 targetAir: true
 targetGround: true
 rotateSpeed: 4
-ammoPerShot: 50
+reload: 300
+range: 740
+inaccuracy: 15
+unitSort: strongest
 shootSound: shootDiffuse
-    drawer: {
-      parts: [
+shootEffect: shootSmokeMissile
+
+recoil: 6
+recoilTime: 150
+
+drawer: {
+  type: DrawTurret
+  parts: [
+    {
+      type: RegionPart
+      suffix: -side
+      mirror: true
+      under: true
+      x: -16
+      y: 12
+      rotation: 10
+      // opens while aiming
+      progress: warmup
+      moveX: 4.5
+      moveY: 2.5
+      moveRot: -17
+      // kicks on each shot
+      moves: [
         {
-          type: RegionPart
-          name: side
-          suffix: -side
-          mirror: true
-          layerOffset: -1
-          x: -16
-          y: 12
-          under: true
-          moveX: 4.5
-          moveY: 2.5
-          moveRot: -17
-          rotation: 10
-          moves: [
-            {
-              type: PartMove
-              progress: recoil
-              x: -6
-              y: -6
-            }
-          ]
+          type: PartMove
+          progress: recoil
+          x: -6
+          y: -6
         }
       ]
     }
-    outlineColor: 0d0d0eff
-    shoot: {
-      shots: 40
-      firstShotDelay: 25
-      shotDelay: 0
+  ]
+}
+
+shoot: {
+  shots: 40
+  firstShotDelay: 25
+  shotDelay: 0
+}
+
+ammoTypes: {
+  surge-alloy: {
+    type: RailBulletType
+    lineEffect: railTrail
+    pierceEffect: railShoot
+    endEffect: instBomb
+    pointEffect: instTrail
+    length: 700
+    damage: 250
+    buildingDamageMultiplier: 0.1
+    pierceArmor: true
+    pierceCap: 12
+    fragRandomSpread: 10
+    fragSpread: 10
+    fragBullets: 1
+    fragOnDespawn: false
+    fragBullet: {
+      type: FireBulletType
+      radius: 16
+      damage: 5
+      makeFire: true
+      puddleLiquid: oil
+      puddles: 2
+      puddleRange: 8
+      splashDamage: 75
+      splashDamageRadius: 40
     }
-    ammoTypes: {
-      surge-alloy: {
-        type: RailBulletType
-        lineEffect: railTrail
-        pierceEffect: railShoot
-        endEffect: instBomb
-        pointEffect: instTrail
-        length: 700
-        damage: 250
-        buildingDamageMultiplier: 0.1
-        pierceArmor: true
-        pierceCap: 12
-        fragRandomSpread: 10
-        fragSpread: 10
-        fragBullets: 1
-        fragBullet: {
-          type: FireBulletType
-          radius: 16
-          damage: 5
-          makeFire: true
-          puddleLiquid: oil
-          puddles: 2
-          puddleRange: 8
-          splashDamage: 75
-          splashDamageRadius: 40
-        }
-        fragOnDespawn: false
-      }
-    }
-   reload: 300
-   shootSound: shootDiffuse
-   unitSort: strongest
-   shootEffect: shootSmokeMissile
-   inaccuracy: 15
-   range: 740
+  }
+}
 
 requirements: [
   manganese/970000
 ]
 category: turret
 research: {
-parent: core-melt
+  parent: core-melt
   objectives: [
-  {
-  type: SectorComplete
-  preset: origin
-  }
-  {
-  type: SectorComplete
-  preset: planetaryTerminal
-  }
-]
+    {
+      type: SectorComplete
+      preset: origin
+    }
+    {
+      type: SectorComplete
+      preset: planetaryTerminal
+    }
+  ]
   requirements: [
     iron-chunk/10000000
     carbon/4000000
     manganese/300000
   ]
- }
+}
