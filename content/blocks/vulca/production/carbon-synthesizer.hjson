@@ -6,6 +6,7 @@
     liquidCapacity: 120
     itemCapacity: 10
     squareSprite: false
+    hasLiquids: true
     size: 2
 
       "consumes": {
