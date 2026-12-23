@@ -5,16 +5,7 @@ description: Slowly repairs nearby allied buildings.
 size: 1
 range: 5
 researchCostMultiplier: 0.5
-research: {
- parent: core-melt
- objectives: [
- steel-plate,
- {
- type: SectorComplete
- preset: v3-lavaside-base
- }
-]
-}
+research: core-melt
 baseColor: ffaa5f
 squareSprite: false
 effect: {
