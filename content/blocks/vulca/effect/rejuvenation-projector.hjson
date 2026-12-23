@@ -2,6 +2,7 @@ research: 07g-01-ferrinite-wire
 type: RegenProjector
 name: Rejuvenation Projector
 description: Slowly repairs nearby allied buildings.
+research: hale
 size: 1
 range: 5
 baseColor: ffaa5f
