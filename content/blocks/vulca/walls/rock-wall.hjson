@@ -1,0 +1,20 @@
+type: Wall
+name: Rock Wall
+description: Bigger wall made of rock.
+size: 2
+health: 1450
+category: defense
+requirements: [
+  rock/25
+]
+squareSprite: false
+researchCostMultiplier: 0.5
+research: {
+parent: small-rock-wall
+objectives: [
+  rock,
+]
+requiremenets: [
+rock/50
+]
+}
