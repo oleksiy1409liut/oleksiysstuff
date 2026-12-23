@@ -16,6 +16,7 @@ shootSound: shootDiffuse
       parts: [
         {
           type: RegionPart
+          name: side
           suffix: -side
           mirror: true
           layerOffset: -1
