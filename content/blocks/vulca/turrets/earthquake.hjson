@@ -44,7 +44,7 @@ shootSound: shootDiffuse
       shotDelay: 0
     }
     ammoTypes: {
-      copper: {
+      surge-alloy: {
         type: RailBulletType
         lineEffect: railTrail
         pierceEffect: railShoot
