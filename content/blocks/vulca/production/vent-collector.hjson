@@ -8,7 +8,7 @@ squareSprite: false
 outputLiquid: hydrogen-peroxide/0.2
 baseEfficiency: 0
 squareSprite: false
-minEfficiency: 1
+minEfficiency: 9
 researchCostMultiplier: 0.5
 category: crafting
 research: core-melt
