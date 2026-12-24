@@ -6,7 +6,7 @@ outlineColor: 1b1b1b
 size: 2
 health: 670
 reload: 60
-range: 160
+range: 320
 maxAmmo: 20
 recoil: 0.9
 rotateSpeed: 3
