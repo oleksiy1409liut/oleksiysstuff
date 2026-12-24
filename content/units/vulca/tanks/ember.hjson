@@ -42,7 +42,7 @@ weapons: [
     shrinkY: 0
     shrinkX: 0
     speed: 2.5
-    lifetime: 2
+    lifetime: 10
     length: 150
     width: 8
     damage: 65
