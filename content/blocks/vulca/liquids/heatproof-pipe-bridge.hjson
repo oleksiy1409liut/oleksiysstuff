@@ -13,4 +13,4 @@ requirements: [
   iron-chunk/3
 ]
 researchCostMultiplier: 0.5
-liquidCapacity: 30
+liquidCapacity: 200
