@@ -7,9 +7,9 @@ requirements: [
   rock/2
 ]
 health: 15
-leaks: false
+leaks: true
 junctionReplacement: heatproof-pipe-junction
-bridgeReplacement: copper-wall
+bridgeReplacement: heatproof-pipe-bridge
 underBullets: true
 researchCostMultiplier: 0.1
 liquidCapacity: 10
