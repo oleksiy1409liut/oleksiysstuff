@@ -1,0 +1,51 @@
+type: ItemTurret
+name: Ascensionerium
+description: Superweapon.
+researchCostMultiplier: 0.1
+squareSprite: false
+outlineColor: 242323
+size: 6
+health: 46000
+reload: 240
+range: 800
+maxAmmo: 50
+recoil: 1.5
+recoilTime: 180
+rotateSpeed: 3.5
+shootSound: shootDiffuse
+
+shoot: {
+  shots: 1
+  barrels: 2
+  spread: 6
+  firstShotDelay: 60
+  shotDelay: 2.5
+}
+ammoTypes: {
+  copper: {
+    type: BasicBulletType
+    absorbable: true
+    shrinkX: 0
+    shrinkY: 0
+    speed: 3.5
+    lifetime: 90
+    width: 9
+    height: 9
+    damage: 1
+    trailColor: CBD97FFF
+    trailParam: 2
+    trailLength: 4
+    trailWidth: 2
+    trailEffect: none
+    status: slow
+    statusDuration: 60
+    }
+  }
+
+requirements: [
+  lead/300000
+
+]
+envRequired: 0
+envDisabled: 4
+category: turret
