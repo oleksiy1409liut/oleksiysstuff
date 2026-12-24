@@ -1,0 +1,51 @@
+outlineColor: 252525FF
+type: tank
+name: Ember
+  description: Tier 3 tank that fires lasers into enemies.
+research: {
+  parent: fire
+  research: fire
+}
+armor: 2
+hitSize: 24
+squareShape: true
+singleTarget: false
+omniMovement: false
+rotateMoveFirst: true
+rotateSpeed: 2.75
+speed: 0.95
+flying: false
+health: 970
+range: 190
+weapons: [
+  {
+    name: fire-gun
+    mirror: false
+    top: false
+    x: 0
+    y: 0
+    layerOffset: 1
+    rotate: true
+    inaccuracy: 3
+    rotateSpeed: 3.5
+    shootY: 8
+    reload: 60
+    recoil: 0.6
+    shootSound: shoot
+      shoot: {
+  shots: 2
+  shotDelay: 1
+}
+    bullet: {
+      type: LaserBulletType
+    absorbable: false
+    shrinkY: 0
+    shrinkX: 0
+    speed: 2.5
+    lifetime: 2
+    length: 150
+    width: 8
+    damage: 65
+    }
+  }
+]
