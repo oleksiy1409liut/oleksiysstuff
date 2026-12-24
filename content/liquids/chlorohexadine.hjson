@@ -1,0 +1,17 @@
+name: Chlorohexadine
+description: A sterilizing compound of chlorine, used in power generation.
+heatCapacity: 0.1
+viscosity: 0.0
+explosiveness: 0.0
+temperature: 0.4
+coolant: true
+gas: false
+color: 87ceeb
+flammability: 0.05
+gasColor: c0ecff
+barColor: 87ceeb
+incinerable: true
+lightColor: c0ecff
+research: {
+parent: rock
+  }
