@@ -1,0 +1,12 @@
+{
+name: Trinomium
+description: Highly dense and strong metal, impervious to electric currents and can sometimes absorb them to reassemble itself.
+cost: 2.0
+color: ffaa5f
+flammability: 0.0
+radioactivity: 0.0
+reactivity: 0.0
+hardness: 2
+explosiveness: 0
+research: nylonium
+}
