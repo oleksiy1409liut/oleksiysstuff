@@ -1,0 +1,16 @@
+type: LiquidBridge
+name: Heatproof Pipe Bridge
+description: Moves liquids above terrain and other blocks
+fadeIn: false
+moveArrows: false
+arrowSpacing: 6
+range: 6
+hasPower: false
+category: liquid
+research: heatproof-pipe
+requirements: [
+  rock/5
+  iron-chunk/3
+]
+researchCostMultiplier: 0.5
+liquidCapacity: 30
