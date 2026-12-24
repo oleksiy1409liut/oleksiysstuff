@@ -1,0 +1,12 @@
+{
+name: Nylonium
+description: An compound of titanium, copper and manganese, tough and has high energy conductivity.
+cost: 1.5
+color: f08dd5
+flammability: 0.0
+radioactivity: 0.0
+reactivity: 0.0
+hardness: 2
+explosiveness: 0
+research: manganese
+}
