@@ -1,0 +1,17 @@
+name: Carbon Dioxide
+description: Mostly a product of burning certain fuels or what organic beings make from breathing.
+heatCapacity: 0.0
+viscosity: 0.0
+explosiveness: 0.0
+temperature: 0.2
+coolant: false
+gas: true
+color: 4d4e58
+flammability: 0.0
+gasColor: 7b7b7b
+barColor: 4d4e58
+incinerable: true
+lightColor: 7b7b7b
+research: {
+parent: lava
+  }
