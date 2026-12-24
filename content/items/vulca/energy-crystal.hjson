@@ -1,0 +1,12 @@
+{
+name: Energy Crystal
+description: A crystal made of a complex compound that produces and stores high amount of energy, used in energy weaponry and power production.
+cost: 1.5
+color: c2bffb
+flammability: 0.0
+radioactivity: 0.0
+reactivity: 0.0
+hardness: 2
+explosiveness: 0
+research: nylonium
+}
