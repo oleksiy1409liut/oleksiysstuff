@@ -20,7 +20,8 @@ weapons: [
     mirror: false
     name: heat-gun
     ejectEffect: none
-    top: false
+    top: true
+    rotate: true
     shootY: 2
     reload: 10
     bullet: {
