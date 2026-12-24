@@ -31,12 +31,11 @@ drawer: {
       under: true
       x: -16
       y: 12
-      rotation: 10
       // opens while aiming
       progress: warmup
       moveX: 4.5
       moveY: 2.5
-      moveRot: -17
+      moveRot: -20
       // kicks on each shot
       moves: [
         {
