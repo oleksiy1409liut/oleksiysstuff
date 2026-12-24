@@ -41,8 +41,8 @@ weapons: [
     absorbable: false
     shrinkY: 0
     shrinkX: 0
-    speed: 2.5
-    lifetime: 10
+    speed: 0
+    lifetime: 15
     length: 150
     width: 8
     damage: 65
