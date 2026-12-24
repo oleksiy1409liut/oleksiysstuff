@@ -43,7 +43,6 @@ category: "crafting"
 research: {
  parent: metaglass-oven
  objectives: [
-   water,
    chromium,
   {
   type: Sector complete
