@@ -1,0 +1,35 @@
+name: Carbon Generator
+description: Produces power from burning carbon, produces carbon dioxide.
+type: ConsumeGenerator
+health: 300
+size: 2
+hasPower: true
+hasLiquids: true
+squareSprite: false
+powerProduction: 2
+itemDuration: 30
+outputLiquid: carbon-dioxide/0.1
+craftEffect: coalSmeltsmoke
+
+consumes: {
+items: [
+  carbon/1
+]
+}
+category: power
+research: {
+  parent: hydrogen-fuel-cell
+    objectives: [
+     carbon
+    {
+    type: SectorComplete
+    preset: v2-lava-valley
+    }
+  ]
+}
+
+requirements: [
+  iron-chunk/50
+  steel-plate/30
+  carbon/10
+]
