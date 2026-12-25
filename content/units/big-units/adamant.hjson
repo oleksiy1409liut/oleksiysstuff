@@ -4,7 +4,7 @@ description: Destruction.
 health: 250000
 flying: true
 armor: 200
-speed: 1
+speed: 1.2
 hitSize: 160
 isEnemy: true
 drag: 0.6
@@ -14,20 +14,20 @@ outlineColor: 242323
 weapons: [
 {
 name: adamant-railgun
-x: -47.5
-y: -95.75
+x: 0
+y: 0
 layerOffset: 0.125
 recoil: 3
 shootCone: 0.1
-mirror: true
-alternate: true
+mirror: false
+alternate: false
 rotate: true
 rotateSpeed: 1.25
 controllable: true
 autoTarget: true
 shootSound: shootForeshadow
 shootSoundVolume: 2
-reload: 240
+reload: 120
 recoilTime: 60
 cooldownTime: 140
 inaccuracy: 0
@@ -35,9 +35,6 @@ targetInterval: 2
 targetSwitchInterval: 0
 shoot: {
 type: ShootBarrel
-barrels: [
-0, 42, 0
-]
 shots: 20
 shotDelay: 6
 }
