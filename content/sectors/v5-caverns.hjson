@@ -1,6 +1,6 @@
 localizedName: Caverns
 description: Another cave sector, but now it is a much bigger one with lava and hydrogen peroxide at the same time, expect high amount of enemies.
-captureWave: 20
+captureWave: 30
 planet: 6-vulca
 sector: 455
 research: {
