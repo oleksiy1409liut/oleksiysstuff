@@ -1,0 +1,12 @@
+{
+name: Red Phosphorus
+description: The more stable allotrope of phosphorus, also flammable but can be used in more ways.
+cost: 1.5
+color: ff2c00
+flammability: 0.7
+radioactivity: 0.0
+reactivity: 0.3
+hardness: 4
+explosiveness: 0.1
+research: energy-crystal
+}
