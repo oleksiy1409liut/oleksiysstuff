@@ -5,7 +5,7 @@ squareSprite: false
 outlineColor: 36363C
 size: 2
 health: 1000
-reload: 30
+reload: 15
 range: 180
 maxAmmo: 15
 recoil: 0.8
