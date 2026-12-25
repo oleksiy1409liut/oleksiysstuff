@@ -45,6 +45,7 @@ ammoTypes: {
     width: 3
     height: 3
     damage: 6
+    reloadMultiplier: 1.2
     fragBullets: 2
     fragBullet: {
       damage: 3
