@@ -27,9 +27,9 @@ rotateSpeed: 1
 controllable: true
 shootSound: shootForeshadow
 shootSoundVolume: 2
-reload: 60
+reload: 180
 recoilTime: 60
-inaccuracy: 7
+inaccuracy: 5
 targetInterval: 2
 targetSwitchInterval: 0
 shoot: {
