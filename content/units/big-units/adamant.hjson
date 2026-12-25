@@ -27,15 +27,16 @@ rotateSpeed: 1
 controllable: true
 shootSound: shootForeshadow
 shootSoundVolume: 2
-reload: 120
+reload: 60
 recoilTime: 60
 inaccuracy: 3
+shootY: 18
 targetInterval: 2
 targetSwitchInterval: 0
 shoot: {
 type: ShootBarrel
 shots: 5
-shotDelay: 1
+shotDelay: 6
 }
 parts: [{
 type: FlarePart
