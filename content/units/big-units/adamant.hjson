@@ -16,7 +16,7 @@ weapons: [
 {
 name: adamant-railgun
 x: 0
-y: 0
+y: -16
 layerOffset: 0.125
 recoil: 3
 shootCone: 0.1
@@ -93,14 +93,14 @@ interp: pow3In
 bullet: {
 type: RailBulletType
 pierceDamageFactor: 1
-damage: 300
-length: 10000
+damage: 200
+length: 400
 knockback: 25
 status: shocked
 setDefaults: false
 pointEffectSpace: 60
 pierce: false
-buildingDamageMultiplier: 2
+buildingDamageMultiplier: 1.5
 fragOnDespawn: false
 pointEffect: {
 type: MultiEffect
@@ -288,7 +288,7 @@ colorTo: FFFFFF00
           trailWidth: 1
           homingPower: 0.2
           width: 4
-          damage: 80
+          damage: 70
         }
         shoot: {
           type: ShootSpread
@@ -315,7 +315,7 @@ colorTo: FFFFFF00
         bullet: {
           type: LightningBulletType
           lightningLength: 40
-          damage: 50
+          damage: 40
           lightningColor: ff8545ff
         }
         shoot: {
