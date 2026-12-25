@@ -17,6 +17,7 @@ shoot: {
   4, 8, 0
   -4, 8, 0
   ]
+  alternate: true
 }
 
 ammoTypes: {
