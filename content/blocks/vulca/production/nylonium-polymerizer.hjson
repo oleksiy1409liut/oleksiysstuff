@@ -55,6 +55,10 @@ research: {
   objectives: [
    peroxide-electrolyzer,
    lava,
+{
+type: SectorComplete
+preset: v5-caverns
+}
 ]
 requirements: [steel-plate/900, manganese/900, iron-chunk/900]
 }
