@@ -54,8 +54,6 @@ ammoTypes: {
 }
 
     }
-  }
-
 requirements: [
   copper/15
   lead/15
