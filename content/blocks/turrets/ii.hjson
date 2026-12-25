@@ -1,0 +1,71 @@
+type: ItemTurret
+name: II
+description: Second turret of the new regiment, fires metal from 2 barrels.
+squareSprite: false
+outlineColor: 36363C
+size: 2
+health: 1000
+reload: 30
+range: 180
+maxAmmo: 15
+recoil: 0.8
+rotateSpeed: 2
+shootSound: shootDuo
+shoot: [
+  type: ShootBarrel
+  barrels: [
+  4, 8
+  -4, 8
+  ]
+]
+
+ammoTypes: {
+  copper: {
+    type: BasicBulletType
+    absorbable: true
+    shrinkX: 0
+    shrinkY: 0
+    speed: 4
+    lifetime: 60
+    width: 3
+    height: 7
+    damage: 18
+    }
+  graphite: {
+    type: BasicBulletType
+    absorbable: true
+    shrinkX: 0
+    shrinkY: 0
+    speed: 4
+    lifetime: 60
+    width: 4
+    height: 6
+    damage: 25
+    }
+  silicon: {
+    type: BasicBulletType
+    absorbable: true
+    shrinkX: 0
+    shrinkY: 0
+    speed: 5
+    lifetime: 20
+    width: 3
+    height: 3
+    damage: 14
+    fragBullets: 4
+    fragBullet: {
+      damage: 8
+      speed: 2
+      lifetime: 20
+  }
+}
+
+    }
+requirements: [
+  copper/50
+  graphite/35
+  silicon/20
+]
+category: turret
+research: i
+researchCostMultiplier: 0.5
