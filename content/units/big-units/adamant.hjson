@@ -27,15 +27,15 @@ rotateSpeed: 1
 controllable: true
 shootSound: shootForeshadow
 shootSoundVolume: 2
-reload: 180
+reload: 30
 recoilTime: 60
-inaccuracy: 5
+inaccuracy: 4
 targetInterval: 2
 targetSwitchInterval: 0
 shoot: {
 type: ShootBarrel
-shots: 10
-shotDelay: 6
+shots: 2
+shotDelay: 2
 }
 parts: [{
 type: FlarePart
@@ -93,7 +93,7 @@ interp: pow3In
 bullet: {
 type: RailBulletType
 pierceDamageFactor: 1
-damage: 1000
+damage: 1200
 length: 10000
 knockback: 25
 status: shocked
@@ -288,7 +288,7 @@ colorTo: FFFFFF00
           trailWidth: 1
           homingPower: 0.2
           width: 4
-          damage: 75
+          damage: 150
         }
         shoot: {
           shots: 20
@@ -296,4 +296,31 @@ colorTo: FFFFFF00
         }
         reload: 120
    }
+  {
+        type: Weapon
+        alternate: false
+        mirror: false
+        name: adamant-gun2
+        x: 0
+        inaccuracy: 2
+        y: 34
+        recoils: 1
+        recoil: 2
+        recoilTime: 150
+        reload: 300
+        bullet: {
+          type: LightningBulletType
+          lightningLength: 40
+          damage: 300
+          lightningColor: ff8545ff
+        }
+        shoot: {
+          shots: 20
+          shotDelay: 2
+        }
+      }
+    ]
+  }
+}
+
 ]
