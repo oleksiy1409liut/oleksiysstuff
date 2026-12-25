@@ -291,6 +291,8 @@ colorTo: FFFFFF00
           damage: 150
         }
         shoot: {
+          type: ShootSpread
+          spread: 4
           shots: 20
           shotDelay: 3
         }
