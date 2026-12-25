@@ -265,5 +265,33 @@ colorTo: FFFFFF00
 
 }
 }
-
+{
+        type: Weapon
+        name: adamant-gun2
+        x: 20
+        y: 16
+        mirror: true
+        alternate: false
+        top: true
+        layerOffset: 1
+        recoils: 1
+        recoilTime: 60
+        alternate: false
+        bullet: {
+          type: MissileBulletType
+          height: 24
+          lifetime: 120
+          speed: 5
+          trailLength: 16
+          trailWidth: 1
+          homingPower: 0.2
+          width: 4
+          damage: 75
+        }
+        shoot: {
+          shots: 20
+          shotDelay: 3
+        }
+        reload: 120
+   }
 ]
