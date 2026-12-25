@@ -302,6 +302,8 @@ colorTo: FFFFFF00
         mirror: false
         name: adamant-gun2
         x: 0
+        rotate: true
+        rotateSpeed: 1.5
         inaccuracy: 2
         y: 34
         recoils: 1
