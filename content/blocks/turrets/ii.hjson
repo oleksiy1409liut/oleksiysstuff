@@ -14,8 +14,8 @@ shootSound: shootDuo
 shoot: {
   type: ShootBarrel
   barrels: [
-  4, 8
-  -4, 8
+  4, 8, 0
+  -4, 8, 0
   ]
 }
 
