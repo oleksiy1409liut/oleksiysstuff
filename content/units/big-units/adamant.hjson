@@ -1,9 +1,9 @@
 type: flying
 name: Adamant
 description: Destruction.
-health: 250000
+health: 65000
 flying: true
-armor: 200
+armor: 40
 speed: 1.2
 hitSize: 92
 isEnemy: true
@@ -93,14 +93,14 @@ interp: pow3In
 bullet: {
 type: RailBulletType
 pierceDamageFactor: 1
-damage: 1200
+damage: 300
 length: 10000
 knockback: 25
 status: shocked
 setDefaults: false
 pointEffectSpace: 60
 pierce: false
-buildingDamageMultiplier: 0.5
+buildingDamageMultiplier: 2
 fragOnDespawn: false
 pointEffect: {
 type: MultiEffect
@@ -288,7 +288,7 @@ colorTo: FFFFFF00
           trailWidth: 1
           homingPower: 0.2
           width: 4
-          damage: 150
+          damage: 80
         }
         shoot: {
           type: ShootSpread
@@ -315,7 +315,7 @@ colorTo: FFFFFF00
         bullet: {
           type: LightningBulletType
           lightningLength: 40
-          damage: 300
+          damage: 50
           lightningColor: ff8545ff
         }
         shoot: {
