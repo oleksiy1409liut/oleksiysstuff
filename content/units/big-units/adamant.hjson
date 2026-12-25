@@ -267,7 +267,7 @@ colorTo: FFFFFF00
 }
 {
         type: Weapon
-        name: adamant-gun2
+        name: adamant-gun1
         x: 20
         y: 16
         mirror: true
