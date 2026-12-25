@@ -1,0 +1,257 @@
+{
+name: flare9eidolon-electricizer
+x: -47.5
+y: -95.75
+layerOffset: 0.125
+recoil: 3
+shootCone: 0.1
+mirror: true
+alternate: true
+rotate: true
+rotateSpeed: 1.25
+controllable: true
+autoTarget: true
+shootSound: shootForeshadow
+shootSoundVolume: 2
+reload: 240
+recoilTime: 60
+cooldownTime: 140
+inaccuracy: 0
+targetInterval: 2
+targetSwitchInterval: 0
+shoot: {
+type: ShootBarrel
+barrels: [
+0, 42, 0
+]
+shots: 20
+shotDelay: 6
+}
+parts: [{
+type: FlarePart
+y: 42
+layer: 105
+followRotation: false
+sides: 4
+color1: FFA66575
+color2: FFFFFF
+radius: 0
+radiusTo: 65
+stroke: 8
+progress: {
+type: recoil
+ops: [{
+op: curve
+interp: pow3In
+}]}
+}{
+type: FlarePart
+y: 42
+layer: 105
+followRotation: true
+sides: 2
+color1: FFA66575
+color2: FFFFFF
+radius: 0
+radiusTo: 100
+stroke: 6
+progress: {
+type: recoil
+ops: [{
+op: curve
+interp: pow3In
+}]}
+}{
+type: FlarePart
+y: 42
+layer: 105
+followRotation: true
+rotation: 90
+sides: 2
+color1: FFA66575
+color2: FFFFFF
+radius: 0
+radiusTo: 150
+stroke: 5
+progress: {
+type: recoil
+ops: [{
+op: curve
+interp: pow3In
+}]}
+}]
+bullet: {
+type: RailBulletType
+pierceDamageFactor: 1
+damage: 2000
+length: 10000
+knockback: 25
+status: shocked
+setDefaults: false
+pointEffectSpace: 60
+pierce: false
+buildingDamageMultiplier: 0.1
+fragOnDespawn: false
+pointEffect: {
+type: MultiEffect
+effects: [
+{
+line: true
+cap: true
+particles: 2
+baseRotation: -180
+clip: 200
+offsetX: -200
+cone: 15
+length: -10
+baseLength: 5
+lifetime: 10
+strokeFrom: 3
+strokeTo: 0
+lenFrom: 100
+lenTo: 100
+colorFrom: FFA66580
+colorTo: FFA66580
+}
+{
+line: true
+cap: true
+particles: 2
+baseRotation: 0
+clip: 200
+cone: 15
+length: 10
+baseLength: 5
+lifetime: 10
+strokeFrom: 3
+strokeTo: 0
+lenFrom: 100
+lenTo: 100
+colorFrom: FFA66580
+colorTo: FFA66580
+}
+{
+line: true
+cap: true
+particles: 1
+baseRotation: 0
+clip: 200
+cone: 5
+length: 10
+baseLength: 5
+lifetime: 12
+strokeFrom: 2
+strokeTo: 0
+lenFrom: 100
+lenTo: 100
+colorFrom: FFA665FF
+colorTo: FFA665FF
+}
+{
+line: true
+cap: true
+particles: 1
+baseRotation: -180
+clip: 200
+offsetX: -200
+cone: 5
+length: -10
+baseLength: 5
+lifetime: 12
+strokeFrom: 2
+strokeTo: 0
+lenFrom: 100
+lenTo: 100
+colorFrom: FFA665FF
+colorTo: FFA665FF
+}
+{
+line: true
+cap: true
+particles: 1
+baseRotation: 0
+clip: 200
+offsetX: 0
+cone: 1.5
+length: 10
+baseLength: 5
+lifetime: 12
+strokeFrom: 2
+strokeTo: 0
+lenFrom: 100
+lenTo: 100
+colorFrom: FFFFFFFF
+colorTo: FFFFFFFF
+}
+]
+}
+
+hitEffect: {
+type: MultiEffect
+effects: [
+{
+line: true
+cap: true
+particles: 4
+baseRotation: -180
+clip: 200
+cone: 75
+length: 45
+baseLength: 5
+lifetime: 10
+strokeFrom: 2
+strokeTo: 0
+lenFrom: 150
+lenTo: 0
+colorFrom: FFA665FF
+colorTo: FFA665FF
+}
+{
+line: true
+cap: true
+particles: 1
+baseRotation: -180
+clip: 200
+cone: 15
+length: 45
+baseLength: 5
+lifetime: 10
+strokeFrom: 4
+strokeTo: 0
+lenFrom: 225
+lenTo: 50
+colorFrom: FFA665FF
+colorTo: FFA665FF
+}
+{
+particles: 7
+length: 60
+baseLength: 10
+lifetime: 15
+baseRotation: 0
+cone: 360
+sizeFrom: 25
+sizeTo: 0
+sizeInterp: linear
+colorFrom: FFA665
+colorTo: FFA66500
+}
+{
+particles: 3
+length: 13
+baseLength: 0
+lifetime: 15
+baseRotation: 0
+cone: 360
+sizeFrom: 18
+sizeTo: 0
+sizeInterp: pow3In
+colorFrom: FFFFFF
+colorTo: FFFFFF00
+}
+
+]
+}
+
+}
+}
