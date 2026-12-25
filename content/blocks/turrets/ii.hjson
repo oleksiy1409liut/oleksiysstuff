@@ -11,13 +11,13 @@ maxAmmo: 15
 recoil: 0.8
 rotateSpeed: 2
 shootSound: shootDuo
-shoot: [
+shoot: {
   type: ShootBarrel
   barrels: [
   4, 8
   -4, 8
   ]
-]
+}
 
 ammoTypes: {
   copper: {
