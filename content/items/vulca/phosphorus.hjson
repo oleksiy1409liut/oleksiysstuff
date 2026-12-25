@@ -1,0 +1,12 @@
+{
+name: White Phosphorus
+description: A allotrope of phosphorus, highly combustible and may spark fire in air.
+cost: 1.5
+color: fbfbfb
+flammability: 2.5
+radioactivity: 0.0
+reactivity: 1.0
+hardness: 4
+explosiveness: 0.7
+research: energy-crystal
+}
