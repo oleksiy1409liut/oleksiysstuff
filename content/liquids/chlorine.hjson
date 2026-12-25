@@ -6,12 +6,12 @@ explosiveness: 0.1
 temperature: 0.2
 coolant: false
 gas: true
-color: d37f47
+color: 6aa95e
 flammability: 0.3
-gasColor: 62ae7f
-barColor: d37f47
+gasColor: 80cb71
+barColor: 6aa95e
 incinerable: true
-lightColor: 62ae7f
+lightColor: 80cb71
 research: {
 parent: lava
   }
