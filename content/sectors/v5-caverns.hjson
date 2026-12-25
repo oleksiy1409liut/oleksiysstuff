@@ -1,0 +1,18 @@
+localizedName: Caverns
+description: Another cave sector, but now it is a much bigger one with lava and hydrogen peroxide at the same time, expect high amount of enemies.
+captureWave: 20
+planet: 6-vulca
+sector: 455
+research: {
+parent: v4-vent-entrance
+  objectives: [
+  manganese,
+  bite,
+  {
+  type: SectorComplete
+  preset: v4-vent-entrance
+  }
+ ]
+}
+difficulty: 5
+alwaysUnlocked: false
