@@ -31,6 +31,7 @@ ammoTypes: {
     width: 3
     height: 7
     damage: 18
+    reloadMultiplier: 1.5
     }
   graphite: {
     type: BasicBulletType
@@ -41,7 +42,8 @@ ammoTypes: {
     lifetime: 60
     width: 4
     height: 6
-    damage: 25
+    damage: 30
+    reloadMultiplier: 0.95
     }
   silicon: {
     type: BasicBulletType
@@ -53,6 +55,7 @@ ammoTypes: {
     width: 4
     height: 7
     damage: 14
+    reloadMultiplier: 0.85
     fragBullets: 4
     fragBullet: {
       damage: 8
