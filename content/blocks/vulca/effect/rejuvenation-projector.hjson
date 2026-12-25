@@ -2,7 +2,7 @@ type: RegenProjector
 name: Rejuvenation Projector
 description: Slowly repairs nearby allied buildings.
 size: 1
-range: 5
+range: 6
 researchCostMultiplier: 0.5
 research: core-melt
 baseColor: ffaa5f
@@ -34,7 +34,7 @@ consumes: {
 }
 optionalUseTime: 180
 optionalMultiplier: 2
-healPercent: 0.02
+healPercent: 0.03
 requirements: [
   rock/25
   steel-plate/10
