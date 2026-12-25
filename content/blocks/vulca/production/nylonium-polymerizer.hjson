@@ -1,0 +1,61 @@
+{
+    type: "GenericCrafter",
+    category: "crafting",
+    name: "Nylonium Polymerizer",
+    description: "Extracts titanium and copper from lava to smelt it with manganese into nylonium polymer, produces chlorine as a byproduct.",
+    liquidCapacity: 120
+    itemCapacity: 15
+    squareSprite: false
+    hasLiquids: true
+    size: 3
+
+      "consumes": {
+      liquids: [
+        lava/0.4
+      ]
+      items: [
+        manganese/2
+      ]
+      power: 4
+      },
+      craftTime: 60
+      craftEffect: smeltsmoke
+    outputLiquid: chlorine/0.2
+    outputItems: [
+      nylonium/1
+]
+    health: 400,
+
+drawer: {
+  type: DrawMulti
+  drawers: [
+    {
+      type: DrawRegion
+      suffix: -bottom
+    }
+    {
+      type: DrawLiquidRegion
+      drawLiquid: lava
+      suffix: -liquid
+      padding: 3
+    }
+    {
+      type: DrawDefault
+    }
+  ]
+}
+
+    requirements: [
+        manganese/95
+        steel-plate/140
+        carbon/110
+    ],
+research: {
+  parent: carbon-separator
+  objectives: [
+   peroxide-electrolyzer,
+   lava,
+]
+requirements: [steel-plate/900, manganese/900, iron-chunk/900]
+}
+}
