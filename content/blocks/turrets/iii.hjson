@@ -35,6 +35,8 @@ ammoTypes: {
     height: 8
     damage: 24
     reloadMultiplier: 1.15
+    status: pierced
+    statusDuration: 60
     }
   titanium: {
     type: BasicBulletType
@@ -47,6 +49,8 @@ ammoTypes: {
     height: 9
     damage: 40
     reloadMultiplier: 0.85
+    status: pierced
+    statusDuration: 180
     }
   pyratite: {
     type: BasicBulletType
@@ -59,11 +63,15 @@ ammoTypes: {
     height: 8
     damage: 20
     reloadMultiplier: 1.05
+    status: pierced
+    statusDuration: 60
     fragBullets: 6
     fragBullet: {
       damage: 10
       speed: 5
       lifetime: 5
+      status: burning
+      statusDuration: 120
   }
 }
 
