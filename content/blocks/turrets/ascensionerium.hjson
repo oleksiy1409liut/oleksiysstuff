@@ -18,30 +18,43 @@ shoot: {
   shots: 1
   barrels: 2
   spread: 6
-  firstShotDelay: 60
+  firstShotDelay: 10
   shotDelay: 2.5
 }
-ammoTypes: {
-  copper: {
-    type: BasicBulletType
-    absorbable: true
-    shrinkX: 0
-    shrinkY: 0
-    speed: 3.5
-    lifetime: 90
-    width: 9
-    height: 9
-    damage: 1
-    trailColor: CBD97FFF
-    trailParam: 2
-    trailLength: 4
-    trailWidth: 2
-    trailEffect: none
-    status: slow
-    statusDuration: 60
+    shootY: 42
+    ammoTypes: {
+      surge-alloy: {
+        width: 24
+        height: 24
+        speed: 1.75
+        lifetime: 600
+        makeFire: true
+        incendAmount: 6
+        incendSpread: 16
+        splashDamage: 6000
+        splashDamageRadius: 80
+        shootEffect: instShoot
+        hitEffect: reactorExplosion
+        trailEffect: blastsmoke
+        trailLength: 24
+        trailWidth: 5
+        trailColor: ffe295ff
+        damage: 400
+        intervalRandomSpread: 10
+        intervalBullet: {
+          type: LightningBulletType
+          lightningColor: ffd27dff
+          status: oleksiyresprites-mild-emp
+          damage: 100
+          shootSound: shootArc
+        }
+        bulletInterval: 2
+        intervalBullets: 2
+        despawnEffect: reactorExplosion
+        smokeEffect: reactorsmoke
+      }
     }
-  }
-
+  
 requirements: [
   lead/300000
 
