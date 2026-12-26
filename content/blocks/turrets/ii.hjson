@@ -9,7 +9,7 @@ reload: 15
 range: 180
 maxAmmo: 15
 recoil: 0.8
-rotateSpeed: 2
+rotateSpeed: 5
 shootSound: shootDuo
 shoot: {
   type: ShootBarrel
