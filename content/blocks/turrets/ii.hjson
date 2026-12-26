@@ -50,8 +50,8 @@ ammoTypes: {
     absorbable: true
     shrinkX: 0
     shrinkY: 0
-    speed: 5
-    lifetime: 20
+    speed: 5.1
+    lifetime: 30
     width: 4
     height: 7
     damage: 14
