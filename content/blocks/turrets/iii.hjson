@@ -29,12 +29,12 @@ ammoTypes: {
     absorbable: true
     shrinkX: 0
     shrinkY: 0
-    speed: 5
+    speed: 5.1
     lifetime: 60
     width: 5
     height: 8
-    damage: 24
-    reloadMultiplier: 1.15
+    damage: 26
+    reloadMultiplier: 1.2
     status: pierced
     statusDuration: 60
     }
@@ -43,12 +43,12 @@ ammoTypes: {
     absorbable: true
     shrinkX: 0
     shrinkY: 0
-    speed: 4
+    speed: 4.1
     lifetime: 80
     width: 7
     height: 9
-    damage: 40
-    reloadMultiplier: 0.85
+    damage: 50
+    reloadMultiplier: 0.88
     status: pierced
     statusDuration: 180
     }
@@ -61,11 +61,11 @@ ammoTypes: {
     lifetime: 60
     width: 6
     height: 8
-    damage: 20
+    damage: 18
     reloadMultiplier: 1.05
     status: pierced
     statusDuration: 60
-    fragBullets: 6
+    fragBullets: 5
     fragBullet: {
       damage: 10
       speed: 5
