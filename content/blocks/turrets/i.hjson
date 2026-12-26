@@ -5,7 +5,7 @@ squareSprite: false
 outlineColor: 36363C
 size: 1
 health: 275
-reload: 60
+reload: 40
 range: 120
 maxAmmo: 10
 recoil: 0.7
@@ -22,7 +22,7 @@ ammoTypes: {
     lifetime: 30
     width: 4
     height: 6
-    damage: 12
+    damage: 13
     }
   lead: {
     type: BasicBulletType
@@ -33,7 +33,7 @@ ammoTypes: {
     lifetime: 40
     width: 3
     height: 5
-    damage: 9
+    damage: 10
     }
   sand: {
     type: BasicBulletType
@@ -44,7 +44,7 @@ ammoTypes: {
     lifetime: 20
     width: 3
     height: 3
-    damage: 6
+    damage: 7
     reloadMultiplier: 1.2
     fragBullets: 2
     fragBullet: {
