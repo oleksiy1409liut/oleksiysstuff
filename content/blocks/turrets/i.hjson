@@ -9,7 +9,7 @@ reload: 60
 range: 120
 maxAmmo: 10
 recoil: 0.7
-rotateSpeed: 2
+rotateSpeed: 7
 shootSound: shootDuo
 
 ammoTypes: {
