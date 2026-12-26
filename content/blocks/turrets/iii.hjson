@@ -33,10 +33,10 @@ ammoTypes: {
     lifetime: 60
     width: 5
     height: 8
-    damage: 26
-    reloadMultiplier: 1.2
+    damage: 28
+    reloadMultiplier: 1.22
     status: pierced
-    statusDuration: 60
+    statusDuration: 70
     }
   titanium: {
     type: BasicBulletType
@@ -61,17 +61,17 @@ ammoTypes: {
     lifetime: 60
     width: 6
     height: 8
-    damage: 18
-    reloadMultiplier: 1.05
+    damage: 15
+    reloadMultiplier: 1.07
     status: pierced
     statusDuration: 60
     fragBullets: 5
     fragBullet: {
-      damage: 10
+      damage: 8
       speed: 5
-      lifetime: 5
+      lifetime: 4
       status: burning
-      statusDuration: 120
+      statusDuration: 90
   }
 }
 
