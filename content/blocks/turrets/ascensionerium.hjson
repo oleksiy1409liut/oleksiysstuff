@@ -31,7 +31,7 @@ shoot: {
         makeFire: true
         incendAmount: 6
         incendSpread: 16
-        splashDamage: 6000
+        splashDamage: 4000
         splashDamageRadius: 80
         shootEffect: instShoot
         hitEffect: reactorExplosion
@@ -45,11 +45,11 @@ shoot: {
           type: LightningBulletType
           lightningColor: ffd27dff
           status: oleksiyresprites-mild-emp
-          damage: 100
+          damage: 75
           shootSound: shootArc
         }
         bulletInterval: 2
-        intervalBullets: 2
+        intervalBullets: 3
         despawnEffect: reactorExplosion
         smokeEffect: reactorsmoke
       }
