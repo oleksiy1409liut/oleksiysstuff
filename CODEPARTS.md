@@ -28,3 +28,22 @@ coolant: {
     color: anuke makes this do nothing
 }
 ```
+raigun locuys like thing by skye:
+
+```
+shootType: {
+  type: RailBulletType
+  hitEffect: hitBulletColor
+  damage: 22
+  buildingDamageMultiplier: 0.5
+  range: 125
+  pierceEffect: hitBulletSmall
+  endEffect: hitBulletSmall
+  hitColor: 00ffffff
+  pierce: true
+  pierceCap: -1
+  shootEffect: shootScepterSecondary
+  pointEffect: sparkShoot
+  length: 160
+}
+```
