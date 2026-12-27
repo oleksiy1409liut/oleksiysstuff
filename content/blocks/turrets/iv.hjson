@@ -1,0 +1,86 @@
+type: ItemTurret
+name: IV
+description: Fourth turret of the new regiment, fires a rain of tiny bullets.
+squareSprite: false
+outlineColor: 36363C
+size: 4
+health: 2300
+reload: 120
+range: 320
+maxAmmo: 20
+recoil: 0.8
+rotateSpeed: 2
+shootSound: shootSalvo
+shoot: {
+  type: ShootBarrel
+  barrels: [
+  0, 0, 0
+  ]
+  shots: 5
+  spread: 1.5
+  alternate: false
+}
+
+ammoTypes: {
+  titanium: {
+    type: BasicBulletType
+    absorbable: true
+    shrinkX: 0
+    shrinkY: 0
+    speed: 5.25
+    lifetime: 60
+    width: 7
+    height: 10
+    damage: 75
+    reloadMultiplier: 1.2
+    status: pierced
+    statusDuration: 120
+    }
+  thorium: {
+    type: BasicBulletType
+    absorbable: true
+    shrinkX: 0
+    shrinkY: 0
+    speed: 3.5
+    lifetime: 90
+    width: 8
+    height: 12
+    damage: 100
+    reloadMultiplier: 0.85
+    status: pierced
+    statusDuration: 300
+    }
+  plastanium: {
+    type: BasicBulletType
+    absorbable: true
+    shrinkX: 0
+    shrinkY: 0
+    speed: 4
+    lifetime: 60
+    width: 8
+    height: 10
+    damage: 85
+    reloadMultiplier: 1.05
+    status: pierced
+    statusDuration: 120
+    fragBullets: 5
+    fragBullet: {
+      damage: 12
+      speed: 5
+      lifetime: 6
+      status: blasted
+      statusDuration: 120
+  }
+}
+
+    }
+requirements: [
+  titanium/250
+  thorium/200
+  silicon/300
+  plastanium/225
+  phase-fabric/150
+]
+category: turret
+research: iii
+researchCostMultiplier: 1.1
