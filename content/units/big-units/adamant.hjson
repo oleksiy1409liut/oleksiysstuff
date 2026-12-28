@@ -1,7 +1,7 @@
 type: flying
 name: Adamant
 description: Destruction.
-health: 65000
+health: 54000
 flying: true
 armor: 40
 speed: 1.2
