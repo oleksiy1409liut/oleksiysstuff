@@ -53,5 +53,5 @@ weapons: [
     trailLength: 12
     trailWidth: 2
     trailEffect: none
-    }
-]
+        }
+     ]
