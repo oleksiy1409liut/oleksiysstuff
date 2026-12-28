@@ -49,6 +49,7 @@ weapons: [
           damage: 100
           pierceArmor: true
         }
+        }
         {
         name: president-sidegun
         alternate: false
