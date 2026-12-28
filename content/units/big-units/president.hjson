@@ -1,22 +1,22 @@
 outlineColor: 252525FF
 type: tank
-name: Thumper
-  description: light tank that fires from a rifle at enemies, can be used as mobile defence too.
+name: President
+  description: Heavy class assault mech, various weapons
 research: {
-  parent: enhanced-constructor
-  research: enhanced-constructor
+  parent: core-nucleus
+  research: core-nucleus
 }
-armor: 2
-hitSize: 14
+armor: 35
+hitSize: 60
 squareShape: true
 singleTarget: false
 omniMovement: false
 rotateMoveFirst: true
 rotateSpeed: 3.5
-speed: 1.2
+speed: 1.0
 flying: false
-health: 190
-range: 160
+health: 47000
+range: 320
 weapons: [
   {
     name: president-front-gun
@@ -35,7 +35,6 @@ weapons: [
     ]
     recoil: 0.2
     shootSound: shootSalvo
-      }
     bullet: {
       type: BasicBulletType
     absorbable: false
@@ -54,4 +53,5 @@ weapons: [
     trailWidth: 2
     trailEffect: none
         }
+      }
      ]
