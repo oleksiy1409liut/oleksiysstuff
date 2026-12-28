@@ -1,5 +1,5 @@
 outlineColor: 252525FF
-type: tank
+type: legs
 name: President
   description: Heavy class assault mech, various weapons
 research: {
@@ -8,6 +8,9 @@ research: {
 }
 armor: 35
 hitSize: 60
+legCount: 2
+legLength: 30
+legSpeed: 0.01
 squareShape: true
 singleTarget: false
 omniMovement: false
