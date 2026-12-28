@@ -29,10 +29,10 @@ weapons: [
     inaccuracy: 5
     shootY: 0
     reload: 120
-    shoot: [
+    shoot: {
       shots: 15
       shotDelay: 3
-    ]
+    }
     recoil: 0.2
     shootSound: shootSalvo
     bullet: {
