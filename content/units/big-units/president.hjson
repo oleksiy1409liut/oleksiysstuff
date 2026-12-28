@@ -35,23 +35,84 @@ weapons: [
     }
     recoil: 0.2
     shootSound: shootSalvo
-    bullet: {
-      type: BasicBulletType
-    absorbable: false
-    shrinkY: 0
-    shrinkX: 0
-    speed: 7.5
-    lifetime: 60
-    height: 18
-    width: 12
-    damage: 20
-    splashDamage: 180
-    splashDamageRadius: 80
-    trailColor: CBD97F
-    trailParam: 1
-    trailLength: 12
-    trailWidth: 2
-    trailEffect: none
+        bullet: {
+          type: MissileBulletType
+          lifetime: 60
+          speed: 7
+          trailWidth: 2
+          trailLength: 16
+          width: 6
+          height: 12
+          homingPower: 0.2
+          homingRange: 80
+          homingDelay: 2
+          damage: 100
+          pierceArmor: true
         }
+      {
+        type: Weapon
+        name: president-sidegun
+        alternate: false
+        x: 28
+        recoil: 2
+        recoils: 1
+        recoilTime: 10
+        reload: 30
+        layerOffset: 1
+        shoot: {
+          type: ShootSpread
+          spread: 10
+          shots: 2
+          shotDelay: 3
+        }
+        bullet: {
+          type: BasicBulletType
+          width: 8
+          height: 16
+          speed: 9
+          lifetime: 30
+          damage: 50
+          fragRandomSpread: 15
+          fragBullets: 10
+          fragBullet: {
+            lifetime: 10
+            speed: 6
+            damage: 20
+            status: oleksiyresprites-pierced
+            statusDuration: 120
+          }
+        }
+        shootY: 16
+        shootStatus: fast
+        shootSound: shootEclipse
       }
-     ]
+      {
+        type: Weapon
+        name: president-middle-gun
+        x: 10
+        y: 6
+        shoot: {
+          shots: 10
+          shotDelay: 6
+        }
+        reload: 120
+        alternate: false
+        bullet: {
+          type: RailBulletType
+          length: 400
+          lineEffect: trailFade
+          endEffect: railHit
+          pierceEffect: railHit
+          pointEffect: railTrail
+          damage: 50
+          pierceArmor: true
+          pierceCap: 10
+        }
+        recoil: 0.9
+        recoils: 1
+        recoilTime: 60
+        rotate: true
+        rotateSpeed: 4
+        rotationLimit: 45
+      }
+    ]
