@@ -49,8 +49,7 @@ weapons: [
           damage: 100
           pierceArmor: true
         }
-      {
-        type: Weapon
+        {
         name: president-sidegun
         alternate: false
         x: 28
@@ -87,7 +86,6 @@ weapons: [
         shootSound: shootEclipse
       }
       {
-        type: Weapon
         name: president-middle-gun
         x: 10
         y: 6
