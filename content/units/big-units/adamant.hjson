@@ -323,4 +323,30 @@ colorTo: FFFFFF00
           shotDelay: 2
         }
       }
+      {
+        type: Weapon
+        name: adamant-laserbeam
+        mirror: false
+        alternate: false
+        y: 59
+        x: 0
+        reload: 600
+        bullet: {
+          type: ContinuousLaserBulletType
+          flareColor: ffd27dff
+          width: 8
+          length: 500
+          lifetime: 300
+          damageInterval: 1
+          damage: 50
+          flareLength: 60
+          flareRotSpeed: 1
+          timescaleDamage: true
+          hitColor: ffd27dff
+          lightColor: ffd27dff
+          fadeTime: 60
+          status: pierced
+        }
+        shootStatus: unmoving
+      }
     ]
