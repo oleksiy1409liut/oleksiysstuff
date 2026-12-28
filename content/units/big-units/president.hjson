@@ -23,7 +23,7 @@ weapons: [
     mirror: false
     top: false
     x: 0
-    y: 24
+    y: 16
     layerOffset: 1
     rotate: false
     inaccuracy: 5
