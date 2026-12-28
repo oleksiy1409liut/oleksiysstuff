@@ -6,7 +6,7 @@ research: {
   parent: core-nucleus
   research: core-nucleus
 }
-armor: 35
+armor: 45
 hitSize: 40
 legCount: 2
 legLength: 30
@@ -15,7 +15,7 @@ squareShape: true
 rotateSpeed: 3.5
 speed: 1.0
 flying: false
-health: 47000
+health: 51000
 range: 320
 weapons: [
   {
@@ -30,7 +30,7 @@ weapons: [
     shootY: 0
     reload: 120
     shoot: {
-      shots: 15
+      shots: 16
       shotDelay: 3
     }
     recoil: 0.2
@@ -71,13 +71,13 @@ weapons: [
           height: 16
           speed: 9
           lifetime: 30
-          damage: 50
+          damage: 150
           fragRandomSpread: 15
           fragBullets: 10
           fragBullet: {
             lifetime: 10
             speed: 6
-            damage: 20
+            damage: 50
             status: oleksiyresprites-pierced
             statusDuration: 120
           }
@@ -103,7 +103,7 @@ weapons: [
           endEffect: railHit
           pierceEffect: railHit
           pointEffect: railTrail
-          damage: 50
+          damage: 80
           pierceArmor: true
           pierceCap: 10
         }
