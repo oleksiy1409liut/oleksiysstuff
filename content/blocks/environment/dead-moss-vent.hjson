@@ -6,5 +6,5 @@ effect: ventSteam
 effectColor: 734F3A
 variants: 1
 attributes: {
-  steam/1.2
+  steam: 1.2
 }
