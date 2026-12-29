@@ -48,7 +48,7 @@ ammoTypes: {
     width: 5
     height: 7
     damage: 35
-    homingPower: 0.1
+    homingPower: 0.04
     homingRange: 16
     trailColor: 999ba0
     backColor: 707594
