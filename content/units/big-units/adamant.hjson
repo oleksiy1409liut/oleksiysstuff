@@ -1,6 +1,6 @@
 type: flying
 name: Adamant
-description: Destruction.
+description: Destruction. (body sprite is by melushka)
 health: 54000
 flying: true
 armor: 40
