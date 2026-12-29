@@ -1,0 +1,69 @@
+type: ItemTurret
+name: Break
+description: A slightly smaller variant of the breach.
+researchCostMultiplier: 0.1
+squareSprite: false
+outlineColor: 36363C
+size: 2
+health: 1200
+reload: 20
+range: 160
+maxAmmo: 10
+recoil: 0.9
+rotateSpeed: 4.5
+shootEffect: sparkShoot
+shootY: 2
+shootSound: shootBreach
+drawer: {
+  type: DrawTurret
+  basePrefix: reinforced-
+}
+
+ammoTypes: {
+  beryllium: {
+    type: BasicBulletType
+    absorbable: true
+    shrinkX: 0
+    shrinkY: 0
+    speed: 4
+    lifetime: 60
+    width: 5
+    height: 7
+    damage: 50
+    frontColor: b1dd7e
+    backColor: b1dd7e
+    trailColor: b1dd7e
+    trailParam: 2
+    trailLength: 6
+    trailWidth: 1
+    trailEffect: none
+    }
+    silicon: {
+    type: BasicBulletType
+    absorbable: true
+    shrinkX: 0
+    shrinkY: 0
+    speed: 4
+    lifetime: 60
+    width: 5
+    height: 7
+    damage: 35
+    homingPower: 0.1
+    homingRange: 16
+    trailColor: 999ba0
+    backColor: 707594
+    frontColor: 999ba0
+    trailParam: 2
+    trailLength: 8
+    trailWidth: 1
+    trailEffect: none
+    }
+  }
+
+requirements: [
+  beryllium/100
+  graphite/75
+  silicon/40
+]
+category: turret
+research: hit
