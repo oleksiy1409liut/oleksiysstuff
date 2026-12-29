@@ -1,0 +1,26 @@
+# Read by the Corrosion & Hazards mod. No "hazards-example-" prefix needed here.
+{
+  items: {
+    white-phosphorus: {
+      combustsInAir: true
+      # percent per second, for each block holding it
+      combustionChance: 50
+      # block resistance goes up to 100, so 101 means ONLY a vacuum seal protects
+      combustionThreshold: 101
+    }
+  }
+  blocks: {
+    heatproof-duct: {
+      sealed: true
+      corrosionResistance: 10
+      explosionResistance: 10
+      combustionResistance: 30
+    }
+    heatproof-pipe: {
+      sealed: false
+      corrosionResistance: 20
+      explosionResistance: 10
+      combustionResistance: 40
+    }
+  }
+}
