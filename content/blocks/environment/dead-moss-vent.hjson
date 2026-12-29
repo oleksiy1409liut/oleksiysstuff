@@ -1,0 +1,7 @@
+name: Dead Moss Vent
+type: SteamVent
+blendGroup: dead-moss-floor
+parent: dead-moss-floor
+effect: ventSteam
+effectColor: 734F3A
+variants: 1
