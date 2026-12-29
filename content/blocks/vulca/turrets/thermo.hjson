@@ -37,6 +37,22 @@ ammoTypes: {
         makeFire: true
         statusDuration: 90
       }
+  chlorohexadine: {
+        type: LiquidBulletType
+        radius: 1
+        damage: 6
+        lifetime: 90
+        lengthInterp: fade
+        liquid: chlorohexadine
+        puddleLiquid: chlorohexadine
+        puddleSize: 16
+        puddles: 4
+        puddleRange: 16
+        puddleAmount: 9
+        status: pierced
+        makeFire: true
+        statusDuration: 120
+      }
     }
 
 requirements: [
