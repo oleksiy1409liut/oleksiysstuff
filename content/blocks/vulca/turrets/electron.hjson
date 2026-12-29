@@ -26,7 +26,13 @@ ammoTypes: {
     type: LightningBulletType
     lifetime: 2
     lightningLength: 20
-    damage: 45
+    damage: 30
+    }
+  energy-crystal: {
+    type: LightningBulletType
+    lifetime: 3
+    lightningLength: 25
+    damage: 60
     }
   }
 
