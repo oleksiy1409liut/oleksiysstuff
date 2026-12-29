@@ -1,0 +1,48 @@
+{
+    type: "RectCrafter",
+    category: "crafting",
+    name: "Energy Crystallizer",
+    description: "Crystallizes chlorine, hydrogen and carbon into energy crystals, produces chlorohexadine as a by-product",
+    liquidCapacity: 160
+    hasLiquids: true
+    squareSprite: false
+    shape: [
+      XXXXXX
+      XXXXXX
+      XXXXXX
+    ]
+
+      "consumes": {
+      liquids: [
+        hydrogen/0.4
+        chlorine/0.2
+      ]
+      items: [
+        carbon/2
+      ]
+      },
+      craftTime: 120
+      craftEffect: producesmoke
+
+    outputLiquids: [
+      chlorohexadine/0.1
+    ]
+    outputItem: energy-crystal/1
+
+    health: 700
+
+    requirements: [
+        steel-plate/80
+        carbon/65
+        manganese/90
+        nylonium/50
+    ],
+researchCostMultiplier: 0.7
+research: {
+  parent: nylonium-polymerizer
+  objectives: [
+   chlorine,
+   manganese,
+]
+}
+}
