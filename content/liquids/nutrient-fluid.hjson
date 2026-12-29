@@ -1,0 +1,17 @@
+name: Nutrient Fluid
+description: The blood of every species on gerra.
+heatCapacity: 0.3
+viscosity: 0.1
+explosiveness: 0.0
+temperature: 0.3
+coolant: false
+gas: false
+color: a9ff29
+flammability: 0.15
+gasColor: a9ff29
+barColor: a9ff29
+incinerable: false
+lightColor: a9ff29
+research: {
+ parent: algae-water
+}
