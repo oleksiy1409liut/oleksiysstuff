@@ -6,13 +6,13 @@ squareSprite: false
 outlineColor: 36363C
 size: 2
 health: 1200
-reload: 20
+reload: 40
 range: 160
 maxAmmo: 10
 recoil: 0.9
 rotateSpeed: 4.5
 shootEffect: sparkShoot
-shootY: 2
+shootY: -1
 shootSound: shootBreach
 drawer: {
   type: DrawTurret
@@ -25,8 +25,8 @@ ammoTypes: {
     absorbable: true
     shrinkX: 0
     shrinkY: 0
-    speed: 4
-    lifetime: 60
+    speed: 6
+    lifetime: 25
     width: 5
     height: 7
     damage: 50
@@ -43,8 +43,8 @@ ammoTypes: {
     absorbable: true
     shrinkX: 0
     shrinkY: 0
-    speed: 4
-    lifetime: 60
+    speed: 6
+    lifetime: 25
     width: 5
     height: 7
     damage: 35
