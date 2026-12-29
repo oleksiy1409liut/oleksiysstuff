@@ -7,6 +7,7 @@ description: "Produces nutrient fluid from enriching mineral chunks and algae wa
 size: 3
 itemCapacity: 30
 liquidCapacity: 160
+hasLiquids: true
 squareSprite: false
 health: 300
 consumes: {
