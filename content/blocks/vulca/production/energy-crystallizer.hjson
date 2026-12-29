@@ -17,6 +17,7 @@
         hydrogen/0.4
         chlorine/0.2
       ]
+      power: 5
       items: [
         carbon/2
       ]
