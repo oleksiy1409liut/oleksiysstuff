@@ -1,0 +1,55 @@
+
+type: GenericCrafter
+
+# You can define any block variable below, as long as it is supported by the game.
+name: "Photosynthesis Panel"
+description: "Produces nutrient fluid from enriching mineral chunks and algae water with air."
+size: 3
+itemCapacity: 30
+liquidCapacity: 160
+squareSprite: false
+health: 300
+consumes: {
+  items: [
+    mineral-chunk/2
+  ]
+  liquids: [
+    algae-water/0.4
+  ]
+}
+outputLiquid: nutrient-fluid/0.5
+craftTime: 60
+
+# Back to the default game variables
+drawer: {
+  type: DrawMulti
+  drawers: [
+    {
+      type: DrawRegion
+      suffix: -bottom
+    }
+    {
+      type: DrawLiquidRegion
+      drawLiquid: algae-water
+      suffix: -liquid
+      padding: 3
+    }
+    {
+      type: DrawDefault
+    }
+  ]
+}
+
+requirements: ["mineral-chunk/50", "organic-material/30", "chloroplast/15"]
+category: "crafting"
+research: {
+ parent: organic-separator
+ objectives: [
+   algae-water,
+   chloroplast,
+  {
+  type: Sector complete
+  preset: 1g-containment
+  }
+ ]
+}
