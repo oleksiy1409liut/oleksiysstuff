@@ -58,6 +58,24 @@ ammoTypes: {
     trailWidth: 1
     trailEffect: none
     }
+    1-tungsten-chlorocarbide: {
+    type: BasicBulletType
+    absorbable: true
+    shrinkX: 0
+    shrinkY: 0
+    speed: 6.25
+    lifetime: 30
+    width: 5
+    height: 7
+    damage: 80
+    frontColor: 9b9daa
+    backColor: 686b7b
+    trailColor: 9b9daa
+    trailParam: 2
+    trailLength: 10
+    trailWidth: 1
+    trailEffect: none
+    }
   }
 
 requirements: [
