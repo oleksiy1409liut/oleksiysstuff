@@ -1,0 +1,29 @@
+{
+  "type": "crawl",
+  "template": "NeoplasmUnitType",
+  "name": "Slug",
+  "description": "Slug of the gerran species, rams into buildings to damage them",
+  "health": 100,
+  "armor": 1,
+  "squareShape": true,
+  "treadPullOffset": 8,
+  "treadRects": [
+    {
+      "x": 7,
+      "y": -26,
+      "width": 14,
+      "height": 51
+    }
+  ],
+  "singleTarget": true,
+  "range": 0,
+  "omniMovement": false,
+  "rotateSpeed": 5,
+  "faceTarget": true,
+  "flying": false,
+  "crushDamage": 0.1,
+  "physics": false,
+  "circleTarget": true,
+  "useUnitCap": false,
+  "research": "core-heart"
+}
