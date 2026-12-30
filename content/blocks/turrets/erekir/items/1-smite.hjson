@@ -1,0 +1,51 @@
+type: ItemTurret
+name: Bolt
+description: Tiny smite, shoots balls of lightning.
+researchCostMultiplier: 0.1
+squareSprite: false
+outlineColor: 36363C
+size: 1
+health: 700
+reload: 25
+range: 160
+maxAmmo: 10
+recoil: 0.9
+rotateSpeed: 4.5
+shootSound: shootBreach
+drawer: {
+  type: DrawTurret
+  basePrefix: reinforced-
+}
+
+ammoTypes: {
+  sand: {
+    type: BasicBulletType
+    backColor: ffe58aff
+    frontColor: ffe58aff
+    height: 8
+    width: 8
+    sprite: hollow-circle
+    bulletInterval: 20
+    intervalBullet: {
+      type: LightningBulletType
+      lightningColor: ffd458ff
+      status: oleksiyresprites-mild-emp
+      statusDuration: 60
+      lightningLength: 12.5
+      damage: 10
+    }
+    damage: 30
+    speed: 3
+    lifetime: 90
+  }
+}
+
+  }
+
+requirements: [
+  beryllium/60
+  graphite/40
+  silicon/15
+]
+category: turret
+research: hit
