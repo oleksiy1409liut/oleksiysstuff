@@ -5,7 +5,7 @@ size: 2
 health: 1200
 armor: 2
 maxAmmo: 15
-reload: 40
+reload: 30
 range: 120
 drawer: {
   type: DrawTurret
@@ -18,8 +18,9 @@ ammoTypes: {
     flareLength: 0
     flareRotSpeed: 0.1
     flareWidth: 0
-    damage: 20
-    length: 80
+    damage: 50
+    length: 90
+    ammoMultiplier: 3
     drawFlare: false
     colors: [
       7588e7ff
