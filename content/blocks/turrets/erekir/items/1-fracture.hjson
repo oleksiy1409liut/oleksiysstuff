@@ -1,6 +1,6 @@
 type: ItemTurret
 name: Fracture
-Description: Fires carbon plasma at enemies in beams.
+description: Fires carbon plasma at enemies in beams.
 size: 2
 health: 1200
 armor: 2
