@@ -17,13 +17,13 @@ ammoTypes: {
     damage: 20
     length: 80
     drawFlare: false
-    colors: {
+    colors: [
       7588e7ff
       6078ebff
       687cdcff
       fefefeff
       91a4fffd
-    }
+    ]
   }
 }
 category: turret
