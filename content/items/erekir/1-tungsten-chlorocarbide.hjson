@@ -1,0 +1,12 @@
+{
+name: Tungsten Chlorocarbide
+description: Reinforced by chlorine and carbon tungsten, way more dense but also stronger.
+cost: 1.5
+color: 9b9daa
+flammability: 0.0
+radioactivity: 0.0
+reactivity: 0.0
+hardness: 3
+explosiveness: 0
+research: oxide
+}
