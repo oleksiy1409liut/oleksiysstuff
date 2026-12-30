@@ -6,7 +6,7 @@ health: 1200
 armor: 2
 maxAmmo: 15
 reload: 30
-range: 120
+range: 100
 drawer: {
   type: DrawTurret
   basePrefix: reinforced-
