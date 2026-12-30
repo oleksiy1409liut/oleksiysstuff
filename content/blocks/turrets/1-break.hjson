@@ -66,4 +66,4 @@ requirements: [
   silicon/40
 ]
 category: turret
-research: hit
+research: 1-hit
