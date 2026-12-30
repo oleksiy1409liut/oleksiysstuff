@@ -1,0 +1,37 @@
+{
+    type: "GenericCrafter",
+    category: "crafting",
+    name: "Tungsten Chlorifier",
+    description: "Extracts chlorine from oxide into tungsten with graphite to produce tungsten chlorocarbide, spits back beryllium.",
+    itemCapacity: 20
+    liquidCapacity: 200
+    squareSprite: false
+
+      "consumes": {
+      items: [
+      oxide/1
+      tungsten/2
+      graphite/1
+        ]
+      liquids: []
+      power: 7
+      },
+      craftTime: 60
+
+    outputItems: [
+      1-tungsten-chlorocarbide/2
+      beryllium/1
+    ]
+
+    size: 3,
+    health: 860,
+    research: oxidation-chamber
+    researchCostMultiplier: 0.6
+
+    requirements: [
+        beryllium/120
+        silicon/80
+        tungsten/60
+        oxide/30
+    ],
+}
