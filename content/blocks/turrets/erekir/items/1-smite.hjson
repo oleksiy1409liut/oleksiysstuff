@@ -39,9 +39,6 @@ ammoTypes: {
     lifetime: 90
   }
 }
-
-  }
-
 requirements: [
   beryllium/60
   graphite/40
