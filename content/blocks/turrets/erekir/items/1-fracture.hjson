@@ -1,0 +1,35 @@
+type: ItemTurret
+name: Fracture
+Description: Fires carbon plasma at enemies in beams.
+size: 2
+health: 1200
+armor: 2
+maxAmmo: 15
+reload: 40
+range: 120
+ammoTypes: {
+  graphite: {
+    type: ContinuousFlameBulletType
+    width: 4
+    flareLength: 0
+    flareRotSpeed: 0.1
+    flareWidth: 0
+    damage: 20
+    length: 80
+    drawFlare: false
+    colors: {
+      7588e7ff
+      6078ebff
+      687cdcff
+      fefefeff
+      91a4fffd
+    }
+  }
+category: turre
+research: break
+researchCostMultiplier: 0.5
+requirements: [
+  beryllium/100
+  graphite/75
+  silicon/50
+]
