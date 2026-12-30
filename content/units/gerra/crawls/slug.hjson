@@ -1,12 +1,21 @@
 {
   "type": "crawl",
-  "template": "NeoplasmUnitType",
   "name": "Slug",
   "description": "Slug of the gerran species, rams into buildings to damage them",
   "health": 100,
   "armor": 1,
   "squareShape": true,
   "treadPullOffset": 8,
+    abilities: [
+      {
+        type: LiquidExplodeAbility
+        liquid: oleksiyresprites-nutrient-fluid
+      }
+      {
+        type: RegenAbility
+        amount: 0.02
+      }
+    ]
   "treadRects": [
     {
       "x": 7,
