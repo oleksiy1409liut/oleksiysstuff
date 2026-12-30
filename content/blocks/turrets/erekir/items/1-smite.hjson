@@ -24,7 +24,6 @@ ammoTypes: {
     frontColor: ffe58aff
     height: 8
     width: 8
-    sprite: hollow-circle
     bulletInterval: 20
     intervalBullet: {
       type: LightningBulletType
