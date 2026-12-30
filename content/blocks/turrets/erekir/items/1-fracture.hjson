@@ -36,7 +36,8 @@ category: turret
 research: break
 researchCostMultiplier: 0.5
 requirements: [
-  beryllium/100
-  graphite/75
-  silicon/50
+  beryllium/125
+  graphite/100
+  silicon/75
+  tungsten/50
 ]
