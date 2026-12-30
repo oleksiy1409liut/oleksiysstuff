@@ -18,6 +18,7 @@ ammoTypes: {
     flareLength: 0
     flareRotSpeed: 0.1
     flareWidth: 0
+    hitColor: 88a4ff
     damage: 50
     length: 90
     ammoMultiplier: 3
