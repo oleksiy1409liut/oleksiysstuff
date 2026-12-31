@@ -1,0 +1,59 @@
+type: ItemTurret
+name: Proton
+description: Plasmifies carbon or energy crystals into arcs of power, needs many energy, cannot hit air targets.
+squareSprite: false
+outlineColor: 1b1b1b
+size: 3
+health: 1300
+reload: 90
+range: 240
+maxAmmo: 10
+recoil: 1
+targetAir: false
+rotateSpeed: 3
+shootSound: shootArc
+  consumes: {
+    power: 12
+      }
+shoot: {
+  shots: 5
+  shotDelay: 1
+    }
+
+drawer: {
+  type: DrawTurret
+  basePrefix: vulca-
+}
+
+ammoTypes: {
+  carbon: {
+    type: LightningBulletType
+    lifetime: 2
+    lightningLength: 40
+    damage: 35
+    }
+  energy-crystal: {
+    type: LightningBulletType
+    lifetime: 3
+    lightningLength: 45
+    damage: 75
+    }
+  }
+
+requirements: [
+  steel-plate/70
+  manganese/120
+  nylonium/30
+]
+researchCostMultiplier: 0.5
+category: turret
+research: {
+parent: electron
+  objectives: [
+  differential-plant,
+  {
+  type: SectorComplete
+  preset: v5-caverns
+  }
+]
+ }
