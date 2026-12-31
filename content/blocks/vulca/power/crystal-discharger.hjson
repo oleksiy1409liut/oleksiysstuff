@@ -1,0 +1,39 @@
+name: Crystal Discharger
+description: Produces power by discharging energy crystals in chlorine, outputs some carbon dioxide.
+type: ConsumeGenerator
+health: 500
+size: 3
+hasPower: true
+hasLiquids: true
+squareSprite: false
+powerProduction: 7.5
+itemDuration: 120
+outputLiquid: carbon-dioxide/0.2
+craftEffect: reactorsmoke
+
+consumes: {
+items: [
+  energy-crystal/1
+]
+liquids: [
+  chlorine/0.2
+]
+}
+category: power
+research: {
+  parent: differential-plant
+    objectives: [
+     energy-crystal,
+    {
+    type: SectorComplete
+    preset: v5-caverns
+    }
+  ]
+}
+
+requirements: [
+  steel-plate/50
+  manganese/70
+  nylonium/30
+  energy-crystal/5
+]
