@@ -86,7 +86,10 @@ ammoTypes: {
 }
 
 requirements: [
-  manganese/970000
+  manganese/43000
+  nylonium/21000
+  energy-crystal/3000
+  trinomium/10000
 ]
 category: turret
 research: {
